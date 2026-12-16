@@ -9,7 +9,7 @@ export default function HeroSection() {
     <section id="home" className="relative overflow-hidden scroll-mt-24">
       <div
         aria-hidden="true"
- className="pointer-events-none absolute -top-40 right-[-10%] h-[480px] w-[480px] rounded-full bg-gold-500/10 blur-[120px]"
+ className="pointer-events-none absolute -top-40 right-[-10%] h-[480px] w-[480px] rounded-full bg-gold-500/[0.13] blur-[120px]"
       />
 
       <div className="container relative mx-auto max-w-6xl px-6 pb-14 pt-12 md:pb-16 md:pt-20 lg:pb-20 lg:pt-24">
@@ -89,7 +89,7 @@ export default function HeroSection() {
           >
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_30%,rgba(225,145,22,0.22),transparent_65%)] blur-2xl"
+              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_35%,rgba(255,196,0,0.28),rgba(255,150,0,0.1)_45%,transparent_68%)] blur-2xl"
             />
             <div className="bg-gold-metallic rounded-[2rem] p-[1.5px] shadow-2xl shadow-gold-950/40">
               <div className="group relative aspect-[4/5] overflow-hidden rounded-[calc(2rem-1.5px)] bg-zinc-950">

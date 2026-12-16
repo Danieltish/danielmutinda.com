@@ -134,6 +134,16 @@ export default function Navbar() {
           className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-white/10 bg-black px-6 py-7 text-zinc-100 lg:hidden"
         >
           <div className="mx-auto flex max-w-6xl flex-col gap-1">
+            <Link
+              href="/"
+              onClick={() => setIsOpen(false)}
+              aria-current={pathname === "/" ? "page" : undefined}
+              className={`flex items-center justify-between border-b border-white/5 py-4 text-xl font-bold tracking-tight transition-colors ${
+                pathname === "/" ? "text-blue-400" : "text-white hover:text-blue-400"
+              }`}
+            >
+              Home
+            </Link>
             {navLinks.map((link) => {
               const active = isLinkActive(link);
               return (

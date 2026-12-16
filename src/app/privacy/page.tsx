@@ -35,8 +35,8 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-xl font-bold text-white">Information we collect</h2>
           <p className="mt-2 text-zinc-400">
-            When you submit a project inquiry, consultation request, quote request, TISH Academy
-            registration or newsletter subscription, we collect the details you choose to provide:
+            When you submit a project inquiry, consultation request, quote request or newsletter
+            subscription, we collect the details you choose to provide:
             name, email address, phone or WhatsApp number, company name, selected service, budget
             range, timeline and your project or learning requirements.
           </p>
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
           <ul className="mt-2 list-disc space-y-2 pl-5 text-zinc-400">
             <li>To respond to your inquiry and manage related communication.</li>
             <li>To prepare proposals, quotes or consultation follow-ups you request.</li>
-            <li>To manage TISH Academy registration interest.</li>
+            <li>To manage TISH Academy inquiry follow-ups. Academy registrations are collected through the official Google Form linked on the Academy page and are subject to Google&apos;s privacy terms.</li>
             <li>To send the newsletter if you explicitly subscribe to it.</li>
             <li>To understand website conversion performance through aggregated analytics.</li>
           </ul>

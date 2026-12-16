@@ -10,7 +10,7 @@ import TrackedLink from "@/components/TrackedLink";
 import { getService, services } from "@/data/services";
 import { getProjectsBySlugs } from "@/data/projects";
 import { jsonLd } from "@/lib/seo";
-import { siteConfig } from "@/data/site";
+import { academyRegistrationUrl, siteConfig } from "@/data/site";
 
 export const dynamicParams = false;
 
@@ -125,7 +125,18 @@ export default async function ServicePage({
             {service.summary}
           </p>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            {service.slug === "programming-ai-digital-skills-training" && (
+              <TrackedLink
+                href={academyRegistrationUrl}
+                event="academy_register"
+                eventParams={{ location: "training_service_hero" }}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+              >
+                Register for TISH Academy
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </TrackedLink>
+            )}
             <TrackedLink
               href={contactHref("start-project")}
               event="cta_click"
@@ -237,14 +248,26 @@ export default async function ServicePage({
               Start with a free consultation. We&apos;ll clarify the scope, timeline and next steps.
             </p>
           </div>
-          <TrackedLink
-            href={contactHref("book-consultation")}
-            event="cta_click"
-            eventParams={{ cta: "book_consultation", location: "service_footer", service: service.slug }}
-            className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
-          >
-            Book a Free Consultation
-          </TrackedLink>
+          <div className="flex flex-col gap-3 sm:flex-row">
+            {service.slug === "programming-ai-digital-skills-training" && (
+              <TrackedLink
+                href={academyRegistrationUrl}
+                event="academy_register"
+                eventParams={{ location: "training_service_footer" }}
+                className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+              >
+                Register for TISH Academy
+              </TrackedLink>
+            )}
+            <TrackedLink
+              href={contactHref("book-consultation")}
+              event="cta_click"
+              eventParams={{ cta: "book_consultation", location: "service_footer", service: service.slug }}
+              className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+            >
+              Book a Free Consultation
+            </TrackedLink>
+          </div>
         </div>
       </section>
 

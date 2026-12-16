@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { CheckCircle2, GraduationCap } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import TrackedLink from "@/components/TrackedLink";
-import { siteConfig } from "@/data/site";
+import { academyRegistrationUrl, siteConfig } from "@/data/site";
 import { jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -86,39 +87,62 @@ export default function AcademyPage() {
     <div className="flex flex-col">
       <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.14),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-500/20 bg-blue-500/10 text-blue-400">
-            <GraduationCap className="h-5 w-5" aria-hidden="true" />
+          <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+            <div>
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-500/20 bg-blue-500/10 text-blue-400">
+                <GraduationCap className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <p className="mt-5 font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-blue-400">
+                TISH Academy
+              </p>
+              <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
+                Learn practical digital skills by building real things.
+              </h1>
+              <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+                TISH Academy is the education arm of TISH. I teach programming, AI and digital skills
+                through practical, project-based training designed for individuals, career changers,
+                entrepreneurs and teams.
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <TrackedLink
+                  href={academyRegistrationUrl}
+                  event="cta_click"
+                  eventParams={{ cta: "academy_register", location: "academy_page_hero" }}
+                  className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+                >
+                  Register for TISH Academy
+                </TrackedLink>
+                <Link
+                  href="/?intent=general-inquiry#contact"
+                  className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+                >
+                  Ask a Question
+                </Link>
+              </div>
+              <p className="mt-4 text-xs text-zinc-500">
+                Upcoming intakes and schedules are shared when you register interest.
+              </p>
+            </div>
+
+            <div className="relative mx-auto w-full max-w-sm lg:justify-self-end">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-3 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-blue-600/20 via-transparent to-transparent blur-2xl"
+              />
+              <div className="overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl shadow-blue-950/20">
+                <div className="relative aspect-[1199/1312]">
+                  <Image
+                    src="/tish-academy-poster.png"
+                    alt="TISH Academy poster showing training areas: programming, web development, mobile app development, AI and digital tools, UI/UX design, data analysis, business automation, digital marketing, freelancing and career development."
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 384px, 420px"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            </div>
           </div>
-          <p className="mt-5 font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-blue-400">
-            TISH Academy
-          </p>
-          <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
-            Learn practical digital skills by building real things.
-          </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-            TISH Academy is the education arm of TISH. I teach programming, AI and digital skills
-            through practical, project-based training designed for individuals, career changers,
-            entrepreneurs and teams.
-          </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <TrackedLink
-              href="/?intent=academy-registration#contact"
-              event="cta_click"
-              eventParams={{ cta: "academy_register", location: "academy_page_hero" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
-            >
-              Register for TISH Academy
-            </TrackedLink>
-            <Link
-              href="/?intent=general-inquiry#contact"
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
-            >
-              Ask a Question
-            </Link>
-          </div>
-          <p className="mt-4 text-xs text-zinc-500">
-            Upcoming intakes and schedules are shared when you register interest.
-          </p>
         </div>
       </section>
 
@@ -185,7 +209,7 @@ export default function AcademyPage() {
                 </li>
               </ol>
               <TrackedLink
-                href="/?intent=academy-registration#contact"
+                href={academyRegistrationUrl}
                 event="cta_click"
                 eventParams={{ cta: "academy_register", location: "academy_page_steps" }}
                 className="mt-7 inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
@@ -208,7 +232,7 @@ export default function AcademyPage() {
             </p>
           </div>
           <TrackedLink
-            href="/?intent=academy-registration#contact"
+            href={academyRegistrationUrl}
             event="cta_click"
             eventParams={{ cta: "academy_register", location: "academy_page_footer" }}
             className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"

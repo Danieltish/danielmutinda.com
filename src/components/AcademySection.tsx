@@ -1,22 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import TrackedLink from "@/components/TrackedLink";
 import { GraduationCap } from "lucide-react";
-
-const programs = [
-  {
-    title: "Programming Foundations",
-    description: "Practical web development, JavaScript, React and modern tooling taught through real projects.",
-  },
-  {
-    title: "AI & Digital Productivity",
-    description: "Learn to use AI tools responsibly for development, content, research and everyday business work.",
-  },
-  {
-    title: "Teams & SMEs",
-    description: "Focused workshops that help teams adopt digital tools and automate repetitive work.",
-  },
-];
+import { academyRegistrationUrl } from "@/data/site";
 
 export default function AcademySection() {
   return (
@@ -35,7 +22,7 @@ export default function AcademySection() {
             />
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <TrackedLink
-                href="/?intent=academy-registration#contact"
+                href={academyRegistrationUrl}
                 event="cta_click"
                 eventParams={{ cta: "academy_register", location: "academy_section" }}
                 className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
@@ -51,20 +38,25 @@ export default function AcademySection() {
             </div>
           </div>
 
-          <div className="grid gap-3">
-            {programs.map((program) => (
-              <div
-                key={program.title}
-                className="rounded-2xl border border-white/10 bg-black/40 p-5"
-              >
-                <h3 className="text-base font-bold text-white">{program.title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">{program.description}</p>
-              </div>
-            ))}
-            <p className="text-xs text-zinc-500">
-              Upcoming intakes and course schedules are shared on request.
-            </p>
-          </div>
+          <Link
+            href="/academy"
+            className="group mx-auto block w-full max-w-sm overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl shadow-blue-950/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/40"
+            aria-label="Explore TISH Academy"
+          >
+            <div className="relative aspect-[1199/1312] overflow-hidden">
+              <Image
+                src="/tish-academy-poster.png"
+                alt="TISH Academy poster: practical digital skills training in programming, web development, mobile app development, AI, UI/UX design, data analysis, business automation, digital marketing, freelancing and career development."
+                fill
+                sizes="(max-width: 1024px) 384px, 420px"
+                className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+              />
+            </div>
+            <div className="flex items-center justify-between border-t border-white/10 px-4 py-3">
+              <span className="text-xs font-semibold text-zinc-300">TISH Academy training areas</span>
+              <span className="text-xs font-bold text-blue-400">Explore →</span>
+            </div>
+          </Link>
         </div>
       </div>
     </section>

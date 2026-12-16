@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { siteConfig, whatsappUrl } from "@/data/site";
+import { academyRegistrationUrl, siteConfig, whatsappUrl } from "@/data/site";
 
 const socialLinks = [
   {
@@ -135,6 +135,16 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <a
+                  href={academyRegistrationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-zinc-400 transition-colors hover:text-blue-400"
+                >
+                  TISH Academy Registration
+                </a>
+              </li>
               <li>
                 <a
                   href="/tish-company-profile.pdf"

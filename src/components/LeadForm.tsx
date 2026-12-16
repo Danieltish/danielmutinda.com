@@ -32,7 +32,7 @@ const submitLabels: Record<string, string> = {
   "start-project": "Send Project Inquiry",
   "request-quote": "Request a Quote",
   "book-consultation": "Request Free Consultation",
-  "academy-registration": "Register Interest",
+  "academy-inquiry": "Send Academy Inquiry",
   "general-inquiry": "Send Message",
 };
 
@@ -42,12 +42,13 @@ function applySearchParams(
   serviceParam: string | null
 ) {
   const next = { ...current };
-  if (intentParam && leadIntents.some((intent) => intent.value === intentParam)) {
-    next.intent = intentParam;
+  const normalizedIntent = intentParam === "academy-registration" ? "academy-inquiry" : intentParam;
+  if (normalizedIntent && leadIntents.some((intent) => intent.value === normalizedIntent)) {
+    next.intent = normalizedIntent;
   }
   if (serviceParam && services.some((service) => service.slug === serviceParam)) {
     next.service = serviceParam;
-  } else if (intentParam === "academy-registration") {
+  } else if (normalizedIntent === "academy-inquiry") {
     next.service = "programming-ai-digital-skills-training";
   }
   return next;
@@ -106,8 +107,8 @@ export default function LeadForm() {
         if (fields.intent === "book-consultation") {
           trackEvent("consultation_request", { service: fields.service });
         }
-        if (fields.intent === "academy-registration") {
-          trackEvent("student_registration_interest", { service: fields.service });
+        if (fields.intent === "academy-inquiry") {
+          trackEvent("academy_inquiry", { service: fields.service });
         }
         setFields({ ...initialFields, intent: fields.intent });
         setHoneypot("");

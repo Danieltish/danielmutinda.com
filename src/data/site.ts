@@ -21,6 +21,9 @@ export const siteConfig = {
   },
 };
 
+export const academyRegistrationUrl =
+  "https://docs.google.com/forms/d/e/1FAIpQLSfQuHqOsoVHmqfBOs0u2I1hk2ERQKmLAtSBUtYGqLoGSk2bxg/viewform?usp=sharing&ouid=102786945764318277170";
+
 export const whatsappBaseUrl = `https://wa.me/${siteConfig.whatsappNumber}`;
 
 export function whatsappUrl(message = "Hi TISH, I'd like to discuss a technology project.") {
@@ -178,7 +181,7 @@ export const leadIntents = [
   { value: "start-project", label: "Start a Project" },
   { value: "request-quote", label: "Request a Quote" },
   { value: "book-consultation", label: "Book a Free Consultation" },
-  { value: "academy-registration", label: "TISH Academy Registration" },
+  { value: "academy-inquiry", label: "TISH Academy Inquiry" },
   { value: "general-inquiry", label: "General Inquiry" },
 ];
 
@@ -236,7 +239,7 @@ export const faqs = [
   {
     question: "How do I register for TISH Academy?",
     answer:
-      "Choose TISH Academy Registration in the inquiry form, or use the TISH Academy registration button. Share your current experience level and what you want to learn, and I will get back to you with the next intake and program details.",
+      "Use the Register for TISH Academy button on the Academy page to open the official Google registration form and share your experience level and learning goals. For general questions before registering, you can use the inquiry form.",
   },
   {
     question: "Can you build mobile apps?",

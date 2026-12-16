@@ -7,7 +7,7 @@ export default function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-950/70 transition-all duration-300 hover:-translate-y-1 hover:border-gold-500/40 hover:shadow-2xl hover:shadow-gold-500/10">
       {/* Visual */}
-      <div className="relative h-44 overflow-hidden border-b border-white/10 bg-[radial-gradient(circle_at_30%_20%,rgba(225,145,22,0.16),transparent_60%)] sm:h-52">
+      <div className="relative h-44 overflow-hidden border-b border-white/10 bg-[radial-gradient(circle_at_30%_20%,rgba(232,166,0,0.16),transparent_60%)] sm:h-52">
         {project.image ? (
           <Image
             src={project.image}

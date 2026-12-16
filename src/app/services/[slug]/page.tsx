@@ -96,7 +96,7 @@ export default async function ServicePage({
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(225,145,22,0.12),transparent_55%)]">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.12),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
             <Link href="/" className="transition-colors hover:text-zinc-300">

@@ -33,7 +33,7 @@ export default function HeroSection() {
               style={{ animationDelay: "70ms" }}
             >
               Technology that moves your business{" "}
-              <span className="text-gold-metallic drop-shadow-[0_0_18px_rgba(225,145,22,0.18)]">forward.</span>
+              <span className="text-gold-metallic drop-shadow-[0_0_18px_rgba(232,166,0,0.18)]">forward.</span>
             </h1>
 
             <p
@@ -89,7 +89,7 @@ export default function HeroSection() {
           >
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_35%,rgba(255,196,0,0.28),rgba(255,150,0,0.1)_45%,transparent_68%)] blur-2xl"
+              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_35%,rgba(232,160,0,0.28),rgba(255,150,0,0.1)_45%,transparent_68%)] blur-2xl"
             />
             <div className="bg-gold-metallic rounded-[2rem] p-[1.5px] shadow-2xl shadow-gold-950/40">
               <div className="group relative aspect-[4/5] overflow-hidden rounded-[calc(2rem-1.5px)] bg-zinc-950">
@@ -109,7 +109,7 @@ export default function HeroSection() {
                   </div>
                   <span
                     aria-hidden="true"
-                    className="h-2 w-2 rounded-full bg-gold-400 shadow-[0_0_12px_rgba(238,192,71,0.85)]"
+                    className="h-2 w-2 rounded-full bg-gold-400 shadow-[0_0_12px_rgba(240,192,64,0.85)]"
                   />
                 </div>
               </div>

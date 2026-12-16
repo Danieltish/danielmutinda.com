@@ -88,7 +88,7 @@ export default async function ProjectPage({
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(225,145,22,0.12),transparent_55%)]">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.12),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
             <Link href="/" className="transition-colors hover:text-zinc-300">
@@ -150,7 +150,7 @@ export default async function ProjectPage({
                   />
                 </div>
               ) : (
-                <div className="flex aspect-[16/10] items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(225,145,22,0.18),transparent_60%)] p-10">
+                <div className="flex aspect-[16/10] items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(232,166,0,0.18),transparent_60%)] p-10">
                   <div className="flex h-32 w-32 items-center justify-center rounded-3xl border border-white/10 bg-black/50 p-5 shadow-2xl">
                     <Image
                       src={project.logo}

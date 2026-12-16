@@ -36,7 +36,7 @@ export default function ServicesPage() {
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(225,145,22,0.13),transparent_55%)]">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.13),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
           <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
             Services

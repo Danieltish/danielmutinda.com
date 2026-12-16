@@ -3,6 +3,7 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import ServiceCard from "@/components/ServiceCard";
 import TrackedLink from "@/components/TrackedLink";
+import ContactActions from "@/components/ContactActions";
 import { serviceCategories, services } from "@/data/services";
 import { jsonLd } from "@/lib/seo";
 import { siteConfig } from "@/data/site";
@@ -65,6 +66,12 @@ export default function ServicesPage() {
             >
               Book a Free Consultation
             </TrackedLink>
+          </div>
+          <div className="mt-6 border-t border-white/10 pt-5">
+            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">
+              Call, text (SMS) or WhatsApp me directly
+            </p>
+            <ContactActions location="services_page_hero" className="mt-3" />
           </div>
         </div>
       </section>

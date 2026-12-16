@@ -7,6 +7,7 @@ import ServiceIcon from "@/components/ServiceIcon";
 import ServiceCard from "@/components/ServiceCard";
 import ProjectCard from "@/components/ProjectCard";
 import TrackedLink from "@/components/TrackedLink";
+import ContactActions from "@/components/ContactActions";
 import { getService, services } from "@/data/services";
 import { getProjectsBySlugs } from "@/data/projects";
 import { jsonLd } from "@/lib/seo";
@@ -162,6 +163,13 @@ export default async function ServicePage({
             >
               Book a Consultation
             </TrackedLink>
+          </div>
+
+          <div className="mt-6 border-t border-white/10 pt-5">
+            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">
+              Prefer to talk? Call, text (SMS) or WhatsApp me directly
+            </p>
+            <ContactActions location="service_hero" className="mt-3" />
           </div>
         </div>
       </section>

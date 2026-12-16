@@ -1,7 +1,8 @@
 import Image from "next/image";
 import TrackedLink from "@/components/TrackedLink";
-import { siteConfig, whatsappUrl } from "@/data/site";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import ContactActions from "@/components/ContactActions";
+import { siteConfig } from "@/data/site";
+import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -68,20 +69,16 @@ export default function HeroSection() {
             </div>
 
             <div
-              className="animate-fade-up mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-zinc-500"
+              className="animate-fade-up mt-7 w-full max-w-xl rounded-2xl border border-white/10 bg-white/[0.02] px-4 py-4 sm:px-5"
               style={{ animationDelay: "280ms" }}
             >
-              <TrackedLink
-                href={whatsappUrl("Hi TISH, I'd like to discuss a project.")}
-                event="whatsapp_click"
-                eventParams={{ location: "hero" }}
-                className="inline-flex items-center gap-1.5 font-medium text-zinc-400 transition-colors hover:text-blue-400"
-              >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Chat on WhatsApp
-              </TrackedLink>
-              <span aria-hidden="true" className="hidden h-1 w-1 rounded-full bg-zinc-700 sm:block" />
-              <span>Based in {siteConfig.location} · Working internationally</span>
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">
+                Call, text (SMS) or WhatsApp me directly
+              </p>
+              <ContactActions location="hero" className="mt-3" />
+              <p className="mt-3 text-xs text-zinc-500">
+                Based in {siteConfig.location} · Working internationally
+              </p>
             </div>
           </div>
 

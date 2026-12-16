@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import ContactActions from "@/components/ContactActions";
 import { academyRegistrationUrl, siteConfig, whatsappUrl } from "@/data/site";
 
 const socialLinks = [
@@ -168,10 +169,15 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href={`tel:${siteConfig.phoneHref}`} className="flex items-start gap-2.5 transition-colors hover:text-blue-400">
+                <div className="flex items-start gap-2.5">
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true" />
-                  <span>{siteConfig.phoneDisplay}</span>
-                </a>
+                  <div>
+                    <span className="block text-xs font-semibold uppercase tracking-wider text-zinc-500">
+                      Call, text (SMS) or WhatsApp
+                    </span>
+                    <ContactActions location="footer" className="mt-2" />
+                  </div>
+                </div>
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true" />

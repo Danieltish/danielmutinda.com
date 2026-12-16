@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Analytics from "@/components/Analytics";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import { siteConfig } from "@/data/site";
 
 const geistSans = Geist({
@@ -102,6 +103,7 @@ export default function RootLayout({
         <main id="main-content" className="flex-1">
           {children}
         </main>
+        <FloatingWhatsApp />
         <Analytics />
       </body>
     </html>

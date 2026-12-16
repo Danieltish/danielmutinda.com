@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Menu, MessageCircle, X } from "lucide-react";
-import { navLinks, whatsappUrl } from "@/data/site";
+import { Menu, Phone, X } from "lucide-react";
+import ContactActions from "@/components/ContactActions";
+import { navLinks, siteConfig } from "@/data/site";
 import { trackEvent } from "@/lib/analytics";
 
 const anchorIds = ["about", "faq", "contact"];
@@ -55,8 +56,8 @@ export default function Navbar() {
     trackEvent("cta_click", { cta: "start_a_project", location: "navbar" });
   };
 
-  const handleWhatsApp = () => {
-    trackEvent("whatsapp_click", { location: "mobile_nav" });
+  const handleCall = () => {
+    trackEvent("phone_call_click", { location: "navbar" });
   };
 
   return (
@@ -75,7 +76,7 @@ export default function Navbar() {
             TISH<span className="text-blue-500">.</span>
           </Link>
 
-          <div className="hidden items-center gap-7 lg:flex">
+          <div className="hidden items-center gap-5 lg:flex xl:gap-7">
             {navLinks.map((link) => {
               const active = isLinkActive(link);
               return (
@@ -96,6 +97,15 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center gap-2">
+            <a
+              href={`tel:${siteConfig.phoneHref}`}
+              onClick={handleCall}
+              aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
+              className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-2.5 text-[11px] font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-blue-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:px-3 sm:text-xs"
+            >
+              <Phone className="h-3.5 w-3.5 shrink-0 text-blue-400" aria-hidden="true" />
+              <span className="whitespace-nowrap">{siteConfig.phoneDisplay}</span>
+            </a>
             <Link
               href="/?intent=start-project#contact"
               onClick={handleStartProject}
@@ -141,7 +151,15 @@ export default function Navbar() {
               );
             })}
 
-            <div className="mt-6 flex flex-col gap-3">
+            <div className="mt-6">
+              <ContactActions
+                variant="panel"
+                location="mobile_nav"
+                onAction={() => setIsOpen(false)}
+              />
+            </div>
+
+            <div className="mt-4 flex flex-col gap-3">
               <Link
                 href="/?intent=start-project#contact"
                 onClick={() => {
@@ -159,19 +177,6 @@ export default function Navbar() {
               >
                 Book a Free Consultation
               </Link>
-              <a
-                href={whatsappUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => {
-                  handleWhatsApp();
-                  setIsOpen(false);
-                }}
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-[#25D366]/30 bg-[#25D366]/10 px-6 text-sm font-bold text-[#25D366]"
-              >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Chat on WhatsApp
-              </a>
             </div>
           </div>
         </div>

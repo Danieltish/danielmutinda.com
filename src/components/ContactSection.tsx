@@ -1,9 +1,10 @@
 import { Suspense } from "react";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
+import ContactActions from "@/components/ContactActions";
 import LeadForm from "@/components/LeadForm";
 import TrackedLink from "@/components/TrackedLink";
-import { siteConfig, whatsappUrl } from "@/data/site";
+import { siteConfig } from "@/data/site";
 
 export default function ContactSection() {
   return (
@@ -12,7 +13,7 @@ export default function ContactSection() {
         align="center"
         eyebrow="Start a Conversation"
         title="Start a Project, Request a Quote or Book a Consultation."
-        description="Share your goals, budget range and timeline. I review every inquiry personally and respond with clear next steps."
+        description="Share your goals, budget range and timeline — or call, text (SMS) or WhatsApp me directly. I review every inquiry personally and respond with clear next steps."
       />
 
       <div className="mt-10 grid items-start gap-8 lg:grid-cols-[1.15fr_0.85fr]">
@@ -29,20 +30,7 @@ export default function ContactSection() {
         </div>
 
         <div className="order-1 space-y-4 lg:sticky lg:top-24 lg:order-2">
-          <TrackedLink
-            href={whatsappUrl("Hi TISH, I'd like to discuss a project.")}
-            event="whatsapp_click"
-            eventParams={{ location: "contact_section" }}
-            className="group flex items-center gap-4 rounded-2xl border border-[#25D366]/25 bg-[#25D366]/[0.06] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#25D366]/50"
-          >
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#25D366]/15 text-[#25D366] transition-colors group-hover:bg-[#25D366] group-hover:text-black">
-              <MessageCircle className="h-5 w-5" aria-hidden="true" />
-            </span>
-            <span>
-              <span className="block text-base font-bold text-white">WhatsApp</span>
-              <span className="block text-sm text-zinc-400">{siteConfig.phoneDisplay}</span>
-            </span>
-          </TrackedLink>
+<ContactActions variant="panel" location="contact_section" />
 
           <TrackedLink
             href={`mailto:${siteConfig.email}`}
@@ -87,16 +75,7 @@ export default function ContactSection() {
             </ol>
           </div>
 
-          <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-5">
-            <p className="flex items-center gap-2 text-sm font-semibold text-white">
-              <Phone className="h-4 w-4 text-blue-400" aria-hidden="true" />
-              Prefer a quick conversation?
-            </p>
-            <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">
-              Message on WhatsApp and describe what you need. We can arrange a free consultation at
-              a convenient time.
-            </p>
-          </div>
+
         </div>
       </div>
     </section>

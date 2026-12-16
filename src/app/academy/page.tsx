@@ -85,7 +85,7 @@ export default function AcademyPage() {
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.14),transparent_55%)]">
+      <section className="border-b border-[#262626] bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.14),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
           <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div>
@@ -98,7 +98,7 @@ export default function AcademyPage() {
               <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
                 Learn practical digital skills by building real things.
               </h1>
-              <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+              <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#A3A3A3] sm:text-lg">
                 TISH Academy is the education arm of TISH. I teach programming, AI and digital skills
                 through practical, project-based training designed for individuals, career changers,
                 entrepreneurs and teams.
@@ -108,13 +108,13 @@ export default function AcademyPage() {
                   href={academyRegistrationUrl}
                   event="cta_click"
                   eventParams={{ cta: "academy_register", location: "academy_page_hero" }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
                 >
                   Register for TISH Academy
                 </TrackedLink>
                 <Link
                   href="/?intent=general-inquiry#contact"
-                  className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+                  className="btn-gold-secondary inline-flex h-11 items-center justify-center rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
                 >
                   Ask a Question
                 </Link>
@@ -129,7 +129,7 @@ export default function AcademyPage() {
                 aria-hidden="true"
                 className="pointer-events-none absolute -inset-3 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-gold-600/20 via-transparent to-transparent blur-2xl"
               />
-              <div className="overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl shadow-gold-950/20">
+              <div className="overflow-hidden rounded-3xl border border-[#262626] bg-black shadow-2xl shadow-gold-950/20">
                 <div className="relative aspect-[1199/1312]">
                   <Image
                     src="/tish-academy-poster.png"
@@ -156,10 +156,10 @@ export default function AcademyPage() {
           {programs.map((program) => (
             <article
               key={program.title}
-              className="rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-colors duration-300 hover:border-gold-500/30"
+              className="rounded-2xl border border-[#262626] bg-[#111111] p-6 transition-colors duration-300 hover:border-gold-500/30"
             >
               <h2 className="text-xl font-bold tracking-tight text-white">{program.title}</h2>
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">{program.description}</p>
+              <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">{program.description}</p>
               <ul className="mt-5 flex flex-wrap gap-2">
                 {program.points.map((point) => (
                   <li
@@ -175,7 +175,7 @@ export default function AcademyPage() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-white/[0.015]">
+      <section className="border-y border-[#262626] bg-[#0D0D0D]">
         <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
           <div className="grid gap-10 lg:grid-cols-2">
             <div>
@@ -192,9 +192,9 @@ export default function AcademyPage() {
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-zinc-950/60 p-6 sm:p-8">
+            <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6 sm:p-8">
               <h2 className="text-2xl font-extrabold tracking-tight text-white">How registration works</h2>
-              <ol className="mt-5 space-y-4 text-sm leading-relaxed text-zinc-400">
+              <ol className="mt-5 space-y-4 text-sm leading-relaxed text-[#A3A3A3]">
                 <li className="flex gap-3">
                   <span className="font-mono text-xs font-bold text-gold-400">01</span>
                   Submit the registration form with your current experience level and learning goals.
@@ -212,7 +212,7 @@ export default function AcademyPage() {
                 href={academyRegistrationUrl}
                 event="cta_click"
                 eventParams={{ cta: "academy_register", location: "academy_page_steps" }}
- className="mt-7 inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="mt-7 inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
               >
                 Start Your Registration
               </TrackedLink>
@@ -227,7 +227,7 @@ export default function AcademyPage() {
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Ready to build your digital skills?
             </h2>
-            <p className="mt-2 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+            <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#A3A3A3] sm:text-base">
               Register your interest today and I&apos;ll get back to you with program options.
             </p>
           </div>
@@ -235,7 +235,7 @@ export default function AcademyPage() {
             href={academyRegistrationUrl}
             event="cta_click"
             eventParams={{ cta: "academy_register", location: "academy_page_footer" }}
- className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
           >
             Register for TISH Academy
           </TrackedLink>

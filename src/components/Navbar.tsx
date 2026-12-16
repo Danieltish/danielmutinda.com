@@ -62,7 +62,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full border-b border-gold-500/15 bg-black/85 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 w-full border-b border-[#262626] bg-[#050505]/90 backdrop-blur-xl">
         <nav
           aria-label="Main navigation"
           className="container mx-auto flex h-16 max-w-6xl items-center justify-between px-6"
@@ -88,8 +88,8 @@ export default function Navbar() {
                   aria-current={active ? "page" : undefined}
                   className={`relative text-sm transition-colors ${
                     active
-                      ? "font-semibold text-white after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:bg-gold-400"
-                      : "font-medium text-zinc-400 hover:text-zinc-100"
+                      ? "font-semibold text-white after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:bg-[#FFB800]"
+                      : "font-medium text-[#A3A3A3] hover:text-zinc-100"
                   }`}
                 >
                   {link.label}
@@ -103,7 +103,7 @@ export default function Navbar() {
               href={`tel:${siteConfig.phoneHref}`}
               onClick={handleCall}
               aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
-              className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-2.5 text-[11px] font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:px-3 sm:text-xs"
+              className="btn-gold-secondary inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#262626] bg-[#0D0D0D] px-2.5 text-[11px] font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:px-3 sm:text-xs"
             >
               <Phone className="h-3.5 w-3.5 shrink-0 text-gold-400" aria-hidden="true" />
               <span className="whitespace-nowrap">{siteConfig.phoneDisplay}</span>
@@ -111,14 +111,14 @@ export default function Navbar() {
             <Link
               href="/?intent=start-project#contact"
               onClick={handleStartProject}
- className="hidden h-10 items-center rounded-lg bg-gold-metallic px-4 text-sm font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black lg:inline-flex"
+ className="hidden h-10 items-center rounded-lg bg-gold-metallic px-4 text-sm font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black lg:inline-flex"
             >
               Start a Project
             </Link>
 
             <button
               type="button"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-zinc-100 transition-colors hover:bg-white/5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#262626] bg-[#0D0D0D] text-[#FAFAFA] transition-colors hover:border-[#FFB800]/60 hover:bg-[#111111] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB800] lg:hidden"
               onClick={() => setIsOpen((open) => !open)}
               aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={isOpen}
@@ -133,14 +133,14 @@ export default function Navbar() {
       {isOpen && (
         <div
           id="mobile-menu"
-          className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-white/10 bg-black px-6 py-7 text-zinc-100 lg:hidden"
+          className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-[#262626] bg-black px-6 py-7 text-zinc-100 lg:hidden"
         >
           <div className="mx-auto flex max-w-6xl flex-col gap-1">
             <Link
               href="/"
               onClick={() => setIsOpen(false)}
               aria-current={pathname === "/" ? "page" : undefined}
-              className={`flex items-center justify-between border-b border-white/5 py-4 text-xl font-bold tracking-tight transition-colors ${
+              className={`flex items-center justify-between border-b border-[#1c1c1c] py-4 text-xl font-bold tracking-tight transition-colors ${
                 pathname === "/" ? "text-gold-400" : "text-white hover:text-gold-400"
               }`}
             >
@@ -154,7 +154,7 @@ export default function Navbar() {
                   href={link.href}
                   onClick={() => setIsOpen(false)}
                   aria-current={active ? "page" : undefined}
-                  className={`flex items-center justify-between border-b border-white/5 py-4 text-xl font-bold tracking-tight transition-colors ${
+                  className={`flex items-center justify-between border-b border-[#1c1c1c] py-4 text-xl font-bold tracking-tight transition-colors ${
                     active ? "text-gold-400" : "text-white hover:text-gold-400"
                   }`}
                 >
@@ -178,14 +178,14 @@ export default function Navbar() {
                   handleStartProject();
                   setIsOpen(false);
                 }}
- className="inline-flex h-12 items-center justify-center rounded-xl bg-gold-metallic px-6 text-sm font-bold text-black"
+ className="inline-flex h-12 items-center justify-center rounded-xl bg-gold-metallic px-6 text-sm font-bold text-white"
               >
                 Start a Project
               </Link>
               <Link
                 href="/?intent=book-consultation#contact"
                 onClick={() => setIsOpen(false)}
-                className="inline-flex h-12 items-center justify-center rounded-xl border border-white/15 px-6 text-sm font-bold text-white"
+                className="btn-gold-secondary inline-flex h-12 items-center justify-center rounded-xl border border-[#262626] px-6 text-sm font-bold text-white"
               >
                 Book a Free Consultation
               </Link>

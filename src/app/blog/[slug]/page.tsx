@@ -90,7 +90,7 @@ export default async function BlogPostPage({
       <article className="container mx-auto max-w-3xl px-6 py-12 md:py-16">
         <Link
           href="/blog"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-400 transition-colors hover:text-gold-400"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#A3A3A3] transition-colors hover:text-gold-400"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           All articles
@@ -100,7 +100,7 @@ export default async function BlogPostPage({
           {post.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-gold-300"
+              className="rounded-md border border-[#262626] bg-[#0D0D0D] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-gold-300"
             >
               {tag}
             </span>
@@ -110,8 +110,8 @@ export default async function BlogPostPage({
         <h1 className="mt-5 text-3xl font-extrabold leading-[1.1] tracking-[-0.035em] text-white sm:text-5xl">
           {post.title}
         </h1>
-        <p className="mt-4 text-base leading-relaxed text-zinc-400 sm:text-lg">{post.excerpt}</p>
-        <p className="mt-5 border-b border-white/10 pb-6 text-xs font-medium uppercase tracking-wider text-zinc-500">
+        <p className="mt-4 text-base leading-relaxed text-[#A3A3A3] sm:text-lg">{post.excerpt}</p>
+        <p className="mt-5 border-b border-[#262626] pb-6 text-xs font-medium uppercase tracking-wider text-zinc-500">
           By {siteConfig.legalName} · {formatPostDate(post.date)} · {post.readTime}
         </p>
 
@@ -148,7 +148,7 @@ export default async function BlogPostPage({
           <h2 className="text-2xl font-extrabold tracking-tight text-white">
             Have a project this applies to?
           </h2>
-          <p className="mt-2 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+          <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#A3A3A3] sm:text-base">
             Let&apos;s talk about your idea or challenge in a free consultation.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -156,7 +156,7 @@ export default async function BlogPostPage({
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "blog_article", post: post.slug }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
             >
               Book a Free Consultation
             </TrackedLink>
@@ -164,7 +164,7 @@ export default async function BlogPostPage({
               href="/?intent=start-project#contact"
               event="cta_click"
               eventParams={{ cta: "start_a_project", location: "blog_article", post: post.slug }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+              className="btn-gold-secondary inline-flex h-11 items-center justify-center rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
             >
               Start a Project
             </TrackedLink>

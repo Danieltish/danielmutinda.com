@@ -36,7 +36,7 @@ export default function ServicesPage() {
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.13),transparent_55%)]">
+      <section className="border-b border-[#262626] bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.13),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
           <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
             Services
@@ -44,7 +44,7 @@ export default function ServicesPage() {
           <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
             Technology services built around real business outcomes.
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#A3A3A3] sm:text-lg">
             From a single website to a full product platform, automation, infrastructure or team
             training — every engagement combines senior engineering, clear communication and
             practical business thinking.
@@ -54,7 +54,7 @@ export default function ServicesPage() {
               href="/?intent=request-quote#contact"
               event="cta_click"
               eventParams={{ cta: "request_quote", location: "services_page_hero" }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
             >
               Request a Quote
             </TrackedLink>
@@ -62,13 +62,13 @@ export default function ServicesPage() {
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "services_page_hero" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+              className="btn-gold-secondary inline-flex h-11 items-center justify-center rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
             >
               Book a Free Consultation
             </TrackedLink>
           </div>
-          <div className="mt-6 border-t border-white/10 pt-5">
-            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">
+          <div className="mt-6 border-t border-[#262626] pt-5">
+            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#A3A3A3]">
               Call, text (SMS) or WhatsApp me directly
             </p>
             <ContactActions location="services_page_hero" className="mt-3" />
@@ -80,7 +80,7 @@ export default function ServicesPage() {
         const categoryServices = services.filter((service) => service.category === category);
         if (categoryServices.length === 0) return null;
         return (
-          <section key={category} className="border-b border-white/5">
+          <section key={category} className="border-b border-[#1c1c1c]">
             <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
               <SectionHeading eyebrow={category} title={`${category} services`} />
               <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -99,7 +99,7 @@ export default function ServicesPage() {
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Not sure which service fits your need?
             </h2>
-            <p className="mt-2 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+            <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#A3A3A3] sm:text-base">
               Describe the problem and I&apos;ll recommend the right approach — whether that&apos;s a
               focused build, an integration, support or consulting.
             </p>
@@ -107,13 +107,13 @@ export default function ServicesPage() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link
               href="/?intent=general-inquiry#contact"
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
             >
               Talk to TISH
             </Link>
             <Link
               href="/projects"
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+              className="btn-gold-secondary inline-flex h-11 items-center justify-center rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
             >
               See Case Studies
             </Link>

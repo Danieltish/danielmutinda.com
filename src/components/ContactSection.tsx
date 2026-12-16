@@ -20,7 +20,7 @@ export default function ContactSection() {
         <div className="order-2 lg:order-1">
           <Suspense
             fallback={
-              <div className="rounded-3xl border border-white/10 bg-zinc-950/70 p-8 text-sm text-zinc-400">
+              <div className="rounded-3xl border border-[#262626] bg-[#111111] p-8 text-sm text-[#A3A3A3]">
                 Loading inquiry form…
               </div>
             }
@@ -36,30 +36,30 @@ export default function ContactSection() {
             href={`mailto:${siteConfig.email}`}
             event="email_click"
             eventParams={{ location: "contact_section" }}
-            className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40"
+            className="group flex items-center gap-4 rounded-2xl border border-[#262626] bg-[#111111] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40"
           >
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gold-500/10 text-gold-400 transition-colors group-hover:bg-gold-500 group-hover:text-black">
               <Mail className="h-5 w-5" aria-hidden="true" />
             </span>
             <span className="min-w-0">
               <span className="block text-base font-bold text-white">Email</span>
-              <span className="block truncate text-sm text-zinc-400">{siteConfig.email}</span>
+              <span className="block truncate text-sm text-[#A3A3A3]">{siteConfig.email}</span>
             </span>
           </TrackedLink>
 
-          <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-5">
+          <div className="flex items-center gap-4 rounded-2xl border border-[#262626] bg-[#111111] p-5">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white/5 text-zinc-300">
               <MapPin className="h-5 w-5" aria-hidden="true" />
             </span>
             <span>
               <span className="block text-base font-bold text-white">Location</span>
-              <span className="block text-sm text-zinc-400">{siteConfig.location} · Remote worldwide</span>
+              <span className="block text-sm text-[#A3A3A3]">{siteConfig.location} · Remote worldwide</span>
             </span>
           </div>
 
-          <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-5">
+          <div className="rounded-2xl border border-[#262626] bg-[#111111] p-5">
             <h3 className="text-sm font-bold uppercase tracking-wider text-white">What happens next</h3>
-            <ol className="mt-4 space-y-3 text-sm text-zinc-400">
+            <ol className="mt-4 space-y-3 text-sm text-[#A3A3A3]">
               <li className="flex gap-3">
                 <span className="font-mono text-xs font-bold text-gold-400">01</span>
                 I review your inquiry and confirm the key requirements.

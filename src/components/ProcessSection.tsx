@@ -14,11 +14,11 @@ export default function ProcessSection() {
         {processSteps.map((step) => (
           <li
             key={step.step}
-            className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-colors duration-300 hover:border-gold-500/30"
+            className="relative overflow-hidden rounded-2xl border border-[#262626] bg-[#111111] p-6 transition-colors duration-300 hover:border-gold-500/30"
           >
             <span className="font-mono text-xs font-bold tracking-[0.2em] text-gold-400">{step.step}</span>
             <h3 className="mt-3 text-lg font-bold tracking-tight text-white">{step.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-zinc-400">{step.description}</p>
+            <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">{step.description}</p>
           </li>
         ))}
       </ol>

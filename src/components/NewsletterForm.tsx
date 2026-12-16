@@ -50,9 +50,9 @@ export default function NewsletterForm() {
   }
 
   return (
-    <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+    <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
       <h3 className="text-lg font-bold tracking-tight text-white">Get practical insights</h3>
-      <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">
+      <p className="mt-1.5 text-sm leading-relaxed text-[#A3A3A3]">
         Occasional notes on software, AI, product development and digital growth. No spam.
       </p>
       <form onSubmit={handleSubmit} className="mt-5 flex flex-col gap-3 sm:flex-row">
@@ -67,7 +67,7 @@ export default function NewsletterForm() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@company.com"
-          className="h-11 flex-1 rounded-xl border border-white/15 bg-black/40 px-4 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-gold-500"
+          className="h-11 flex-1 rounded-xl border border-[#262626] bg-[#0D0D0D] px-4 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-gold-500"
         />
         <input
           type="text"
@@ -82,7 +82,7 @@ export default function NewsletterForm() {
         <button
           type="submit"
           disabled={status === "submitting"}
- className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors disabled:cursor-not-allowed disabled:opacity-60"
+ className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === "submitting" ? (
             <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
@@ -96,7 +96,7 @@ export default function NewsletterForm() {
         <p
           role="status"
           className={`mt-3 text-sm ${
-            status === "success" ? "text-emerald-400" : status === "error" ? "text-red-400" : "text-zinc-400"
+            status === "success" ? "text-emerald-400" : status === "error" ? "text-red-400" : "text-[#A3A3A3]"
           }`}
         >
           {message}

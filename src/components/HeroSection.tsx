@@ -6,20 +6,20 @@ import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
-    <section id="home" className="relative overflow-hidden scroll-mt-24">
+    <section id="home" className="hero-atmosphere relative overflow-hidden scroll-mt-24">
       <div
         aria-hidden="true"
- className="pointer-events-none absolute -top-40 right-[-10%] h-[480px] w-[480px] rounded-full bg-gold-500/[0.13] blur-[120px]"
+ className="pointer-events-none absolute -top-40 right-[-10%] h-[480px] w-[480px] rounded-full bg-[#FFB800]/[0.07] blur-[120px]"
       />
 
       <div className="container relative mx-auto max-w-6xl px-6 pb-14 pt-12 md:pb-16 md:pt-20 lg:pb-20 lg:pt-24">
         <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16">
           {/* Left: Positioning & CTAs */}
           <div className="flex flex-col items-start text-left">
-            <div className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-gold-500/25 bg-gold-500/[0.06] px-3.5 py-1.5 text-xs font-medium tracking-wide text-zinc-200">
+            <div className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-[#FFB800]/60 bg-[#FFB800]/[0.07] px-3.5 py-1.5 text-xs font-medium tracking-wide text-[#FAFAFA] shadow-[0_0_18px_rgba(255,184,0,0.16)]">
               <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold-400 opacity-75" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-gold-500" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FFD54A] opacity-75" />
+                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#FFB800] shadow-[0_0_10px_rgba(255,184,0,0.95)]" />
               </span>
               TISH · Available for projects, consulting &amp; training
             </div>
@@ -33,11 +33,34 @@ export default function HeroSection() {
               style={{ animationDelay: "70ms" }}
             >
               Technology that moves your business{" "}
-              <span className="text-gold-metallic drop-shadow-[0_0_18px_rgba(232,166,0,0.18)]">forward.</span>
+              <span className="relative inline-block">
+                <span className="text-gold-metallic">forward.</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 260 14"
+                  preserveAspectRatio="none"
+                  className="gold-underline pointer-events-none absolute -bottom-2 left-0 h-3 w-full"
+                >
+                  <defs>
+                    <linearGradient id="gold-underline" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stopColor="#FFF0A3" />
+                      <stop offset="55%" stopColor="#FFD54A" />
+                      <stop offset="100%" stopColor="#FFB800" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M4 9 C 66 2, 178 2, 256 8"
+                    fill="none"
+                    stroke="url(#gold-underline)"
+                    strokeWidth="3"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </span>
             </h1>
 
             <p
-              className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg"
+              className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-[#A3A3A3] sm:text-lg"
               style={{ animationDelay: "140ms" }}
             >
               I&apos;m Daniel Mutinda — known as <strong className="font-semibold text-zinc-200">TISH</strong>.
@@ -53,7 +76,7 @@ export default function HeroSection() {
                 href="/?intent=start-project#contact"
                 event="cta_click"
                 eventParams={{ cta: "start_a_project", location: "hero" }}
- className="inline-flex h-12 w-full items-center justify-center rounded-xl bg-gold-metallic px-6 text-sm font-bold text-black shadow-lg shadow-gold-500/20 transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-gold-500/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:w-auto"
+ className="inline-flex h-12 w-full items-center justify-center rounded-xl bg-gold-metallic px-6 text-sm font-bold text-white shadow-lg shadow-gold-500/20 transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-gold-500/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:w-auto"
               >
                 Start a Project
                 <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -62,17 +85,17 @@ export default function HeroSection() {
                 href="/?intent=book-consultation#contact"
                 event="cta_click"
                 eventParams={{ cta: "book_consultation", location: "hero" }}
-                className="inline-flex h-12 w-full items-center justify-center rounded-xl border border-white/15 bg-white/[0.03] px-6 text-sm font-bold text-white transition-all duration-300 hover:border-gold-500/50 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:w-auto"
+                className="btn-gold-secondary inline-flex h-12 w-full items-center justify-center rounded-xl border border-[#262626] bg-[#0D0D0D] px-6 text-sm font-bold text-white transition-all duration-300 hover:border-gold-500/50 hover:bg-[#181818] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:w-auto"
               >
                 Book a Free Consultation
               </TrackedLink>
             </div>
 
             <div
-              className="animate-fade-up mt-7 w-full max-w-xl rounded-2xl border border-white/10 bg-white/[0.02] px-4 py-4 sm:px-5"
+              className="animate-fade-up mt-7 w-full max-w-xl rounded-2xl border border-[#262626] bg-[#111111] px-4 py-4 sm:px-5"
               style={{ animationDelay: "280ms" }}
             >
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#A3A3A3]">
                 Call, text (SMS) or WhatsApp me directly
               </p>
               <ContactActions location="hero" className="mt-3" />
@@ -89,10 +112,10 @@ export default function HeroSection() {
           >
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_35%,rgba(232,160,0,0.28),rgba(255,150,0,0.1)_45%,transparent_68%)] blur-2xl"
+              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_35%,rgba(255,184,0,0.2),transparent_68%)] blur-2xl"
             />
-            <div className="bg-gold-metallic rounded-[2rem] p-[1.5px] shadow-2xl shadow-gold-950/40">
-              <div className="group relative aspect-[4/5] overflow-hidden rounded-[calc(2rem-1.5px)] bg-zinc-950">
+            <div className="gold-frame rounded-[2rem] p-[1.5px] shadow-2xl shadow-gold-950/40">
+              <div className="group relative aspect-[4/5] overflow-hidden rounded-[calc(2rem-1.5px)] bg-[#111111]">
                 <Image
                   src="/profile.jpg"
                   alt="Daniel Mutinda, also known as TISH"
@@ -109,7 +132,7 @@ export default function HeroSection() {
                   </div>
                   <span
                     aria-hidden="true"
-                    className="h-2 w-2 rounded-full bg-gold-400 shadow-[0_0_12px_rgba(240,192,64,0.85)]"
+                    className="h-2 w-2 rounded-full bg-[#FFB800] shadow-[0_0_10px_rgba(255,184,0,0.9)]"
                   />
                 </div>
               </div>

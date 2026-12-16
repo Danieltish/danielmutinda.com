@@ -71,15 +71,15 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="mt-0 w-full border-t border-gold-500/15 bg-black pb-10 pt-14 text-zinc-100">
+    <footer className="mt-0 w-full border-t border-[#262626] bg-[#050505] pb-10 pt-14 text-[#FAFAFA]">
       <div className="container mx-auto max-w-6xl px-6">
-        <div className="grid gap-10 border-b border-white/10 pb-10 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr]">
+        <div className="grid gap-10 border-b border-[#262626] pb-10 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr]">
           {/* Brand */}
           <div>
             <Link href="/" className="inline-flex items-baseline">
               <span className="text-gold-metallic text-2xl font-extrabold tracking-[-0.04em]">TISH.</span>
             </Link>
-            <p className="mt-1 text-sm font-medium text-zinc-400">
+            <p className="mt-1 text-sm font-medium text-[#A3A3A3]">
               Daniel Mutinda · Software Engineer, Product Builder &amp; Technology Consultant
             </p>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-zinc-500">
@@ -89,7 +89,7 @@ export default function Footer() {
             <div className="mt-5 flex flex-wrap gap-2">
               <Link
                 href="/?intent=start-project#contact"
- className="inline-flex h-10 items-center rounded-lg bg-gold-metallic px-4 text-xs font-bold text-black transition-colors "
+ className="inline-flex h-10 items-center rounded-lg bg-gold-metallic px-4 text-xs font-bold text-white transition-colors "
               >
                 Start a Project
               </Link>
@@ -97,7 +97,7 @@ export default function Footer() {
                 href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-white/15 px-4 text-xs font-bold text-white transition-colors hover:border-[#25D366]/50 hover:bg-[#25D366]/10"
+                className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#25D366]/40 bg-[#0D0D0D] px-4 text-xs font-bold text-[#25D366] transition-colors hover:border-[#25D366] hover:bg-[#25D366]/10"
               >
                 <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                 WhatsApp
@@ -107,13 +107,13 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">Services</h3>
+            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[#A3A3A3]">Services</h3>
             <ul className="mt-4 space-y-2.5">
               {primaryServices.map((service) => (
                 <li key={service.href}>
                   <Link
                     href={service.href}
-                    className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
+                    className="text-sm text-[#A3A3A3] transition-colors hover:text-gold-400"
                   >
                     {service.name}
                   </Link>
@@ -124,13 +124,13 @@ export default function Footer() {
 
           {/* Company */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">Explore</h3>
+            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[#A3A3A3]">Explore</h3>
             <ul className="mt-4 space-y-2.5">
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
+                    className="text-sm text-[#A3A3A3] transition-colors hover:text-gold-400"
                   >
                     {link.name}
                   </Link>
@@ -141,7 +141,7 @@ export default function Footer() {
                   href={academyRegistrationUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
+                  className="text-sm text-[#A3A3A3] transition-colors hover:text-gold-400"
                 >
                   TISH Academy Registration
                 </a>
@@ -150,7 +150,7 @@ export default function Footer() {
                 <a
                   href="/tish-company-profile.pdf"
                   download
-                  className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
+                  className="text-sm text-[#A3A3A3] transition-colors hover:text-gold-400"
                 >
                   Company Profile (PDF)
                 </a>
@@ -160,8 +160,8 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">Contact</h3>
-            <ul className="mt-4 space-y-3 text-sm text-zinc-400">
+            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[#A3A3A3]">Contact</h3>
+            <ul className="mt-4 space-y-3 text-sm text-[#A3A3A3]">
               <li>
                 <a href={`mailto:${siteConfig.email}`} className="flex items-start gap-2.5 transition-colors hover:text-gold-400">
                   <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden="true" />
@@ -193,7 +193,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={link.name}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40 hover:text-white"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-[#262626] bg-[#0D0D0D] text-[#A3A3A3] transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40 hover:text-white"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"

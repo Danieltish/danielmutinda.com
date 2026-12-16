@@ -38,7 +38,7 @@ export default function BlogPage() {
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.13),transparent_55%)]">
+      <section className="border-b border-[#262626] bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.13),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
           <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
             Insights &amp; Resources
@@ -46,7 +46,7 @@ export default function BlogPage() {
           <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
             Practical ideas for building better digital products.
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#A3A3A3] sm:text-lg">
             Notes from building and maintaining software products, applying AI in real work, and
             helping people and organizations grow with technology.
           </p>
@@ -58,13 +58,13 @@ export default function BlogPage() {
           {posts.map((post) => (
             <article
               key={post.slug}
-              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-all duration-300 hover:border-gold-500/30 sm:p-8"
+              className="group rounded-2xl border border-[#262626] bg-[#111111] p-6 transition-all duration-300 hover:border-gold-500/30 sm:p-8"
             >
               <div className="flex flex-wrap gap-2">
                 {post.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-md border border-white/10 bg-black/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400"
+                    className="rounded-md border border-[#262626] bg-black/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#A3A3A3]"
                   >
                     {tag}
                   </span>
@@ -73,7 +73,7 @@ export default function BlogPage() {
               <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-white transition-colors group-hover:text-gold-400">
                 <Link href={`/blog/${post.slug}`}>{post.title}</Link>
               </h2>
-              <p className="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+              <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#A3A3A3] sm:text-base">
                 {post.excerpt}
               </p>
               <div className="mt-5 flex flex-wrap items-center justify-between gap-3">

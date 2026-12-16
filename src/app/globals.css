@@ -13,8 +13,8 @@
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
 
-  /* Metallic gold design tokens (mapped to centralized variables in :root) */
-  --color-gold: var(--gold-500);
+  /* Gold accent tokens */
+  --color-gold: var(--gold-primary);
   --color-gold-100: var(--gold-100);
   --color-gold-200: var(--gold-200);
   --color-gold-300: var(--gold-300);
@@ -31,66 +31,48 @@
 }
 
 :root {
+  /* Core palette */
   --background: #050505;
+  --secondary-background: #0d0d0d;
   --foreground: #fafafa;
-  --card: #0a0a09;
-  --muted: #171614;
-  --muted-foreground: #a6a29a;
-  --border: #29251e;
-  --input: #29251e;
-  --ring: var(--gold-400);
-  --primary: var(--gold-500);
-  --primary-foreground: #0a0a0a;
+  --card: #111111;
+  --muted: #0d0d0d;
+  --muted-foreground: #a3a3a3;
+  --border: #262626;
+  --input: #262626;
+  --ring: #ffb800;
+  --primary: #ffb800;
+  --primary-foreground: #ffffff;
+  --whatsapp: #25d366;
   color-scheme: dark;
 
-  /* Signature polished 24-karat gold palette (single source of truth) */
-  --gold-50: #fffbea;
-  --gold-100: #fff3c4;
-  --gold-200: #fbe396;
-  --gold-300: #f9d66a;
-  --gold-400: #f0c040;
-  --gold-500: #e0a80f;
-  --gold-600: #c48205;
-  --gold-700: #9a5a00;
-  --gold-800: #6f3b00;
-  --gold-900: #4a2300;
-  --gold-950: #1f0d00;
-  --gold-bright: #ffd24a;
-  --gold-bright-2: #f5b800;
-  --gold-highlight: #fff6d1;
-  --gold-hot: #fffbe8;
-  --gold-amber: #b86900;
-  --gold-bronze: #5a2600;
+  /* Warm gold palette */
+  --gold-primary: #ffb800;
+  --gold-bright: #ffd54a;
+  --gold-highlight: #fff0a3;
+  --gold-deep: #e69a00;
+  --gold-amber: #b87500;
 
-  /* Core reflective gold used by frames, borders and surfaces */
-  --gradient-gold: linear-gradient(
-    135deg,
-    #4a2200 0%,
-    #9a5200 4%,
-    #d98e00 9%,
-    #f5bd1a 14%,
-    #fff4c8 18%,
-    #f7c51a 22%,
-    #e8a900 27%,
-    #b86900 33%,
-    #fff3c4 38%,
-    #f0b000 43%,
-    #c97f00 48%,
-    #5a2600 53%,
-    #b86900 58%,
-    #e8a900 64%,
-    #fff6d1 69%,
-    #f5bd1a 74%,
-    #d98e00 80%,
-    #a85e00 85%,
-    #f0b000 90%,
-    #fff3c4 94%,
-    #c97f00 98%,
-    #5a2600 100%
+  --gold-50: #fffbe8;
+  --gold-100: #fff0a3;
+  --gold-200: #ffe27a;
+  --gold-300: #ffd54a;
+  --gold-400: #ffb800;
+  --gold-500: #ffb800;
+  --gold-600: #e69a00;
+  --gold-700: #b87500;
+  --gold-800: #8a5600;
+  --gold-900: #4a2f00;
+  --gold-950: #1f1400;
+
+  --gold-text-gradient: linear-gradient(
+    180deg,
+    #fff0a3 0%,
+    #ffd54a 35%,
+    #ffb800 70%,
+    #e69a00 100%
   );
-  --gold-text: var(--gold-400);
-  --gold-border: rgba(238, 192, 71, 0.38);
-  --gold-glow: rgba(225, 145, 22, 0.22);
+  --gold-glow: rgba(255, 184, 0, 0.35);
 }
 
 html {
@@ -104,184 +86,128 @@ body {
 }
 
 ::selection {
-  background: rgba(225, 145, 22, 0.38);
+  background: rgba(255, 184, 0, 0.3);
   color: #ffffff;
 }
 
-/* Glossy 24k gold surface for buttons, frames and brand accents */
-.bg-gold-metallic {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background-color: var(--gold-500);
-  background-image:
-    linear-gradient(
-      180deg,
-      rgba(255, 252, 235, 0.96) 0%,
-      rgba(255, 245, 204, 0.55) 9%,
-      rgba(255, 255, 255, 0.06) 28%,
-      rgba(120, 58, 0, 0.12) 68%,
-      rgba(58, 26, 0, 0.48) 100%
-    ),
-    linear-gradient(
-      112deg,
-      rgba(255, 255, 255, 0) 30%,
-      rgba(255, 255, 255, 0.28) 39%,
-      rgba(255, 252, 235, 0.96) 45%,
-      rgba(255, 244, 196, 0.62) 49%,
-      rgba(255, 255, 255, 0.06) 55%,
-      rgba(255, 255, 255, 0) 64%
-    ),
-    var(--gradient-gold);
-  background-size: 100% 100%, 230% 100%, 185% 185%;
-  background-position: 0 0, 0% 0, 0% 50%;
-  box-shadow:
-    inset 0 1px 0 #ffffff,
-    inset 1px 0 0 rgba(255, 255, 255, 0.36),
-    inset 0 -1px 0 rgba(58, 26, 0, 0.72),
-    0 0 0 1px rgba(255, 224, 130, 0.3),
-    0 0 14px rgba(240, 168, 0, 0.24),
-    0 8px 24px -12px rgba(214, 138, 0, 0.5);
-  transition:
-    background-position 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 0.25s ease,
-    box-shadow 0.3s ease;
+/* Atmospheric hero lighting */
+.hero-atmosphere {
+  background:
+    radial-gradient(ellipse at 85% 15%, rgba(255, 184, 0, 0.1), transparent 45%),
+    radial-gradient(ellipse at 15% 85%, rgba(255, 184, 0, 0.06), transparent 40%),
+    #050505;
 }
 
-.bg-gold-metallic::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background: radial-gradient(
-    ellipse at 22% 10%,
-    #ffffff,
-    rgba(255, 244, 196, 0.55) 22%,
-    transparent 52%
-  );
-  pointer-events: none;
-}
-
-.bg-gold-metallic::after {
-  content: "";
-  position: absolute;
-  top: -70%;
-  bottom: -70%;
-  left: -32%;
-  width: 16%;
-  z-index: -1;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 251, 230, 0.95),
-    transparent
-  );
-  transform: rotate(22deg) translateX(0);
-  pointer-events: none;
-  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.bg-gold-metallic:hover {
-  background-position: 0 0, 100% 0, 100% 50%;
-  filter: brightness(1.06) contrast(1.06) saturate(1.05);
-  box-shadow:
-    inset 0 1px 0 #ffffff,
-    inset 1px 0 0 rgba(255, 255, 255, 0.42),
-    inset 0 -1px 0 rgba(58, 26, 0, 0.68),
-    0 0 0 1px rgba(255, 224, 130, 0.36),
-    0 0 20px rgba(240, 168, 0, 0.34),
-    0 10px 26px -12px rgba(214, 138, 0, 0.55);
-}
-
-.bg-gold-metallic:hover::after {
-  transform: rotate(22deg) translateX(620%);
-}
-
-/* Luminous reflective gold text for highlighted headings and wordmarks */
+/* Warm luminous gold text for the logo and highlighted headline words */
 .text-gold-metallic {
-  color: var(--gold-text);
+  color: var(--gold-bright);
 }
 
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
   .text-gold-metallic {
-    background-image:
-      linear-gradient(
-        104deg,
-        rgba(255, 255, 255, 0) 31%,
-        rgba(255, 252, 235, 0.96) 43%,
-        rgba(255, 255, 255, 0.35) 49%,
-        rgba(255, 255, 255, 0) 59%
-      ),
-      linear-gradient(
-        180deg,
-        rgba(255, 251, 230, 0.95) 0%,
-        rgba(255, 244, 196, 0.38) 18%,
-        rgba(255, 255, 255, 0) 46%,
-        rgba(90, 46, 0, 0.12) 100%
-      ),
-      var(--gradient-gold);
+    background: var(--gold-text-gradient);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
     -webkit-text-fill-color: transparent;
-    filter:
-      drop-shadow(0 1px 0 rgba(255, 255, 255, 0.65))
-      drop-shadow(0 0 6px rgba(255, 236, 160, 0.4))
-      drop-shadow(0 0 12px rgba(240, 168, 0, 0.24))
-      drop-shadow(0 6px 16px rgba(0, 0, 0, 0.36));
+    filter: drop-shadow(0 0 10px rgba(255, 184, 0, 0.35));
   }
 }
 
-/* Luminous translucent gold panels with a reflective border */
-.gold-panel {
-  position: relative;
-  border: 1px solid transparent;
+/* Premium glowing primary button */
+.bg-gold-metallic {
   background:
-    linear-gradient(
-        135deg,
-        rgba(245, 196, 66, 0.1) 0%,
-        rgba(24, 16, 5, 0.72) 42%,
-        rgba(5, 5, 5, 0.92) 100%
-      )
-      padding-box,
-    linear-gradient(
-        135deg,
-        rgba(255, 246, 209, 0.74) 0%,
-        rgba(224, 138, 0, 0.5) 22%,
-        rgba(255, 215, 0, 0.34) 44%,
-        rgba(138, 66, 0, 0.45) 66%,
-        rgba(255, 252, 230, 0.55) 100%
-      )
-      border-box;
+    radial-gradient(ellipse at top left, rgba(255, 184, 0, 0.3), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(255, 184, 0, 0.35), transparent 50%),
+    linear-gradient(135deg, #382000, #100c04 50%, #382000);
+  border: 1.5px solid #ffb800;
+  border-radius: 14px;
   box-shadow:
-    inset 0 1px 0 rgba(255, 251, 224, 0.18),
-    0 0 26px -18px rgba(232, 160, 0, 0.42),
-    0 24px 60px -40px rgba(0, 0, 0, 0.9);
+    0 0 8px rgba(255, 184, 0, 0.45),
+    0 0 24px rgba(255, 184, 0, 0.18),
+    inset 0 0 12px rgba(255, 184, 0, 0.12);
+  color: #ffffff;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
 }
 
-/* Refined glowing gold icon tile */
-.gold-icon-tile {
-  color: var(--gold-400);
-  border-color: rgba(240, 192, 64, 0.42);
-  background:
-    radial-gradient(circle at 24% 14%, rgba(255, 255, 255, 0.65), transparent 46%),
-    radial-gradient(circle at 78% 88%, rgba(255, 190, 0, 0.18), transparent 55%),
-    linear-gradient(135deg, rgba(255, 214, 0, 0.22), rgba(138, 66, 0, 0.1));
+.bg-gold-metallic:hover {
+  border-color: #ffd54a;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 0 14px -6px rgba(232, 160, 0, 0.44),
-    0 0 0 1px rgba(90, 46, 0, 0.12);
+    0 0 12px rgba(255, 184, 0, 0.58),
+    0 0 30px rgba(255, 184, 0, 0.22),
+    inset 0 0 16px rgba(255, 184, 0, 0.18);
+}
+
+/* Minimal dark secondary button with thin gold border */
+.btn-gold-secondary {
+  background: #0d0d0d;
+  border: 1px solid rgba(255, 184, 0, 0.55);
+  color: #fafafa;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 163, 0.08);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.btn-gold-secondary:hover {
+  background: #111111;
+  border-color: #ffb800;
+  box-shadow:
+    inset 0 0 10px rgba(255, 184, 0, 0.08),
+    0 0 14px rgba(255, 184, 0, 0.16);
+}
+
+/* Dark illuminated panel with subtle gold accent */
+.gold-panel {
+  background:
+    radial-gradient(ellipse at top left, rgba(255, 184, 0, 0.08), transparent 55%),
+    linear-gradient(135deg, #111111 0%, #0d0d0d 55%, #0a0a0a 100%);
+  border: 1px solid rgba(255, 184, 0, 0.24);
+  box-shadow:
+    0 0 30px -20px rgba(255, 184, 0, 0.45),
+    inset 0 1px 0 rgba(255, 240, 163, 0.06);
+}
+
+.gold-frame {
+  background: linear-gradient(
+    180deg,
+    #fff0a3 0%,
+    #ffd54a 35%,
+    #ffb800 70%,
+    #e69a00 100%
+  );
+  box-shadow:
+    0 0 24px rgba(255, 184, 0, 0.22),
+    inset 0 0 12px rgba(255, 184, 0, 0.12);
+}
+
+.gold-underline {
+  filter: drop-shadow(0 0 6px rgba(255, 184, 0, 0.35));
+}
+
+/* Refined gold icon tile */
+.gold-icon-tile {
+  color: var(--gold-primary);
+  border-color: rgba(255, 184, 0, 0.32);
+  background:
+    radial-gradient(circle at 30% 20%, rgba(255, 184, 0, 0.18), transparent 55%),
+    #111111;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 240, 163, 0.08),
+    0 0 14px -6px rgba(255, 184, 0, 0.28);
 }
 
 .group:hover .gold-icon-tile {
   color: #0a0a0a;
-  border-color: rgba(255, 246, 209, 0.74);
-  background: var(--gradient-gold);
+  border-color: #ffb800;
+  background: linear-gradient(135deg, #ffd54a, #ffb800);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    0 0 18px rgba(232, 160, 0, 0.44),
-    0 8px 20px -12px rgba(255, 166, 0, 0.65);
+    inset 0 1px 0 rgba(255, 240, 163, 0.5),
+    0 0 18px rgba(255, 184, 0, 0.32);
 }
 
 @keyframes fade-up {
@@ -306,7 +232,9 @@ body {
   .animate-fade-up {
     animation: none;
   }
-  .bg-gold-metallic {
+  .bg-gold-metallic,
+  .btn-gold-secondary,
+  .gold-icon-tile {
     transition: none;
   }
 }

@@ -26,7 +26,7 @@ export default function ProjectsExplorer({ projects }: { projects: Project[] }) 
               className={`rounded-full border px-4 py-2 text-xs font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 ${
                 active
                   ? "border-gold-500 bg-gold-500/15 text-gold-300"
-                  : "border-white/10 bg-white/[0.02] text-zinc-400 hover:border-white/20 hover:text-white"
+                  : "border-[#262626] bg-[#111111] text-[#A3A3A3] hover:border-[#262626] hover:text-white"
               }`}
             >
               {category}

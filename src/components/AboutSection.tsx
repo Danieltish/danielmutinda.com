@@ -23,7 +23,7 @@ export default function AboutSection() {
       <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         {/* Visual */}
         <div className="relative order-1 w-full lg:order-2">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] border border-white/10 bg-zinc-950 shadow-2xl sm:aspect-[4/3]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] border border-[#262626] bg-[#111111] shadow-2xl sm:aspect-[4/3]">
             <Image
               src="/coding-setup.jpg"
               alt="Code on a developer workspace"
@@ -36,7 +36,7 @@ export default function AboutSection() {
               {roles.map((role) => (
                 <span
                   key={role}
-                  className="rounded-full border border-white/10 bg-black/60 px-3 py-1 text-[11px] font-semibold text-zinc-200 backdrop-blur-md"
+                  className="rounded-full border border-[#262626] bg-black/60 px-3 py-1 text-[11px] font-semibold text-zinc-200 backdrop-blur-md"
                 >
                   {role}
                 </span>
@@ -54,7 +54,7 @@ export default function AboutSection() {
             Daniel Mutinda — engineer, builder, consultant and educator.
           </h2>
 
-          <div className="mt-5 space-y-4 text-base leading-relaxed text-zinc-400">
+          <div className="mt-5 space-y-4 text-base leading-relaxed text-[#A3A3A3]">
             <p>
               I&apos;m Daniel Mutinda, known professionally as <strong className="font-semibold text-zinc-200">TISH</strong>.
               I work at the intersection of technology, finance and business — helping people and
@@ -86,14 +86,14 @@ export default function AboutSection() {
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "about" }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
               Book a Consultation
             </TrackedLink>
             <a
               href="/tish-company-profile.pdf"
               download
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+              className="btn-gold-secondary inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
               Download Company Profile

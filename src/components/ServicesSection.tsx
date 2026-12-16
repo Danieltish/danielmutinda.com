@@ -5,7 +5,7 @@ import { services } from "@/data/services";
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="border-y border-white/10 bg-white/[0.015] scroll-mt-24">
+    <section id="services" className="border-y border-[#262626] bg-[#0D0D0D] scroll-mt-24">
       <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
@@ -18,7 +18,7 @@ export default function ServicesSection() {
               href="/?intent=request-quote#contact"
               event="cta_click"
               eventParams={{ cta: "request_quote", location: "services_section" }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
               Request a Quote
             </TrackedLink>
@@ -26,7 +26,7 @@ export default function ServicesSection() {
               href="/services"
               event="cta_click"
               eventParams={{ cta: "view_all_services", location: "services_section" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+              className="btn-gold-secondary inline-flex h-11 items-center justify-center rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
             >
               View All Services
             </TrackedLink>

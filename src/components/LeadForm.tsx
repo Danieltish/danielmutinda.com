@@ -24,7 +24,7 @@ const initialFields = {
 };
 
 const inputClass =
-  "flex h-11 w-full rounded-lg border border-white/15 bg-black/40 px-3.5 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500";
+  "flex h-11 w-full rounded-lg border border-[#262626] bg-[#0D0D0D] px-3.5 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500";
 
 const labelClass = "text-xs font-semibold uppercase tracking-wider text-zinc-300";
 
@@ -141,14 +141,14 @@ export default function LeadForm() {
   }
 
   return (
-    <div className="rounded-3xl border border-white/10 bg-zinc-950/70 p-6 sm:p-8">
+    <div className="rounded-3xl border border-[#262626] bg-[#111111] p-6 sm:p-8">
       <Suspense fallback={null}>
         <QuerySync onChange={handleQueryChange} />
       </Suspense>
       <h3 className="text-xl font-bold tracking-tight text-white sm:text-2xl">
         Project Inquiry &amp; Consultation
       </h3>
-      <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">
+      <p className="mt-1.5 text-sm leading-relaxed text-[#A3A3A3]">
         Tell me what you are building or what you need help with. First consultation is free.
       </p>
 
@@ -321,7 +321,7 @@ export default function LeadForm() {
             rows={5}
             value={fields.message}
             onChange={(e) => updateField("message", e.target.value)}
-            className="flex w-full resize-y rounded-lg border border-white/15 bg-black/40 px-3.5 py-3 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500"
+            className="flex w-full resize-y rounded-lg border border-[#262626] bg-[#0D0D0D] px-3.5 py-3 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500"
             placeholder="Describe your idea, current challenge, must-have features or training goals..."
           />
         </div>
@@ -337,14 +337,14 @@ export default function LeadForm() {
           className="hidden"
         />
 
-        <label className="flex items-start gap-3 text-xs leading-relaxed text-zinc-400">
+        <label className="flex items-start gap-3 text-xs leading-relaxed text-[#A3A3A3]">
           <input
             type="checkbox"
             name="consent"
             required
             checked={fields.consent}
             onChange={(e) => updateField("consent", e.target.checked)}
-            className="mt-0.5 h-4 w-4 shrink-0 rounded border-white/20 bg-black accent-gold-600"
+            className="mt-0.5 h-4 w-4 shrink-0 rounded border-[#262626] bg-black accent-gold-600"
           />
           <span>
             I consent to TISH using the details above to respond to my inquiry and manage related
@@ -359,7 +359,7 @@ export default function LeadForm() {
         <button
           type="submit"
           disabled={status === "submitting"}
- className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-gold-metallic px-7 text-sm font-bold text-black shadow-lg shadow-gold-500/20 transition-all duration-300 hover:scale-[1.01] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black disabled:cursor-not-allowed disabled:opacity-60"
+ className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-gold-metallic px-7 text-sm font-bold text-white shadow-lg shadow-gold-500/20 transition-all duration-300 hover:scale-[1.01] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === "submitting" ? (
             <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />

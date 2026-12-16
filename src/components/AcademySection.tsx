@@ -25,13 +25,13 @@ export default function AcademySection() {
                 href={academyRegistrationUrl}
                 event="cta_click"
                 eventParams={{ cta: "academy_register", location: "academy_section" }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               >
                 Register for TISH Academy
               </TrackedLink>
               <Link
                 href="/academy"
-                className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+                className="btn-gold-secondary inline-flex h-11 items-center justify-center rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
               >
                 Explore Academy
               </Link>
@@ -40,7 +40,7 @@ export default function AcademySection() {
 
           <Link
             href="/academy"
-            className="group mx-auto block w-full max-w-sm overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl shadow-gold-950/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40"
+            className="group mx-auto block w-full max-w-sm overflow-hidden rounded-3xl border border-[#262626] bg-black shadow-2xl shadow-gold-950/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40"
             aria-label="Explore TISH Academy"
           >
             <div className="relative aspect-[1199/1312] overflow-hidden">
@@ -52,7 +52,7 @@ export default function AcademySection() {
                 className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
               />
             </div>
-            <div className="flex items-center justify-between border-t border-white/10 px-4 py-3">
+            <div className="flex items-center justify-between border-t border-[#262626] px-4 py-3">
               <span className="text-xs font-semibold text-zinc-300">TISH Academy training areas</span>
               <span className="text-xs font-bold text-gold-400">Explore →</span>
             </div>

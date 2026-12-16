@@ -88,7 +88,7 @@ export default async function ProjectPage({
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.12),transparent_55%)]">
+      <section className="border-b border-[#262626] bg-[radial-gradient(circle_at_top_right,rgba(232,166,0,0.12),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
             <Link href="/" className="transition-colors hover:text-zinc-300">
@@ -110,7 +110,7 @@ export default async function ProjectPage({
               <h1 className="mt-4 text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
                 {project.name}
               </h1>
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-[#A3A3A3] sm:text-lg">
                 {project.tagline}
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -118,7 +118,7 @@ export default async function ProjectPage({
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
- className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
                 >
                   {project.linkLabel}
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -129,7 +129,7 @@ export default async function ProjectPage({
                   }#contact`}
                   event="cta_click"
                   eventParams={{ cta: "start_a_project", location: "project_case_study", project: project.slug }}
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
+                  className="btn-gold-secondary inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-[#262626] px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#151515]"
                 >
                   Build Something Similar
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -137,7 +137,7 @@ export default async function ProjectPage({
               </div>
             </div>
 
-            <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-950">
+            <div className="relative overflow-hidden rounded-3xl border border-[#262626] bg-[#111111]">
               {project.image ? (
                 <div className="relative aspect-[16/10]">
                   <Image
@@ -151,7 +151,7 @@ export default async function ProjectPage({
                 </div>
               ) : (
                 <div className="flex aspect-[16/10] items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(232,166,0,0.18),transparent_60%)] p-10">
-                  <div className="flex h-32 w-32 items-center justify-center rounded-3xl border border-white/10 bg-black/50 p-5 shadow-2xl">
+                  <div className="flex h-32 w-32 items-center justify-center rounded-3xl border border-[#262626] bg-black/50 p-5 shadow-2xl">
                     <Image
                       src={project.logo}
                       alt={`${project.name} logo`}
@@ -162,7 +162,7 @@ export default async function ProjectPage({
                   </div>
                 </div>
               )}
-              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 px-4 py-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#262626] px-4 py-3">
                 <span className="text-xs text-zinc-500">Live link</span>
                 <a
                   href={project.link}
@@ -183,20 +183,20 @@ export default async function ProjectPage({
           <div className="space-y-8">
             <div>
               <h2 className="text-2xl font-extrabold tracking-tight text-white">Overview</h2>
-              <p className="mt-3 text-base leading-relaxed text-zinc-400">{project.description}</p>
+              <p className="mt-3 text-base leading-relaxed text-[#A3A3A3]">{project.description}</p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
               <h2 className="text-lg font-bold text-white">The problem</h2>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400 sm:text-base">{project.problem}</p>
+              <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3] sm:text-base">{project.problem}</p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
               <h2 className="text-lg font-bold text-white">The approach</h2>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400 sm:text-base">{project.approach}</p>
+              <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3] sm:text-base">{project.approach}</p>
             </div>
           </div>
 
           <div className="space-y-6">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
               <h2 className="text-lg font-bold text-white">My contribution</h2>
               <ul className="mt-4 space-y-3">
                 {project.contribution.map((item) => (
@@ -220,13 +220,13 @@ export default async function ProjectPage({
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
               <h2 className="text-lg font-bold text-white">Technology stack</h2>
               <div className="mt-4 flex flex-wrap gap-2">
                 {project.techStack.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-md border border-white/10 bg-black/40 px-2.5 py-1 text-xs font-medium text-zinc-300"
+                    className="rounded-md border border-[#262626] bg-[#0D0D0D] px-2.5 py-1 text-xs font-medium text-zinc-300"
                   >
                     {tech}
                   </span>
@@ -238,7 +238,7 @@ export default async function ProjectPage({
       </section>
 
       {relatedServices.length > 0 && (
-        <section className="border-y border-white/10 bg-white/[0.015]">
+        <section className="border-y border-[#262626] bg-[#0D0D0D]">
           <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
             <SectionHeading
               eyebrow="Services Used"
@@ -269,7 +269,7 @@ export default async function ProjectPage({
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Have a similar platform in mind?
             </h2>
-            <p className="mt-2 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+            <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#A3A3A3] sm:text-base">
               Let&apos;s scope your project together. Book a free consultation or request a quote.
             </p>
           </div>
@@ -278,7 +278,7 @@ export default async function ProjectPage({
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "project_case_study_cta", project: project.slug }}
- className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-white transition-colors "
             >
               Book a Consultation
             </TrackedLink>

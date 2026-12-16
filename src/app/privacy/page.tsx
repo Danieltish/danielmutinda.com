@@ -22,7 +22,7 @@ export default function PrivacyPage() {
       <div className="mt-10 space-y-8 text-base leading-relaxed text-zinc-300">
         <section>
           <h2 className="text-xl font-bold text-white">Who we are</h2>
-          <p className="mt-2 text-zinc-400">
+          <p className="mt-2 text-[#A3A3A3]">
             This website is operated by Daniel Mutinda, professionally known as TISH, based in{" "}
             {siteConfig.location}. You can contact us at{" "}
             <a href={`mailto:${siteConfig.email}`} className="text-gold-400 hover:text-gold-300">
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-xl font-bold text-white">Information we collect</h2>
-          <p className="mt-2 text-zinc-400">
+          <p className="mt-2 text-[#A3A3A3]">
             When you submit a project inquiry, consultation request, quote request or newsletter
             subscription, we collect the details you choose to provide:
             name, email address, phone or WhatsApp number, company name, selected service, budget
@@ -44,7 +44,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-xl font-bold text-white">How we use it</h2>
-          <ul className="mt-2 list-disc space-y-2 pl-5 text-zinc-400">
+          <ul className="mt-2 list-disc space-y-2 pl-5 text-[#A3A3A3]">
             <li>To respond to your inquiry and manage related communication.</li>
             <li>To prepare proposals, quotes or consultation follow-ups you request.</li>
             <li>To manage TISH Academy inquiry follow-ups. Academy registrations are collected through the official Google Form linked on the Academy page and are subject to Google&apos;s privacy terms.</li>
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-xl font-bold text-white">Consent and storage</h2>
-          <p className="mt-2 text-zinc-400">
+          <p className="mt-2 text-[#A3A3A3]">
             Inquiry forms require your explicit consent before submission. Submitted information is
             transmitted securely and stored in access-controlled business tools used by TISH (such
             as an authenticated Notion workspace or a secured automation webhook). We do not sell or
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-xl font-bold text-white">Your rights</h2>
-          <p className="mt-2 text-zinc-400">
+          <p className="mt-2 text-[#A3A3A3]">
             You may request access, correction, or deletion of your information at any time by
             emailing{" "}
             <a href={`mailto:${siteConfig.email}`} className="text-gold-400 hover:text-gold-300">
@@ -77,7 +77,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-xl font-bold text-white">Analytics</h2>
-          <p className="mt-2 text-zinc-400">
+          <p className="mt-2 text-[#A3A3A3]">
             If analytics is enabled, this website may use privacy-conscious website analytics to
             measure page visits and calls to action such as WhatsApp clicks, inquiry submissions,
             consultation requests and student registration interest. No form content is sent to

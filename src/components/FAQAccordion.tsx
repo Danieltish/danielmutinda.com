@@ -14,7 +14,7 @@ export default function FAQAccordion() {
         return (
           <div
             key={faq.question}
-            className="overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/60"
+            className="overflow-hidden rounded-2xl border border-[#262626] bg-[#111111]"
           >
             <h3>
               <button
@@ -22,7 +22,7 @@ export default function FAQAccordion() {
                 onClick={() => setOpenIndex(isOpen ? null : index)}
                 aria-expanded={isOpen}
                 aria-controls={`faq-panel-${index}`}
-                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-white transition-colors hover:bg-white/[0.03] sm:text-base"
+                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-white transition-colors hover:bg-[#0D0D0D] sm:text-base"
               >
                 {faq.question}
                 <ChevronDown
@@ -36,9 +36,9 @@ export default function FAQAccordion() {
             <div
               id={`faq-panel-${index}`}
               hidden={!isOpen}
-              className="border-t border-white/10 px-5 py-4"
+              className="border-t border-[#262626] px-5 py-4"
             >
-              <p className="text-sm leading-relaxed text-zinc-400 sm:text-base">{faq.answer}</p>
+              <p className="text-sm leading-relaxed text-[#A3A3A3] sm:text-base">{faq.answer}</p>
             </div>
           </div>
         );

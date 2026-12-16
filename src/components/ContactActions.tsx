@@ -25,7 +25,7 @@ export default function ContactActions({
       <div
         className={`rounded-2xl border border-[#25D366]/25 bg-[#25D366]/[0.06] p-5 ${className}`}
       >
-        <p className="text-xs font-bold uppercase tracking-wider text-zinc-400">
+        <p className="text-xs font-bold uppercase tracking-wider text-[#A3A3A3]">
           Call, Text (SMS) or WhatsApp
         </p>
         <TrackedLink
@@ -38,7 +38,7 @@ export default function ContactActions({
           <Phone className="h-5 w-5 text-gold-400" aria-hidden="true" />
           {siteConfig.phoneDisplay}
         </TrackedLink>
-        <p className="mt-1 text-xs text-zinc-400">
+        <p className="mt-1 text-xs text-[#A3A3A3]">
           Talk to TISH directly about your project or training.
         </p>
         <div className="mt-4 grid grid-cols-3 gap-2">
@@ -47,7 +47,7 @@ export default function ContactActions({
             event="phone_call_click"
             eventParams={{ location }}
             onClick={onAction}
- className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-gold-metallic px-2 text-xs font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-gold-metallic px-2 text-xs font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
           >
             <Phone className="h-3.5 w-3.5" aria-hidden="true" />
@@ -58,7 +58,7 @@ export default function ContactActions({
             event="sms_click"
             eventParams={{ location }}
             onClick={onAction}
-            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.03] px-2 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+            className="btn-gold-secondary inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border border-[#262626] bg-[#0D0D0D] px-2 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-[#181818] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             aria-label={`Text TISH by SMS at ${siteConfig.phoneDisplay}`}
           >
             <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
@@ -87,7 +87,7 @@ export default function ContactActions({
         event="phone_call_click"
         eventParams={{ location }}
         onClick={onAction}
-        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+        className="btn-gold-secondary inline-flex h-9 items-center gap-1.5 rounded-full border border-[#262626] bg-[#151515] px-3 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
       >
         <Phone className="h-3.5 w-3.5 text-gold-400" aria-hidden="true" />
@@ -98,7 +98,7 @@ export default function ContactActions({
         event="sms_click"
         eventParams={{ location }}
         onClick={onAction}
-        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+        className="btn-gold-secondary inline-flex h-9 items-center gap-1.5 rounded-full border border-[#262626] bg-[#151515] px-3 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         aria-label={`Text TISH by SMS at ${siteConfig.phoneDisplay}`}
       >
         <MessageSquare className="h-3.5 w-3.5 text-gold-400" aria-hidden="true" />

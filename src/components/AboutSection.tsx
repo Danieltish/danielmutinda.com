@@ -13,7 +13,7 @@ export default function AboutSection() {
         {/* Left Side: Text Context */}
         <div className="prose dark:prose-invert max-w-none text-base sm:text-lg text-center md:text-left order-2 md:order-1">
           <p className="leading-7 sm:leading-8 text-muted-foreground font-medium">
-            Hello! I'm Daniel Mutinda. Welcome to my personal slice of the internet where logic meets creativity and complex problems find elegant solutions.
+            Hello! I'm Daniel Mutinda, also known as <strong>TISH</strong>. Welcome to my personal slice of the internet where logic meets creativity and complex problems find elegant solutions.
           </p>
           <p className="leading-7 sm:leading-8 mt-6 text-muted-foreground">
             I specialize in crafting high-performance, full-stack applications—ranging from advanced telecommunications to agricultural tech. My focus right now spans a diverse portfolio of platforms I've built from the ground up and currently maintain. This includes <strong>CallHub360</strong> (a robust VoIP microservice architecture), <strong>FarmMall</strong> (digital farming with Next.js and Django), and community empowerment hubs like <strong>Mseewa ServiceNow</strong> and <strong>Kahustle</strong>. I also deliver custom networking solutions via <strong>Dacafovy</strong>.
@@ -28,7 +28,7 @@ export default function AboutSection() {
           <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/10 to-transparent z-10 mix-blend-overlay pointer-events-none" />
           <Image 
             src="/coding-setup.jpg" 
-            alt="Daniel coding on laptop" 
+            alt="Code on a developer workspace" 
             fill 
             className="object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" 
             priority

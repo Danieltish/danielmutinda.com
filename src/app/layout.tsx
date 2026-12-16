@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BuildbyMutinda",
-  description: "BuildbyMutinda's portfolio and developer blog",
+  title: "TISH — Daniel Mutinda | Full-Stack Software Engineer",
+  description:
+    "TISH is the personal brand of Daniel Mutinda, a full-stack software engineer building fast, reliable products for the web.",
 };
 
 export default function RootLayout({

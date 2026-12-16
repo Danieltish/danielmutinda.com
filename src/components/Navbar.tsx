@@ -54,11 +54,13 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="sticky top-0 z-50 w-full border-b border-zinc-800 bg-zinc-950/95 backdrop-blur-md text-zinc-100">
-        <div className="container mx-auto flex h-14 max-w-screen-2xl items-center justify-between px-4 md:px-8">
+      <nav className="sticky top-0 z-50 w-full border-b border-white/10 bg-black/80 backdrop-blur-xl text-zinc-100">
+        <div className="container mx-auto flex h-16 max-w-screen-2xl items-center justify-between px-6 md:px-8">
           <div className="flex items-center gap-6 md:gap-10 w-full justify-between md:justify-start">
-            <Link href="/" className="flex items-center space-x-2 z-50">
-              <span className="font-bold inline-block text-white">buildbymutinda</span>
+            <Link href="/" className="flex items-center gap-2 z-50">
+              <span className="inline-block text-lg font-extrabold tracking-[-0.04em] text-white">
+                TISH<span className="text-blue-500">.</span>
+              </span>
             </Link>
 
             {/* Desktop Nav */}
@@ -66,10 +68,10 @@ export default function Navbar() {
               {navLinks.map((link) => {
                 const isActive = activeSection === link.path.substring(1);
                 return (
-                  <Link 
-                    key={link.name} 
-                    href={link.path} 
-                    className={`transition-all text-sm ${isActive ? 'text-white font-extrabold' : 'text-zinc-400 font-medium hover:text-zinc-200'}`}
+                  <Link
+                    key={link.name}
+                    href={link.path}
+                    className={`relative text-sm transition-colors ${isActive ? 'font-semibold text-white after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:bg-blue-500' : 'font-medium text-zinc-400 hover:text-zinc-100'}`}
                   >
                     {link.name}
                   </Link>
@@ -95,7 +97,7 @@ export default function Navbar() {
 
       {/* Mobile Nav Overlay */}
       {isOpen && (
-        <div className="md:hidden fixed inset-x-0 bottom-0 top-14 z-[45] bg-zinc-950 text-zinc-100 shadow-2xl border-t border-zinc-800">
+        <div className="md:hidden fixed inset-x-0 bottom-0 top-16 z-[45] border-t border-white/10 bg-black text-zinc-100 shadow-2xl">
           <div className="flex flex-col px-6 py-8 gap-8 h-full overflow-y-auto w-full pb-24">
             {navLinks.map((link) => {
               const isActive = activeSection === link.path.substring(1);

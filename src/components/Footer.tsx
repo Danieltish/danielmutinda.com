@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -20,9 +22,12 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="w-full border-t border-zinc-800 bg-zinc-950 text-zinc-100 pt-16 pb-12 mt-12">
+    <footer className="mt-12 w-full border-t border-white/10 bg-black pb-12 pt-14 text-zinc-100">
       <div className="container mx-auto px-6 flex flex-col items-center">
-        <h3 className="text-xl font-bold mb-8 text-white">BuildbyMutinda</h3>
+        <Link href="/" className="mb-3 text-xl font-extrabold tracking-[-0.04em] text-white">
+          TISH<span className="text-blue-500">.</span>
+        </Link>
+        <p className="mb-8 text-sm text-zinc-500">Daniel Mutinda · Full-Stack Software Engineer</p>
         <div className="flex flex-wrap justify-center gap-6 md:gap-8 mb-10">
           {socialLinks.map((link) => (
             <a
@@ -38,7 +43,7 @@ export default function Footer() {
           ))}
         </div>
         <p className="text-center text-sm text-zinc-500 font-medium">
-          © {currentYear} BuildbyMutinda. All rights reserved.
+          © {currentYear} TISH · Daniel Mutinda. All rights reserved.
         </p>
       </div>
     </footer>

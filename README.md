@@ -36,7 +36,7 @@ npm run build
 
 Copy `.env.example` to `.env.local` and configure as needed.
 
-- `NEXT_PUBLIC_SITE_URL` — production site URL used in canonical URLs, sitemap and structured data
+- `NEXT_PUBLIC_SITE_URL` — production site URL used in canonical URLs, sitemap and structured data (use `https://www.buildbymutinda.co.ke`)
 - `NEXT_PUBLIC_GA_MEASUREMENT_ID` — optional GA4 measurement ID for conversion tracking
 - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` — optional Google Search Console verification token
 - Lead capture: configure either `LEAD_WEBHOOK_URL` (with optional `LEAD_WEBHOOK_SECRET`) or Notion via `NOTION_API_KEY` + `NOTION_LEADS_DATA_SOURCE_ID`

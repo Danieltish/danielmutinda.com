@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, Suspense, useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Loader2, Send } from "lucide-react";
@@ -54,24 +54,31 @@ function applySearchParams(
   return next;
 }
 
-export default function LeadForm() {
+function QuerySync({
+  onChange,
+}: {
+  onChange: (intent: string | null, service: string | null) => void;
+}) {
   const searchParams = useSearchParams();
-  const intentParam = searchParams.get("intent");
-  const serviceParam = searchParams.get("service");
-  const paramsKey = `${intentParam ?? ""}|${serviceParam ?? ""}`;
+  const intent = searchParams.get("intent");
+  const service = searchParams.get("service");
 
-  const [fields, setFields] = useState(() =>
-    applySearchParams(initialFields, intentParam, serviceParam)
-  );
-  const [lastParamsKey, setLastParamsKey] = useState(paramsKey);
+  useEffect(() => {
+    onChange(intent, service);
+  }, [intent, service, onChange]);
+
+  return null;
+}
+
+export default function LeadForm() {
+  const [fields, setFields] = useState(initialFields);
   const [honeypot, setHoneypot] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
 
-  if (paramsKey !== lastParamsKey) {
-    setLastParamsKey(paramsKey);
-    setFields((prev) => applySearchParams(prev, intentParam, serviceParam));
-  }
+  const handleQueryChange = useCallback((intent: string | null, service: string | null) => {
+    setFields((prev) => applySearchParams(prev, intent, service));
+  }, []);
 
   function updateField<K extends keyof typeof initialFields>(
     name: K,
@@ -135,6 +142,9 @@ export default function LeadForm() {
 
   return (
     <div className="rounded-3xl border border-white/10 bg-zinc-950/70 p-6 sm:p-8">
+      <Suspense fallback={null}>
+        <QuerySync onChange={handleQueryChange} />
+      </Suspense>
       <h3 className="text-xl font-bold tracking-tight text-white sm:text-2xl">
         Project Inquiry &amp; Consultation
       </h3>

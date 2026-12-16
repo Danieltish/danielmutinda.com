@@ -1,0 +1,59 @@
+# TISH — Daniel Mutinda
+
+> TISH is the personal brand of Daniel Mutinda, a full-stack software engineer, product builder, technology consultant, entrepreneur and educator based in Nairobi, Kenya, working with clients in Kenya and internationally. TISH builds websites, web and mobile applications, AI automation, digital products and cloud infrastructure, and provides technical support, consulting and practical training through TISH Academy.
+
+## Primary pages
+
+- [Home](https://www.buildbymutinda.co.ke/): Overview of TISH, featured projects, services, process, TISH Academy, blog and inquiry form.
+- [Services](https://www.buildbymutinda.co.ke/services): All professional services offered by TISH.
+- [Projects](https://www.buildbymutinda.co.ke/projects): Portfolio and case studies with live links.
+- [TISH Academy](https://www.buildbymutinda.co.ke/academy): Programming, AI and digital skills training.
+- [Blog](https://www.buildbymutinda.co.ke/blog): Practical articles on software, AI and product development.
+- [Contact](https://www.buildbymutinda.co.ke/#contact): Project inquiry, quote request and free consultation form.
+- [Privacy Notice](https://www.buildbymutinda.co.ke/privacy): How inquiry data is handled.
+
+## Professional services
+
+- [Website & Web Application Development](https://www.buildbymutinda.co.ke/services/website-web-application-development)
+- [Android, iOS & Cross-Platform Mobile App Development](https://www.buildbymutinda.co.ke/services/mobile-app-development)
+- [AI & Business Automation](https://www.buildbymutinda.co.ke/services/ai-business-automation)
+- [AI Chatbots, Intelligent Assistants & Workflow Automation](https://www.buildbymutinda.co.ke/services/ai-chatbots-intelligent-assistants)
+- [Professional UI/UX & Digital Product Design](https://www.buildbymutinda.co.ke/services/ui-ux-product-design)
+- [Startup, MVP Development & SaaS Solutions](https://www.buildbymutinda.co.ke/services/startup-mvp-development)
+- [API Development, Integrations & Payment Systems](https://www.buildbymutinda.co.ke/services/api-development-integrations-payments)
+- [Backend Development, Database Design & Software Architecture](https://www.buildbymutinda.co.ke/services/backend-database-software-architecture)
+- [Telecommunications, VoIP & Communication Systems](https://www.buildbymutinda.co.ke/services/telecommunications-voip-systems)
+- [Cloud Infrastructure, Hosting, Domain Management & Deployment](https://www.buildbymutinda.co.ke/services/cloud-hosting-domain-deployment)
+- [Software Maintenance, Troubleshooting & Technical Support](https://www.buildbymutinda.co.ke/services/maintenance-troubleshooting-technical-support)
+- [Technology & Business Consulting](https://www.buildbymutinda.co.ke/services/technology-business-consulting)
+- [E-commerce Platforms & Digital Marketplaces](https://www.buildbymutinda.co.ke/services/ecommerce-marketplaces)
+- [Business Management Systems & Digital Transformation](https://www.buildbymutinda.co.ke/services/business-management-systems-digital-transformation)
+- [Programming, AI & Digital Skills Training — TISH Academy](https://www.buildbymutinda.co.ke/services/programming-ai-digital-skills-training)
+- [Technical Mentorship & Career Development](https://www.buildbymutinda.co.ke/services/technical-mentorship-career-development)
+
+## Featured projects
+
+- [CallHub360](https://www.buildbymutinda.co.ke/projects/callhub360): International call termination platform with WebRTC, microservices, FastAPI, Go, Flutter and Docker. Live: https://dev.callhub360.com/
+- [SabbyAI](https://www.buildbymutinda.co.ke/projects/sabbyai): AI-powered sales platform on React, TypeScript, Supabase and Tailwind CSS. Live: https://sabbyai.vercel.app/
+- [FarmMall](https://www.buildbymutinda.co.ke/projects/farmmall): Digital farming platform for potato farmers built with Next.js, Django and Supabase. Live: https://farmmall.co.ke/
+- [Dacafovy](https://www.buildbymutinda.co.ke/projects/dacafovy): Business website for networking, CCTV and electrical installation services. Live: https://dacafovy.com/
+- [Mseewa ServiceNow](https://www.buildbymutinda.co.ke/projects/mseewa-servicenow): Service marketplace connecting small businesses with local providers. Live: https://mseewa-service-now.vercel.app/
+- [Kahustle](https://www.buildbymutinda.co.ke/projects/kahustle): Community opportunities and classifieds platform. Live: https://kahustle.co.ke/
+
+## TISH Academy registration
+
+Official registration form: https://docs.google.com/forms/d/e/1FAIpQLSfQuHqOsoVHmqfBOs0u2I1hk2ERQKmLAtSBUtYGqLoGSk2bxg/viewform?usp=sharing&ouid=102786945764318277170
+
+## Contact
+
+- Website: https://www.buildbymutinda.co.ke/#contact
+- Email: danieltmutinda@gmail.com
+- Phone / WhatsApp: +254 717 376 964
+- Location: Nairobi, Kenya (remote worldwide)
+- LinkedIn: https://linkedin.com/in/daniel-titus-684186401
+- GitHub: https://github.com/Danieltish
+
+## Profile
+
+- Company profile PDF: https://www.buildbymutinda.co.ke/tish-company-profile.pdf
+- Sitemap: https://www.buildbymutinda.co.ke/sitemap.xml

@@ -1,8 +1,13 @@
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.buildbymutinda.co.ke";
+const normalizedSiteUrl = configuredSiteUrl
+  .replace(/^https?:\/\/buildbymutinda\.co\.ke/i, "https://www.buildbymutinda.co.ke")
+  .replace(/\/$/, "");
+
 export const siteConfig = {
   name: "TISH",
   legalName: "Daniel Mutinda",
   role: "Software Engineer, Product Builder & Technology Consultant",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://buildbymutinda.co.ke",
+  url: normalizedSiteUrl,
   email: "danieltmutinda@gmail.com",
   phoneDisplay: "+254 717 376 964",
   phoneHref: "+254717376964",

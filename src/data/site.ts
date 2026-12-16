@@ -6,6 +6,8 @@ const normalizedSiteUrl = configuredSiteUrl
 export const siteConfig = {
   name: "TISH",
   legalName: "Daniel Mutinda",
+  brands: ["TISH", "BuildByMutinda", "TISH Academy"],
+  alternateNames: ["TISH", "BuildByMutinda", "Daniel Mutinda (TISH)"],
   role: "Software Engineer, Product Builder & Technology Consultant",
   url: normalizedSiteUrl,
   email: "danieltmutinda@gmail.com",
@@ -14,9 +16,9 @@ export const siteConfig = {
   whatsappNumber: "254717376964",
   location: "Nairobi, Kenya",
   availability: "Available for projects, consulting and training",
-  title: "TISH — Software Engineer, Product Builder & Technology Consultant",
+  title: "Daniel Mutinda (TISH) — BuildByMutinda | Software Engineer & Technology Consultant",
   description:
-    "TISH is the personal brand of Daniel Mutinda — a full-stack software engineer, product builder, technology consultant and educator helping individuals, startups, SMEs and organizations build reliable technology.",
+    "Daniel Mutinda — known as TISH — is a full-stack software engineer, product builder, technology consultant and founder of BuildByMutinda and TISH Academy. Based in Nairobi, Kenya, working with startups, SMEs and organizations in Kenya, Africa and internationally to build reliable websites, mobile apps, AI automation, design, cloud systems and practical tech training.",
   socials: {
     github: "https://github.com/Danieltish",
     linkedin: "https://linkedin.com/in/daniel-titus-684186401",
@@ -262,7 +264,7 @@ export const navLinks = [
   { label: "Services", href: "/services", match: "/services" },
   { label: "Projects", href: "/projects", match: "/projects" },
   { label: "Academy", href: "/academy", match: "/academy" },
-  { label: "About", href: "/#about" },
+  { label: "About", href: "/about", match: "/about" },
   { label: "Blog", href: "/blog", match: "/blog" },
   { label: "FAQ", href: "/#faq" },
   { label: "Contact", href: "/#contact" },

@@ -4,18 +4,27 @@ import { ArrowRight } from "lucide-react";
 import NewsletterForm from "@/components/NewsletterForm";
 import { formatPostDate, posts } from "@/data/posts";
 import { siteConfig } from "@/data/site";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Blog, Insights & Educational Resources",
   description:
     "Practical insights on software development, AI, startups, product design, architecture and digital growth from TISH (Daniel Mutinda).",
   alternates: { canonical: "/blog" },
+  keywords: ["software development blog Kenya", "web development costs Kenya", "AI automation Kenya", "programming education Kenya", "technology entrepreneurship Kenya", "Daniel Mutinda blog"],
   openGraph: {
-    title: "Blog & Insights | TISH",
+    title: "Blog & Insights | TISH · BuildByMutinda",
     description:
       "Practical lessons on software, AI, startups, product development and digital growth.",
     url: `${siteConfig.url}/blog`,
+    type: "website",
+    images: [defaultOgImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog & Insights | TISH · BuildByMutinda",
+    description: "Practical lessons on software, AI, startups and digital growth.",
+    images: ["/og-image.png"],
   },
 };
 
@@ -26,7 +35,7 @@ export default function BlogPage() {
     name: "TISH Insights",
     url: `${siteConfig.url}/blog`,
     description: "Articles on software development, AI, startups, design and digital growth.",
-    author: { "@type": "Person", name: siteConfig.legalName, alternateName: siteConfig.name },
+    author: { "@type": "Person", "@id": `${siteConfig.url}/#person`, name: siteConfig.legalName, alternateName: siteConfig.name, url: `${siteConfig.url}/about` },
     blogPost: posts.map((post) => ({
       "@type": "BlogPosting",
       headline: post.title,

@@ -28,14 +28,21 @@ export async function generateMetadata({
   if (!project) return { title: "Project Not Found" };
 
   return {
-    title: `${project.name} — Case Study`,
-    description: project.tagline,
+    title: `${project.name} Case Study — ${project.category}`,
+    description: `${project.tagline} Case study by Daniel Mutinda (TISH), BuildByMutinda.`,
+    keywords: [...project.techStack, project.category, project.name, "case study", "Daniel Mutinda", "TISH", "BuildByMutinda"],
     alternates: { canonical: `/projects/${project.slug}` },
     openGraph: {
-      title: `${project.name} Case Study | TISH`,
+      title: `${project.name} Case Study | TISH · BuildByMutinda`,
       description: project.tagline,
       url: `${siteConfig.url}/projects/${project.slug}`,
-      images: [project.image || project.logo],
+      images: [project.image || "/og-image.png"],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.name} Case Study | TISH · BuildByMutinda`,
+      description: project.tagline,
+      images: [project.image || "/og-image.png"],
     },
   };
 }
@@ -65,10 +72,12 @@ export default async function ProjectPage({
     sameAs: project.link,
     creator: {
       "@type": "Person",
+      "@id": `${siteConfig.url}/#person`,
       name: siteConfig.legalName,
       alternateName: siteConfig.name,
-      url: siteConfig.url,
+      url: `${siteConfig.url}/about`,
     },
+    publisher: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: "BuildByMutinda" },
   };
 
   const breadcrumbSchema = {
@@ -112,6 +121,13 @@ export default async function ProjectPage({
               </h1>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[#A3A3A3] sm:text-lg">
                 {project.tagline}
+              </p>
+              <p className="mt-3 text-xs text-[#A3A3A3]">
+                Case study by{" "}
+                <Link href="/about" className="font-semibold text-[#FFD54A] hover:text-[#FFF0A3]">
+                  Daniel Mutinda (TISH)
+                </Link>{" "}
+                · BuildByMutinda
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
@@ -192,6 +208,17 @@ export default async function ProjectPage({
             <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
               <h2 className="text-lg font-bold text-white">The approach</h2>
               <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3] sm:text-base">{project.approach}</p>
+            </div>
+            <div className="rounded-2xl border border-[#262626] bg-[#111111] p-6">
+              <h2 className="text-lg font-bold text-white">Challenges addressed</h2>
+              <ul className="mt-3 space-y-2.5">
+                {project.challenges.map((challenge) => (
+                  <li key={challenge} className="flex items-start gap-3 text-sm leading-relaxed text-[#A3A3A3]">
+                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#FFB800]" />
+                    <span>{challenge}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 

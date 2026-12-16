@@ -527,3 +527,270 @@ export function getService(slug: string) {
 export function getFeaturedServices() {
   return services.filter((service) => service.featured);
 }
+
+export const serviceProcess: Record<string, string[]> = {
+  "website-web-application-development": [
+    "Discovery: clarify business goals, users, content, integrations and success measures.",
+    "Scope & architecture: define pages, features, data model, technical stack and milestones.",
+    "Design & build: create responsive interfaces and develop the frontend and backend in focused iterations.",
+    "Testing & launch: check devices, accessibility, forms, performance, SEO and deploy to reliable hosting.",
+    "Support & growth: monitor, maintain, update content and improve the product after launch.",
+  ],
+  "mobile-app-development": [
+    "Product definition: identify the core mobile workflow, target devices and backend needs.",
+    "UX & UI design: map mobile screens, navigation and responsive components.",
+    "App development: build the Flutter application and connect secure APIs, storage and authentication.",
+    "Testing: test on multiple screen sizes, handle errors and prepare release builds.",
+    "Launch & support: support store submission or private distribution, monitor issues and iterate.",
+  ],
+  "ai-business-automation": [
+    "Workflow audit: identify repetitive tasks, bottlenecks and high-value automation opportunities.",
+    "Solution design: choose the right AI models, APIs, data flows and human checkpoints.",
+    "Build & integrate: connect forms, messaging, databases, CRMs and AI assistants securely.",
+    "Test & safeguard: validate outputs, add error handling, consent and privacy controls.",
+    "Measure & improve: review time saved, quality and user feedback, then refine workflows.",
+  ],
+  "ui-ux-product-design": [
+    "Discovery: understand users, business goals, brand and product constraints.",
+    "Structure: define user flows, information architecture and low-fidelity wireframes.",
+    "Visual design: create typography, colour, components and responsive high-fidelity screens.",
+    "Prototype & test: build interactive Figma prototypes and gather usability feedback.",
+    "Handoff: deliver organised design files, design system and developer-ready specifications.",
+  ],
+  "startup-mvp-development": [
+    "Validation: define the riskiest assumptions and the smallest product that tests them.",
+    "MVP scope: prioritise one core user workflow and a realistic launch timeline.",
+    "Design & engineering: build the MVP with a scalable foundation and clean data model.",
+    "Launch: deploy, onboard early users and collect structured feedback.",
+    "Iterate: decide what to build next using real usage, not assumptions.",
+  ],
+  "cloud-hosting-domain-deployment": [
+    "Audit: review domains, DNS, current hosting, deployments and security needs.",
+    "Architecture: select appropriate hosting, database, storage and backup setup.",
+    "Setup & migration: configure domains, DNS, SSL, environments and deployment pipelines.",
+    "Hardening: add HTTPS, access controls, monitoring, backups and performance settings.",
+    "Handover & support: document ownership and provide ongoing maintenance when needed.",
+  ],
+  "maintenance-troubleshooting-technical-support": [
+    "Triage: reproduce the issue, assess impact and identify urgent risks.",
+    "Diagnosis: inspect logs, code, dependencies, infrastructure and integrations.",
+    "Fix: implement the smallest safe correction, test it and document the change.",
+    "Prevent: add monitoring, updates, backups or tests to reduce repeat incidents.",
+    "Support plan: agree response expectations and ongoing maintenance tasks.",
+  ],
+  "technology-business-consulting": [
+    "Understand the business: clarify goals, operations, financial constraints and current tools.",
+    "Assess the technology: review systems, costs, risks, workflows and team capability.",
+    "Prioritise: identify high-impact improvements and realistic sequencing.",
+    "Roadmap: deliver a clear plan covering build-versus-buy, budget, architecture and next steps.",
+    "Guide delivery: support implementation, vendor selection or team hiring where needed.",
+  ],
+  "programming-ai-digital-skills-training": [
+    "Goal setting: assess current level, learning goals, schedule and preferred pathway.",
+    "Learning plan: recommend the right TISH Academy pathway and roadmap.",
+    "Hands-on practice: work through guided exercises, projects and real scenarios.",
+    "Feedback: get project reviews, corrections and mentorship.",
+    "Portfolio & next steps: package work and plan progression toward professional or business goals.",
+  ],
+};
+
+export const serviceFaqs: Record<string, { question: string; answer: string }[]> = {
+  "website-web-application-development": [
+    {
+      question: "How much does website or web application development cost in Kenya?",
+      answer:
+        "Cost depends on scope, number of pages or features, integrations, content and support requirements. A professional business website is smaller in scope than a customer portal or booking platform. After a free consultation and scope review, you receive a clear proposal with deliverables, timeline and pricing.",
+    },
+    {
+      question: "Do you work with clients in Nairobi, across Kenya and internationally?",
+      answer:
+        "Yes. TISH is based in Nairobi and works remotely with startups, SMEs and organizations across Kenya, Africa and internationally through WhatsApp, email and video calls.",
+    },
+    {
+      question: "Can you redesign or fix an existing website or web application?",
+      answer:
+        "Yes. I review the current codebase, hosting, performance, usability and security, then recommend whether targeted improvements or a rebuild will deliver better value.",
+    },
+    {
+      question: "Will my website be mobile-friendly and search-engine friendly?",
+      answer:
+        "Yes. Websites and web applications are built mobile-first with responsive layouts, fast loading images, semantic HTML, metadata, structured data and search-engine-friendly URLs where appropriate.",
+    },
+  ],
+  "mobile-app-development": [
+    {
+      question: "Do you build Android and iOS apps?",
+      answer:
+        "Yes. I build cross-platform Android and iOS applications with Flutter, covering user interface, app architecture, APIs, authentication, payments or messaging integrations where required.",
+    },
+    {
+      question: "Can you help with Play Store publication or private distribution?",
+      answer:
+        "I support release preparation and can guide Play Store submission requirements. For internal or client-only apps, I can prepare signed release builds for managed distribution.",
+    },
+    {
+      question: "Do you build the backend for the mobile app too?",
+      answer:
+        "Yes. I design and develop secure backend APIs, databases and authentication so the app has a reliable foundation, or integrate with your existing backend.",
+    },
+    {
+      question: "How long does a mobile app project take?",
+      answer:
+        "Timeline depends on features, design readiness, integrations and testing. After discovery, you receive a clear scope and milestone plan before development begins.",
+    },
+  ],
+  "ai-business-automation": [
+    {
+      question: "What kinds of businesses can benefit from AI automation in Kenya?",
+      answer:
+        "Service businesses, sales teams, SMEs, training organizations, retailers and operations teams that handle repetitive enquiries, follow-ups, reporting, content, bookings or data entry can benefit from practical automation.",
+    },
+    {
+      question: "Will AI replace my staff or handle everything automatically?",
+      answer:
+        "No. Effective automation supports your team by handling repetitive tasks and surfacing information. I design human checkpoints for sensitive actions, approvals and customer communication.",
+    },
+    {
+      question: "Which tools do you use for AI automation?",
+      answer:
+        "The stack is chosen around your needs and budget — for example AI APIs, webhooks, automation platforms such as n8n or Make, Google Workspace tools, Supabase or Notion.",
+    },
+    {
+      question: "Is my business data safe in an AI workflow?",
+      answer:
+        "I design workflows with least-privilege access, careful handling of credentials, data minimisation and clear boundaries on what may be sent to external AI services. Sensitive workflows can add approval steps and logging.",
+    },
+  ],
+  "ui-ux-product-design": [
+    {
+      question: "Do you design websites, mobile apps and SaaS dashboards?",
+      answer:
+        "Yes. I design responsive websites, mobile app interfaces, dashboards, customer portals and complete product experiences using user flows, wireframes, visual design and interactive prototypes.",
+    },
+    {
+      question: "Which design tools do you use?",
+      answer:
+        "I primarily work with Figma for interface design, components, design systems and prototyping, supported by research and planning tools.",
+    },
+    {
+      question: "Can you redesign an existing product that feels outdated?",
+      answer:
+        "Yes. I review current usability, visual hierarchy, navigation and mobile experience, then propose a focused redesign that improves clarity without unnecessary disruption.",
+    },
+    {
+      question: "Can you hand the design off to developers?",
+      answer:
+        "Yes. Designs are delivered with organised components, responsive states, design tokens and notes that developers can implement cleanly. I can also build the frontend.",
+    },
+  ],
+  "startup-mvp-development": [
+    {
+      question: "What is an MVP and why does a startup need one?",
+      answer:
+        "An MVP is the smallest usable product that tests your most important business assumption with real users. Building less first reduces risk, saves budget and gives you real feedback before scaling.",
+    },
+    {
+      question: "Can you help turn a rough idea into a product scope?",
+      answer:
+        "Yes. I help founders define the target user, core problem, must-have workflow, features to delay and the fastest realistic path to launch.",
+    },
+    {
+      question: "Can the MVP grow into a full SaaS product?",
+      answer:
+        "Yes. I aim for a lean scope without sacrificing clean architecture, secure authentication and a sensible data model so future features do not require a full rewrite.",
+    },
+    {
+      question: "Do you also handle deployment and early maintenance?",
+      answer:
+        "Yes. I deploy the MVP, configure domains and hosting, monitor launch issues and stay available for iteration and support.",
+    },
+  ],
+  "cloud-hosting-domain-deployment": [
+    {
+      question: "Can you help me move my website to better hosting?",
+      answer:
+        "Yes. I review your current website, domain and hosting, plan a safe migration and handle deployment, SSL and DNS updates while minimising downtime.",
+    },
+    {
+      question: "Do you configure domains, DNS and professional email?",
+      answer:
+        "Yes. I help with domain registration guidance, DNS records, subdomains, HTTPS certificates and configuring professional email where the chosen platform supports it.",
+    },
+    {
+      question: "What hosting platforms do you work with?",
+      answer:
+        "I work with modern platforms such as Vercel and Netlify, VPS/cloud providers such as DigitalOcean, and traditional hosting environments including cPanel-based hosting.",
+    },
+    {
+      question: "Will my website stay secure and backed up?",
+      answer:
+        "I configure HTTPS, access controls, backups and basic monitoring. Ongoing security updates and maintenance can be arranged as a support plan.",
+    },
+  ],
+  "maintenance-troubleshooting-technical-support": [
+    {
+      question: "My website or app is broken — can you troubleshoot it?",
+      answer:
+        "Yes. I can investigate errors, broken features, slow performance, hosting issues, integrations and security concerns. I start with diagnosis and a clear explanation of what is wrong.",
+    },
+    {
+      question: "What if my previous developer is unavailable?",
+      answer:
+        "I can review the existing codebase and systems, document what exists and help stabilise or continue the project even without the original developer.",
+    },
+    {
+      question: "Do you offer ongoing maintenance for websites and applications?",
+      answer:
+        "Yes. I provide bug fixes, updates, backups, monitoring and ad-hoc technical support. The scope is agreed based on the platform and your needs.",
+    },
+    {
+      question: "Do you support WordPress and custom-built applications?",
+      answer:
+        "Yes. I support WordPress websites, modern Next.js/React applications, Python/Node backends and cloud deployments.",
+    },
+  ],
+  "technology-business-consulting": [
+    {
+      question: "When does a business need a technology consultant?",
+      answer:
+        "Common situations include choosing tools, planning a new digital product, controlling technology costs, digitising operations, reviewing an over-budget project or deciding whether to hire a development team.",
+    },
+    {
+      question: "How is consulting different from hiring a developer?",
+      answer:
+        "Consulting focuses on decisions, priorities, architecture and roadmap before or during implementation. I can provide advisory support only, or also lead the design and build.",
+    },
+    {
+      question: "Do you advise SMEs and established organizations?",
+      answer:
+        "Yes. I work with founders, SMEs, non-profits and established organizations in Kenya and internationally, adapting recommendations to your budget and context.",
+    },
+    {
+      question: "What do you deliver after a consultation?",
+      answer:
+        "You receive clear, practical recommendations and, where appropriate, a scoped roadmap covering priorities, estimated effort, risks and next steps.",
+    },
+  ],
+  "programming-ai-digital-skills-training": [
+    {
+      question: "Do I need experience to learn at TISH Academy?",
+      answer:
+        "No. Beginner pathways start with computer fundamentals and programming basics. Advanced pathways list their prerequisites clearly.",
+    },
+    {
+      question: "How do I apply for TISH Academy?",
+      answer:
+        "Use the TISH Academy registration buttons on this page to open the official Google registration form. You can also request course information or join the waiting list through the academy page.",
+    },
+    {
+      question: "Are classes available online and in Nairobi?",
+      answer:
+        "TISH Academy supports online and in-person options in Nairobi confirmed on application. Training is practical and project-based with mentorship.",
+    },
+    {
+      question: "Will training guarantee me a job or income?",
+      answer:
+        "No. TISH Academy helps you build practical skills, projects, portfolio and career knowledge, but employment, freelance clients and income are not guaranteed.",
+    },
+  ],
+};

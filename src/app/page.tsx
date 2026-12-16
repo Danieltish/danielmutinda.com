@@ -12,7 +12,7 @@ import BlogSection from "@/components/BlogSection";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
-import { jsonLd, personJsonLd, professionalServiceJsonLd, websiteJsonLd } from "@/lib/seo";
+import { jsonLd, professionalServiceJsonLd } from "@/lib/seo";
 
 export default function Home() {
   return (
@@ -32,9 +32,7 @@ export default function Home() {
       <ContactSection />
       <Footer />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(personJsonLd())} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(professionalServiceJsonLd())} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(websiteJsonLd())} />
     </div>
   );
 }

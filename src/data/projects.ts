@@ -7,6 +7,7 @@ export interface Project {
   description: string;
   problem: string;
   approach: string;
+  challenges: string[];
   contribution: string[];
   outcomes: string[];
   techStack: string[];
@@ -31,6 +32,11 @@ export const projects: Project[] = [
       "International call termination requires a reliable, scalable platform that can route calls across borders while maintaining clear audio quality and resilient backend services.",
     approach:
       "I engineered a calling platform around a microservice architecture, combining a modern web frontend, high-performance backend services, a Flutter client and WebRTC/FreePBX voice integration, all containerised for deployment.",
+    challenges: [
+      "Coordinating low-latency voice across WebRTC, FreePBX and backend services",
+      "Designing scalable microservice boundaries for cross-border call routing",
+      "Maintaining reliable call quality and consistent deployment with Docker",
+    ],
     contribution: [
       "Product architecture and full-stack development",
       "Microservice backend built with FastAPI and Go",
@@ -65,6 +71,11 @@ export const projects: Project[] = [
       "Sellers struggle to remember every detail about prospects, keep track of interactions and follow up consistently at the right moment.",
     approach:
       "I built an AI-powered sales workspace that centralises prospect history and uses AI-assisted workflows to remind sellers of important facts and suggest timely follow-ups.",
+    challenges: [
+      "Keeping prospect context and memories accurate across interactions",
+      "Turning scattered sales notes into useful, timely follow-up suggestions",
+      "Delivering a responsive product experience on a lean React and Vite stack",
+    ],
     contribution: [
       "Full-stack product development with React, TypeScript and Vite",
       "Interface built with Tailwind CSS and shadcn/ui",
@@ -95,6 +106,11 @@ export const projects: Project[] = [
       "Potato farmers needed a practical digital tool to track production costs, manage farming operations and keep business records secure.",
     approach:
       "I built a full-stack farming platform with a Next.js and React frontend, a Django backend and Supabase for secure data storage and authentication.",
+    challenges: [
+      "Translating practical farming workflows into a simple cost and production model",
+      "Integrating a Next.js frontend with a Django backend and Supabase data layer",
+      "Structuring farmer records so data stays organised, usable and secure",
+    ],
     contribution: [
       "Frontend development with Next.js and React",
       "Django backend development",
@@ -127,6 +143,11 @@ export const projects: Project[] = [
       "Dacafovy needed a credible online presence that clearly presented its services and made it easy for local customers to make contact.",
     approach:
       "I designed and built a responsive landing page with a focused service structure, clean modern interface and conversion-friendly contact paths.",
+    challenges: [
+      "Communicating multiple technical services clearly in one focused page",
+      "Creating a fast, mobile-friendly experience for local customers",
+      "Combining design, deployment, domain and hosting setup in one delivery",
+    ],
     contribution: [
       "React frontend development",
       "Tailwind CSS and shadcn/ui interface design",
@@ -159,6 +180,11 @@ export const projects: Project[] = [
       "Small businesses and entrepreneurs needed a trusted, accessible way to find local service providers and connect with them.",
     approach:
       "I built a service discovery platform with a FastAPI backend and a responsive frontend using Vue.js, React, Tailwind CSS and shadcn/ui components.",
+    challenges: [
+      "Designing service discovery that works clearly for customers and providers",
+      "Coordinating a FastAPI backend with Vue.js and React frontend components",
+      "Keeping complex service listings understandable on mobile and desktop",
+    ],
     contribution: [
       "FastAPI backend development",
       "Frontend development with Vue.js and React",
@@ -181,24 +207,29 @@ export const projects: Project[] = [
   {
     slug: "kahustle",
     name: "Kahustle",
-    category: "Community & Opportunities",
+    category: "Online Classifieds & Marketplace",
     categoryGroup: "Community",
-    tagline: "A dynamic platform empowering individuals and businesses through opportunities and services.",
+    tagline: "A Kenyan-owned online classifieds platform for cars, property, jobs, construction freelancers and services.",
     description:
-      "A dynamic platform built to empower individuals and businesses by connecting them with opportunities and services.",
+      "Kahustle is a Kenyan-owned classifieds marketplace where people can browse and post listings across cars, properties, careers, construction freelancers and other services.",
     problem:
-      "Individuals and businesses needed a central digital platform to discover opportunities and access relevant services.",
+      "Buyers, sellers and service providers needed a local digital marketplace to list, discover and connect around classifieds and professional opportunities.",
     approach:
-      "I built and customised a dynamic WordPress platform with PHP, shaping the structure to support opportunity discovery and community engagement.",
+      "I built and customised a dynamic WordPress platform with PHP to organise classifieds categories, listings, search and content management for the Kenyan market.",
+    challenges: [
+      "Organising diverse classifieds categories such as cars, property, jobs and services",
+      "Customising WordPress structure for local listing and content workflows",
+      "Keeping the marketplace usable across mobile and desktop devices",
+    ],
     contribution: [
       "WordPress platform development and customisation with PHP",
-      "Content structure and site configuration",
-      "Platform maintenance and technical support",
+      "Classifieds category and content structure configuration",
+      "Site setup, deployment and technical support",
     ],
     outcomes: [
-      "Live platform at kahustle.co.ke",
-      "A digital hub connecting individuals and businesses with opportunities and services",
-      "Maintainable content platform the team can update",
+      "Live classifieds platform at kahustle.co.ke",
+      "Public listings across cars, properties, careers, construction freelancers and services",
+      "A maintainable WordPress content platform the team can update",
       "Ongoing technical support",
     ],
     techStack: ["WordPress", "PHP"],

@@ -42,10 +42,10 @@ import {
   siteConfig,
   whatsappUrl,
 } from "@/data/site";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "TISH Academy — Learn. Build. Earn. | Practical Tech Training in Kenya",
+  title: { absolute: "TISH Academy — Learn. Build. Earn. | Practical Tech Training in Kenya" },
   description:
     "TISH Academy offers practical technology training and mentorship in Kenya and online: programming courses, web development, mobile app development, AI automation, UI/UX design, freelancing and digital skills. Learn with roadmaps, free resources and project-based pathways.",
   keywords: [
@@ -70,12 +70,14 @@ export const metadata: Metadata = {
       "Practical technology training and mentorship: programming, web, mobile, AI, design, freelancing and career development. Explore free roadmaps, resources and interactive tools.",
     url: `${siteConfig.url}/academy`,
     type: "website",
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "TISH Academy — Learn. Build. Earn.",
     description:
       "Practical technology training, free learning roadmaps, resources and interactive tools by TISH (Daniel Mutinda).",
+    images: ["/og-image.png"],
   },
 };
 
@@ -96,14 +98,17 @@ export default function AcademyPage() {
     url: `${siteConfig.url}/academy`,
     email: siteConfig.email,
     telephone: siteConfig.phoneHref,
+    "@id": `${siteConfig.url}/academy#organization`,
     founder: {
       "@type": "Person",
+      "@id": `${siteConfig.url}/#person`,
       name: siteConfig.legalName,
       alternateName: siteConfig.name,
       jobTitle: "Software Engineer, Product Builder, Technology Consultant & Educator",
-      url: siteConfig.url,
+      url: `${siteConfig.url}/about`,
     },
-    areaServed: ["Kenya", "Worldwide"],
+    parentOrganization: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: "BuildByMutinda" },
+    areaServed: ["Nairobi", "Kenya", "Africa", "Worldwide"],
     sameAs: Object.values(siteConfig.socials),
   };
 

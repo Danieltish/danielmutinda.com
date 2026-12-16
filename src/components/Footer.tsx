@@ -62,7 +62,7 @@ const quickLinks = [
   { name: "Projects & Case Studies", href: "/projects" },
   { name: "TISH Academy", href: "/academy" },
   { name: "Insights & Blog", href: "/blog" },
-  { name: "About TISH", href: "/#about" },
+  { name: "About TISH", href: "/about" },
   { name: "FAQ", href: "/#faq" },
   { name: "Privacy Notice", href: "/privacy" },
 ];

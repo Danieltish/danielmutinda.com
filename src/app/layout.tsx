@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Analytics from "@/components/Analytics";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import { siteConfig } from "@/data/site";
+import { jsonLd, organizationJsonLd, personJsonLd, websiteJsonLd } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,30 +25,48 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   keywords: [
-    "TISH",
     "Daniel Mutinda",
-    "software engineer Kenya",
-    "web development Nairobi",
-    "mobile app development Kenya",
-    "AI automation",
-    "UI UX designer Kenya",
-    "VoIP developer",
-    "web hosting Kenya",
-    "technology consultant Nairobi",
+    "TISH",
+    "BuildByMutinda",
     "TISH Academy",
+    "software engineer Kenya",
+    "software engineer Nairobi",
+    "web development Nairobi",
+    "web application development Kenya",
+    "mobile app development Kenya",
+    "AI automation Kenya",
+    "business automation Nairobi",
+    "UI UX designer Kenya",
+    "product design Nairobi",
+    "startup MVP development Kenya",
+    "VoIP developer Kenya",
+    "web hosting Kenya",
+    "technical support Nairobi",
+    "technology consultant Nairobi",
     "programming training Kenya",
+    "coding classes Nairobi",
+    "digital skills training Kenya",
   ],
-  authors: [{ name: siteConfig.legalName, url: siteConfig.url }],
+  authors: [{ name: siteConfig.legalName, url: `${siteConfig.url}/about` }],
   creator: siteConfig.legalName,
-  publisher: siteConfig.legalName,
+  publisher: "BuildByMutinda",
+  applicationName: "BuildByMutinda — TISH",
   alternates: {
     canonical: "/",
+  },
+  icons: {
+    icon: [
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+    shortcut: "/favicon.ico",
   },
   openGraph: {
     type: "website",
     locale: "en_KE",
     url: siteConfig.url,
-    siteName: "TISH",
+    siteName: "BuildByMutinda — TISH",
     title: siteConfig.title,
     description: siteConfig.description,
     images: [
@@ -55,7 +74,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "TISH — Daniel Mutinda, Software Engineer & Technology Consultant",
+        alt: "Daniel Mutinda (TISH) — BuildByMutinda | Software Engineer & Technology Consultant",
       },
     ],
   },
@@ -65,6 +84,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: ["/og-image.png"],
   },
+  manifest: "/manifest.webmanifest",
   robots: {
     index: true,
     follow: true,
@@ -105,6 +125,9 @@ export default function RootLayout({
         </main>
         <FloatingWhatsApp />
         <Analytics />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(organizationJsonLd())} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(personJsonLd())} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(websiteJsonLd())} />
       </body>
     </html>
   );

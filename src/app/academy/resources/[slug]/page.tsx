@@ -8,7 +8,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { getPathway } from "@/data/academy";
 import { getResource, resources } from "@/data/academy-resources";
 import { siteConfig } from "@/data/site";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!resource) return { title: "Resource Not Found" };
 
   return {
-    title: `${resource.title} | Free TISH Academy Resource`,
+    title: { absolute: `${resource.title} | TISH Academy` },
     description: resource.description,
     keywords: [...resource.technologies, resource.category, "TISH Academy", "free programming resources Kenya"],
     alternates: { canonical: `/academy/resources/${resource.slug}` },
@@ -35,11 +35,13 @@ export async function generateMetadata({
       description: resource.description,
       url: `${siteConfig.url}/academy/resources/${resource.slug}`,
       type: "article",
+      images: [defaultOgImage],
     },
     twitter: {
       card: "summary_large_image",
       title: `${resource.title} | TISH Academy`,
       description: resource.description,
+      images: ["/og-image.png"],
     },
   };
 }
@@ -72,11 +74,17 @@ export default async function ResourcePage({
     teaches: resource.technologies,
     author: {
       "@type": "Person",
+      "@id": `${siteConfig.url}/#person`,
       name: siteConfig.legalName,
       alternateName: siteConfig.name,
-      url: siteConfig.url,
+      url: `${siteConfig.url}/about`,
     },
-    publisher: { "@type": "Organization", name: "TISH Academy", url: `${siteConfig.url}/academy` },
+    publisher: {
+      "@type": "EducationalOrganization",
+      "@id": `${siteConfig.url}/academy#organization`,
+      name: "TISH Academy",
+      url: `${siteConfig.url}/academy`,
+    },
   };
 
   const breadcrumbSchema = {

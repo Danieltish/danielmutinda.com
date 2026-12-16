@@ -5,19 +5,39 @@ import ServiceCard from "@/components/ServiceCard";
 import TrackedLink from "@/components/TrackedLink";
 import ContactActions from "@/components/ContactActions";
 import { serviceCategories, services } from "@/data/services";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Professional Technology Services",
   description:
     "Explore all TISH services: web and mobile app development, AI and business automation, UI/UX design, startup MVPs, APIs, backend architecture, VoIP, cloud hosting, technical support, consulting and TISH Academy training.",
+  keywords: [
+    "technology services Kenya",
+    "web development services Nairobi",
+    "mobile app development Kenya",
+    "AI automation services Kenya",
+    "UI UX design services Nairobi",
+    "MVP development Kenya",
+    "web hosting and technical support Kenya",
+    "technology consulting Nairobi",
+    "programming training Kenya",
+    "BuildByMutinda services",
+  ],
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Professional Technology Services | TISH",
+    title: "Professional Technology Services | TISH · BuildByMutinda",
     description:
       "Web, mobile, AI, design, cloud, support, consulting and training services by TISH (Daniel Mutinda).",
     url: `${siteConfig.url}/services`,
+    type: "website",
+    images: [defaultOgImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Professional Technology Services | TISH · BuildByMutinda",
+    description: "Web, mobile, AI, design, cloud, support, consulting and training services by TISH.",
+    images: ["/og-image.png"],
   },
 };
 

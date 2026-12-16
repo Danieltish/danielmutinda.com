@@ -8,9 +8,9 @@ import ServiceCard from "@/components/ServiceCard";
 import ProjectCard from "@/components/ProjectCard";
 import TrackedLink from "@/components/TrackedLink";
 import ContactActions from "@/components/ContactActions";
-import { getService, services } from "@/data/services";
+import { getService, serviceFaqs, serviceProcess, services } from "@/data/services";
 import { getProjectsBySlugs } from "@/data/projects";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 import { academyRegistrationUrl, siteConfig } from "@/data/site";
 
 export const dynamicParams = false;
@@ -29,19 +29,29 @@ export async function generateMetadata({
   if (!service) return { title: "Service Not Found" };
 
   return {
-    title: service.name,
-    description: service.summary,
+    title: `${service.name} in Kenya & Internationally`,
+    description: `${service.summary} Serving clients in Nairobi, Kenya, Africa and internationally.`,
+    keywords: [
+      service.shortName,
+      `${service.shortName} Kenya`,
+      `${service.shortName} Nairobi`,
+      "technology services Kenya",
+      "BuildByMutinda",
+      "TISH",
+    ],
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
-      title: `${service.name} | TISH`,
+      title: `${service.name} | TISH · BuildByMutinda`,
       description: service.summary,
       url: `${siteConfig.url}/services/${service.slug}`,
       type: "website",
+      images: [defaultOgImage],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${service.name} | TISH`,
+      title: `${service.name} | TISH · BuildByMutinda`,
       description: service.summary,
+      images: ["/og-image.png"],
     },
   };
 }
@@ -56,6 +66,8 @@ export default async function ServicePage({
   if (!service) notFound();
 
   const relatedProjects = getProjectsBySlugs(service.relatedProjects);
+  const processSteps = serviceProcess[service.slug];
+  const faqs = serviceFaqs[service.slug];
   const relatedServices = services
     .filter((item) => item.slug !== service.slug && item.category === service.category)
     .slice(0, 3);
@@ -67,12 +79,14 @@ export default async function ServicePage({
     serviceType: service.shortName,
     description: service.summary,
     provider: {
-      "@type": "Person",
-      name: siteConfig.legalName,
-      alternateName: siteConfig.name,
+      "@type": "Organization",
+      "@id": `${siteConfig.url}/#organization`,
+      name: "BuildByMutinda",
+      alternateName: "TISH",
       url: siteConfig.url,
+      founder: { "@type": "Person", "@id": `${siteConfig.url}/#person`, name: siteConfig.legalName },
     },
-    areaServed: ["Kenya", "Worldwide"],
+    areaServed: ["Nairobi", "Kenya", "East Africa", "Africa", "Worldwide"],
     url: `${siteConfig.url}/services/${service.slug}`,
   };
 
@@ -90,6 +104,18 @@ export default async function ServicePage({
       },
     ],
   };
+
+  const faqSchema = faqs
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        })),
+      }
+    : null;
 
   const contactHref = (intent: string) =>
     `/?intent=${intent}&service=${service.slug}#contact`;
@@ -171,6 +197,9 @@ export default async function ServicePage({
             </p>
             <ContactActions location="service_hero" className="mt-3" />
           </div>
+          <p className="mt-4 text-xs text-[#A3A3A3]">
+            Based in Nairobi, Kenya — working with clients across Kenya, Africa and internationally.
+          </p>
         </div>
       </section>
 
@@ -217,6 +246,57 @@ export default async function ServicePage({
           </div>
         </div>
       </section>
+
+      {processSteps && (
+        <section className="border-t border-[#262626] bg-[#0D0D0D]">
+          <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
+            <SectionHeading
+              eyebrow="Development Process"
+              title="How this service is delivered"
+              description="A clear, practical process from first conversation to launch and support."
+            />
+            <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+              {processSteps.map((step, index) => (
+                <li key={step} className="rounded-2xl border border-[#262626] bg-[#111111] p-5">
+                  <span className="font-mono text-xs font-bold text-[#FFB800]">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">{step}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
+      {faqs && (
+        <section className="container mx-auto max-w-4xl px-6 py-12 md:py-16">
+          <SectionHeading
+            align="center"
+            eyebrow="Frequently Asked Questions"
+            title={`${service.shortName} FAQs`}
+            description="Practical answers for businesses in Kenya and international clients."
+          />
+          <div className="mt-8 space-y-3">
+            {faqs.map((faq) => (
+              <details
+                key={faq.question}
+                className="group overflow-hidden rounded-2xl border border-[#262626] bg-[#111111]"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-[#FAFAFA] marker:hidden hover:bg-[#151515] sm:text-base">
+                  {faq.question}
+                  <span className="text-lg leading-none text-[#FFB800] transition-transform group-open:rotate-45" aria-hidden="true">
+                    +
+                  </span>
+                </summary>
+                <div className="border-t border-[#262626] px-5 py-4">
+                  <p className="text-sm leading-relaxed text-[#A3A3A3] sm:text-base">{faq.answer}</p>
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
 
       {relatedProjects.length > 0 && (
         <section className="border-y border-[#262626] bg-[#0D0D0D]">
@@ -281,6 +361,7 @@ export default async function ServicePage({
 
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(serviceSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)} />
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema)} />}
     </div>
   );
 }

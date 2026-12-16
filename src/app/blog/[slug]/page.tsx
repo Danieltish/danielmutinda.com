@@ -6,7 +6,7 @@ import NewsletterForm from "@/components/NewsletterForm";
 import TrackedLink from "@/components/TrackedLink";
 import { formatPostDate, getPost, posts } from "@/data/posts";
 import { siteConfig } from "@/data/site";
-import { jsonLd } from "@/lib/seo";
+import { jsonLd, defaultOgImage } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -27,6 +27,7 @@ export async function generateMetadata({
     title: post.title,
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
+    keywords: [...post.tags, "Daniel Mutinda", "TISH", "BuildByMutinda", "TISH Academy"],
     openGraph: {
       type: "article",
       title: post.title,
@@ -35,11 +36,13 @@ export async function generateMetadata({
       publishedTime: post.date,
       authors: [siteConfig.legalName],
       tags: post.tags,
+      images: [defaultOgImage],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.excerpt,
+      images: ["/og-image.png"],
     },
   };
 }
@@ -62,14 +65,16 @@ export default async function BlogPostPage({
     dateModified: post.date,
     author: {
       "@type": "Person",
+      "@id": `${siteConfig.url}/#person`,
       name: siteConfig.legalName,
       alternateName: siteConfig.name,
-      url: siteConfig.url,
+      url: `${siteConfig.url}/about`,
     },
     publisher: {
-      "@type": "Person",
-      name: siteConfig.legalName,
-      url: siteConfig.url,
+      "@type": "Organization",
+      "@id": `${siteConfig.url}/#organization`,
+      name: "BuildByMutinda",
+      logo: { "@type": "ImageObject", url: `${siteConfig.url}/icon-512.png` },
     },
     mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}`,
     keywords: post.tags.join(", "),
@@ -112,7 +117,11 @@ export default async function BlogPostPage({
         </h1>
         <p className="mt-4 text-base leading-relaxed text-[#A3A3A3] sm:text-lg">{post.excerpt}</p>
         <p className="mt-5 border-b border-[#262626] pb-6 text-xs font-medium uppercase tracking-wider text-zinc-500">
-          By {siteConfig.legalName} · {formatPostDate(post.date)} · {post.readTime}
+          By{" "}
+          <Link href="/about" className="text-[#FFD54A] hover:text-[#FFF0A3]">
+            {siteConfig.legalName} (TISH)
+          </Link>{" "}
+          · {formatPostDate(post.date)} · {post.readTime}
         </p>
 
         <div className="mt-8 space-y-8">
@@ -124,7 +133,7 @@ export default async function BlogPostPage({
                 </h2>
               )}
               <div className="mt-3 space-y-4">
-                {section.paragraphs.map((paragraph) => (
+                {section.paragraphs?.map((paragraph) => (
                   <p key={paragraph} className="text-base leading-relaxed text-zinc-300">
                     {paragraph}
                   </p>
@@ -143,6 +152,23 @@ export default async function BlogPostPage({
             </section>
           ))}
         </div>
+
+        {post.relatedLinks && post.relatedLinks.length > 0 && (
+          <div className="mt-10 rounded-2xl border border-[#262626] bg-[#111111] p-5">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-[#FFB800]">Related services & resources</h2>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {post.relatedLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="rounded-full border border-[#262626] bg-[#0D0D0D] px-3 py-1.5 text-xs font-semibold text-[#FAFAFA] transition-colors hover:border-[#FFB800]/50 hover:text-[#FFD54A]"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         <div className="mt-12 gold-panel rounded-3xl p-7 sm:p-9">
           <h2 className="text-2xl font-extrabold tracking-tight text-white">

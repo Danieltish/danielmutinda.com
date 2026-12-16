@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import TrackedLink from "@/components/TrackedLink";
 import { Download } from "lucide-react";
@@ -98,6 +99,12 @@ export default function AboutSection() {
               <Download className="h-4 w-4" aria-hidden="true" />
               Download Company Profile
             </a>
+            <Link
+              href="/about"
+              className="btn-gold-secondary inline-flex h-11 items-center justify-center gap-2 rounded-xl px-5 text-sm font-bold"
+            >
+              Full Profile
+            </Link>
           </div>
         </div>
       </div>

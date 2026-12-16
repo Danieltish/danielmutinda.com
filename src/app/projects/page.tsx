@@ -4,18 +4,38 @@ import ProjectsExplorer from "@/components/ProjectsExplorer";
 import TrackedLink from "@/components/TrackedLink";
 import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/site";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Projects & Case Studies",
   description:
     "Explore projects built by TISH (Daniel Mutinda): CallHub360, SabbyAI, FarmMall, Dacafovy, Mseewa ServiceNow and Kahustle — with technology stacks, contributions and live links.",
+  keywords: [
+    "Daniel Mutinda projects",
+    "TISH portfolio",
+    "CallHub360",
+    "SabbyAI",
+    "FarmMall",
+    "Dacafovy",
+    "Mseewa ServiceNow",
+    "Kahustle",
+    "software engineer Kenya portfolio",
+    "telecom VoIP platform Kenya",
+  ],
   alternates: { canonical: "/projects" },
   openGraph: {
-    title: "Projects & Case Studies | TISH",
+    title: "Projects & Case Studies | TISH · BuildByMutinda",
     description:
       "Real platforms across telecom, AI, agritech, professional services and community marketplaces.",
     url: `${siteConfig.url}/projects`,
+    type: "website",
+    images: [defaultOgImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Projects & Case Studies | TISH · BuildByMutinda",
+    description: "Real platforms across telecom, AI, agritech, professional services and marketplaces.",
+    images: ["/og-image.png"],
   },
 };
 

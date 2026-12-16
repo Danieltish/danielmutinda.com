@@ -14,7 +14,7 @@ import TrackPageView from "@/components/TrackPageView";
 import ShareButtons from "@/components/ShareButtons";
 import { getPathway, pathways } from "@/data/academy";
 import { academyRegistrationUrl, siteConfig } from "@/data/site";
-import { jsonLd } from "@/lib/seo";
+import { defaultOgImage, jsonLd } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -32,7 +32,7 @@ export async function generateMetadata({
   if (!pathway) return { title: "Pathway Not Found" };
 
   return {
-    title: `${pathway.title} Training | TISH Academy`,
+    title: { absolute: `${pathway.title} Training | TISH Academy` },
     description: `${pathway.description} Learn at TISH Academy with practical projects, mentorship and a clear pathway from beginner to professional.`,
     keywords: [...pathway.keywords, "TISH Academy", "programming courses in Kenya", "coding classes in Nairobi"],
     alternates: { canonical: `/academy/courses/${pathway.slug}` },
@@ -41,11 +41,13 @@ export async function generateMetadata({
       description: pathway.tagline,
       url: `${siteConfig.url}/academy/courses/${pathway.slug}`,
       type: "website",
+      images: [defaultOgImage],
     },
     twitter: {
       card: "summary_large_image",
       title: `${pathway.title} | TISH Academy`,
       description: pathway.tagline,
+      images: ["/og-image.png"],
     },
   };
 }
@@ -70,8 +72,10 @@ export default async function CoursePage({
     description: pathway.description,
     provider: {
       "@type": "EducationalOrganization",
+      "@id": `${siteConfig.url}/academy#organization`,
       name: "TISH Academy",
-      sameAs: `${siteConfig.url}/academy`,
+      url: `${siteConfig.url}/academy`,
+      parentOrganization: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: "BuildByMutinda" },
     },
     educationalLevel: pathway.level,
     teaches: pathway.outcomes,

@@ -1,14 +1,21 @@
-# TISH — Daniel Mutinda
+# TISH (Daniel Mutinda) — BuildByMutinda
 
-> TISH is the personal brand of Daniel Mutinda, a full-stack software engineer, product builder, technology consultant, entrepreneur and educator based in Nairobi, Kenya, working with clients in Kenya and internationally. TISH builds websites, web and mobile applications, AI automation, digital products and cloud infrastructure, and provides technical support, consulting and practical training through TISH Academy.
+> Daniel Mutinda, known as TISH, is a full-stack software engineer, product builder, technology consultant, founder of BuildByMutinda and lead instructor at TISH Academy. Based in Nairobi, Kenya, he builds websites, web and mobile applications, AI automation, digital products and cloud infrastructure, and provides technical support, consulting and practical technology training for clients in Kenya, Africa and internationally.
+
+## Brand relationship
+
+- Daniel Mutinda (TISH): software engineer, product builder, technology consultant, entrepreneur and educator.
+- BuildByMutinda: the website, brand and professional services platform for Daniel Mutinda (TISH).
+- TISH Academy: the technology education and mentorship platform under TISH, offering practical pathways, roadmaps, free resources and training.
 
 ## Primary pages
 
 - [Home](https://www.buildbymutinda.co.ke/): Overview of TISH, featured projects, services, process, TISH Academy, blog and inquiry form.
-- [Services](https://www.buildbymutinda.co.ke/services): All professional services offered by TISH.
+- [About Daniel Mutinda (TISH)](https://www.buildbymutinda.co.ke/about): Professional background, founder roles, expertise, verified achievements and selected projects.
+- [Services](https://www.buildbymutinda.co.ke/services): All professional services offered by TISH and BuildByMutinda.
 - [Projects](https://www.buildbymutinda.co.ke/projects): Portfolio and case studies with live links.
-- [TISH Academy](https://www.buildbymutinda.co.ke/academy): Programming, AI and digital skills training.
-- [Blog](https://www.buildbymutinda.co.ke/blog): Practical articles on software, AI and product development.
+- [TISH Academy](https://www.buildbymutinda.co.ke/academy): Programming, AI and digital skills training, roadmaps, free resources and interactive tools.
+- [Blog](https://www.buildbymutinda.co.ke/blog): Practical articles on software, AI, product development, costs, digital transformation and careers in Kenya.
 - [Contact](https://www.buildbymutinda.co.ke/#contact): Project inquiry, quote request and free consultation form.
 - [Privacy Notice](https://www.buildbymutinda.co.ke/privacy): How inquiry data is handled.
 
@@ -33,16 +40,24 @@
 
 ## Featured projects
 
-- [CallHub360](https://www.buildbymutinda.co.ke/projects/callhub360): International call termination platform with WebRTC, microservices, FastAPI, Go, Flutter and Docker. Live: https://dev.callhub360.com/
+- [CallHub360](https://www.buildbymutinda.co.ke/projects/callhub360): International calling and call-termination platform with WebRTC, microservices, FastAPI, Go, Flutter and Docker. Live: https://dev.callhub360.com/
 - [SabbyAI](https://www.buildbymutinda.co.ke/projects/sabbyai): AI-powered sales platform on React, TypeScript, Supabase and Tailwind CSS. Live: https://sabbyai.vercel.app/
 - [FarmMall](https://www.buildbymutinda.co.ke/projects/farmmall): Digital farming platform for potato farmers built with Next.js, Django and Supabase. Live: https://farmmall.co.ke/
 - [Dacafovy](https://www.buildbymutinda.co.ke/projects/dacafovy): Business website for networking, CCTV and electrical installation services. Live: https://dacafovy.com/
 - [Mseewa ServiceNow](https://www.buildbymutinda.co.ke/projects/mseewa-servicenow): Service marketplace connecting small businesses with local providers. Live: https://mseewa-service-now.vercel.app/
-- [Kahustle](https://www.buildbymutinda.co.ke/projects/kahustle): Community opportunities and classifieds platform. Live: https://kahustle.co.ke/
+- [Kahustle](https://www.buildbymutinda.co.ke/projects/kahustle): Kenyan-owned online classifieds platform for cars, property, careers, construction freelancers and services. Live: https://kahustle.co.ke/
 
 ## TISH Academy registration
 
 Official registration form: https://docs.google.com/forms/d/e/1FAIpQLSfQuHqOsoVHmqfBOs0u2I1hk2ERQKmLAtSBUtYGqLoGSk2bxg/viewform?usp=sharing&ouid=102786945764318277170
+
+## Blog articles
+
+- [How Much Does Website Development Cost in Kenya?](https://www.buildbymutinda.co.ke/blog/how-much-does-website-development-cost-in-kenya)
+- [Website vs Web App vs Mobile App](https://www.buildbymutinda.co.ke/blog/website-vs-web-app-vs-mobile-app)
+- [AI Automation for Kenyan SMEs](https://www.buildbymutinda.co.ke/blog/ai-automation-for-kenyan-smes-practical-workflows)
+- [Business Digitization for Growing SMEs](https://www.buildbymutinda.co.ke/blog/business-digitization-guide-for-growing-smes)
+- [Start a Software Engineering Career in Kenya](https://www.buildbymutinda.co.ke/blog/start-software-engineering-career-kenya-without-cs-degree)
 
 ## Contact
 

@@ -4,8 +4,21 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Privacy Notice",
   description:
-    "How TISH (Daniel Mutinda) collects, uses and protects information submitted through inquiry, consultation, newsletter and TISH Academy forms.",
+    "How TISH (Daniel Mutinda) and BuildByMutinda collect, use and protect information submitted through inquiry, consultation, newsletter and TISH Academy forms.",
   alternates: { canonical: "/privacy" },
+  openGraph: {
+    title: "Privacy Notice | TISH · BuildByMutinda",
+    description: "How TISH and BuildByMutinda collect, use and protect information submitted through website forms.",
+    url: "https://www.buildbymutinda.co.ke/privacy",
+    type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "TISH — BuildByMutinda Privacy Notice" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Notice | TISH · BuildByMutinda",
+    description: "How TISH and BuildByMutinda collect, use and protect information submitted through website forms.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function PrivacyPage() {

@@ -1,42 +1,106 @@
 import Image from "next/image";
+import TrackedLink from "@/components/TrackedLink";
+import { Download } from "lucide-react";
+
+const roles = [
+  "Software Engineer",
+  "Product Builder",
+  "Technology Consultant",
+  "Entrepreneur",
+  "Educator",
+];
+
+const audiences = [
+  "Individuals & career builders",
+  "Startups & founders",
+  "SMEs & local businesses",
+  "Established organizations",
+];
 
 export default function AboutSection() {
   return (
-    <section id="about" className="container mx-auto px-6 py-12 md:py-20 lg:py-24 max-w-6xl scroll-mt-20">
-      <div className="text-center md:text-left flex flex-col items-center md:items-start mb-8 lg:mb-12">
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">
-          About Me
-        </h2>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16 items-center">
-        {/* Left Side: Text Context */}
-        <div className="prose dark:prose-invert max-w-none text-base sm:text-lg text-center md:text-left order-2 md:order-1">
-          <p className="leading-7 sm:leading-8 text-muted-foreground font-medium">
-            Hello! I'm Daniel Mutinda, also known as <strong>TISH</strong>. Welcome to my personal slice of the internet where logic meets creativity and complex problems find elegant solutions.
-          </p>
-          <p className="leading-7 sm:leading-8 mt-6 text-muted-foreground">
-            I specialize in crafting high-performance, full-stack applications—ranging from advanced telecommunications to agricultural tech. My focus right now spans a diverse portfolio of platforms I've built from the ground up and currently maintain. This includes <strong>CallHub360</strong> (a robust VoIP microservice architecture), <strong>FarmMall</strong> (digital farming with Next.js and Django), and community empowerment hubs like <strong>Mseewa ServiceNow</strong> and <strong>Kahustle</strong>. I also deliver custom networking solutions via <strong>Dacafovy</strong>.
-          </p>
-          <p className="leading-7 sm:leading-8 mt-6 text-muted-foreground">
-            Whether it's deploying scalable backend infrastructures, spinning up pixel-perfect UIs, or managing secure databases, my goal is always the same: to engineer seamless, highly-impactful experiences that people actually love using.
-          </p>
+    <section id="about" className="container mx-auto max-w-6xl scroll-mt-24 px-6 py-14 md:py-20">
+      <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        {/* Visual */}
+        <div className="relative order-1 w-full lg:order-2">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] border border-white/10 bg-zinc-950 shadow-2xl sm:aspect-[4/3]">
+            <Image
+              src="/coding-setup.jpg"
+              alt="Code on a developer workspace"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover transition-transform duration-700 hover:scale-[1.03]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+            <div className="absolute bottom-4 left-4 right-4 flex flex-wrap gap-2">
+              {roles.map((role) => (
+                <span
+                  key={role}
+                  className="rounded-full border border-white/10 bg-black/60 px-3 py-1 text-[11px] font-semibold text-zinc-200 backdrop-blur-md"
+                >
+                  {role}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
 
-        {/* Right Side: Coding Image */}
-        <div className="relative w-full aspect-square sm:aspect-[4/3] md:aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl border border-zinc-800/50 group order-1 md:order-2">
-          <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/10 to-transparent z-10 mix-blend-overlay pointer-events-none" />
-          <Image 
-            src="/coding-setup.jpg" 
-            alt="Code on a developer workspace" 
-            fill 
-            className="object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" 
-            priority
-          />
-          <div className="absolute inset-0 shadow-[inset_0_0_40px_rgba(0,0,0,0.2)] z-20 pointer-events-none rounded-[2rem]" />
+        {/* Copy */}
+        <div className="order-2 lg:order-1">
+          <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-blue-400">
+            About TISH
+          </p>
+          <h2 className="text-3xl font-extrabold tracking-[-0.035em] text-white sm:text-4xl">
+            Daniel Mutinda — engineer, builder, consultant and educator.
+          </h2>
+
+          <div className="mt-5 space-y-4 text-base leading-relaxed text-zinc-400">
+            <p>
+              I&apos;m Daniel Mutinda, known professionally as <strong className="font-semibold text-zinc-200">TISH</strong>.
+              I work at the intersection of technology, finance and business — helping people and
+              organizations turn complex problems into clean, dependable digital solutions.
+            </p>
+            <p>
+              My work spans full-stack web and mobile products, AI and automation, UI/UX and
+              product design, telecommunications and VoIP, cloud infrastructure, technical support
+              and practical training through TISH Academy.
+            </p>
+            <p>
+              Whether you are an individual building a career, a founder validating an idea, an
+              SME digitising operations or an established organization modernising systems, I bring
+              senior engineering and commercial context to the table.
+            </p>
+          </div>
+
+          <ul className="mt-6 grid gap-2 sm:grid-cols-2">
+            {audiences.map((audience) => (
+              <li key={audience} className="flex items-center gap-2 text-sm text-zinc-300">
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+                {audience}
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <TrackedLink
+              href="/?intent=book-consultation#contact"
+              event="cta_click"
+              eventParams={{ cta: "book_consultation", location: "about" }}
+              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+            >
+              Book a Consultation
+            </TrackedLink>
+            <a
+              href="/tish-company-profile.pdf"
+              download
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              Download Company Profile
+            </a>
+          </div>
         </div>
       </div>
     </section>
   );
 }
-

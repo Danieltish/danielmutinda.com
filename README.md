@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TISH — buildbymutinda.co.ke
+
+Personal brand and business website for **TISH (Daniel Mutinda)** — software engineer, product builder, technology consultant and educator.
+
+## Features
+
+- Premium responsive homepage with hero, capabilities, featured projects, 16 professional services, industries, process, testimonials/references, about, TISH Academy, blog, FAQ and lead inquiry form
+- Service landing pages at `/services/[slug]`
+- Project case studies at `/projects/[slug]`
+- TISH Academy page at `/academy`
+- Blog and educational resources at `/blog` and `/blog/[slug]`
+- Lead inquiry, consultation, quote and academy registration capture with consent
+- Newsletter subscription
+- SEO metadata, Open Graph image, JSON-LD structured data, sitemap and robots.txt
+- Optional GA4 conversion tracking for WhatsApp clicks, inquiries, consultations and student registration interest
+- Downloadable company profile at `/tish-company-profile.pdf`
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Verification
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
 
-## Learn More
+## Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+Copy `.env.example` to `.env.local` and configure as needed.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `NEXT_PUBLIC_SITE_URL` — production site URL used in canonical URLs, sitemap and structured data
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` — optional GA4 measurement ID for conversion tracking
+- `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` — optional Google Search Console verification token
+- Lead capture: configure either `LEAD_WEBHOOK_URL` (with optional `LEAD_WEBHOOK_SECRET`) or Notion via `NOTION_API_KEY` + `NOTION_LEADS_DATA_SOURCE_ID`
+- Newsletter capture: configure `NEWSLETTER_WEBHOOK_URL` or Notion via `NOTION_API_KEY` + `NOTION_NEWSLETTER_DATA_SOURCE_ID`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+When lead/newsletter capture is not configured, form submission falls back to WhatsApp/email so visitors can still reach TISH. Never commit `.env.local` or secrets.
 
-## Deploy on Vercel
+### Notion lead data source properties
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`Name` (title), `Email` (email), `Phone` (phone_number), `Company` (rich_text), `Service` (rich_text), `Intent` (rich_text), `Budget` (rich_text), `Timeline` (rich_text), `Message` (rich_text), `Consent` (checkbox), `Source` (rich_text), `Submitted` (date).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Notion newsletter data source properties
+
+`Email` (title), `Source` (rich_text), `Subscribed` (date).
+
+## Deployment
+
+Built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4. Deploy on Vercel or any Node.js host, set the environment variables above, and verify the domain in Google Search Console.

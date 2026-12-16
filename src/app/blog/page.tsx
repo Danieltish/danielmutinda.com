@@ -1,0 +1,103 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import NewsletterForm from "@/components/NewsletterForm";
+import { formatPostDate, posts } from "@/data/posts";
+import { siteConfig } from "@/data/site";
+import { jsonLd } from "@/lib/seo";
+
+export const metadata: Metadata = {
+  title: "Blog, Insights & Educational Resources",
+  description:
+    "Practical insights on software development, AI, startups, product design, architecture and digital growth from TISH (Daniel Mutinda).",
+  alternates: { canonical: "/blog" },
+  openGraph: {
+    title: "Blog & Insights | TISH",
+    description:
+      "Practical lessons on software, AI, startups, product development and digital growth.",
+    url: `${siteConfig.url}/blog`,
+  },
+};
+
+export default function BlogPage() {
+  const blogSchema = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: "TISH Insights",
+    url: `${siteConfig.url}/blog`,
+    description: "Articles on software development, AI, startups, design and digital growth.",
+    author: { "@type": "Person", name: siteConfig.legalName, alternateName: siteConfig.name },
+    blogPost: posts.map((post) => ({
+      "@type": "BlogPosting",
+      headline: post.title,
+      description: post.excerpt,
+      datePublished: post.date,
+      url: `${siteConfig.url}/blog/${post.slug}`,
+    })),
+  };
+
+  return (
+    <div className="flex flex-col">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.13),transparent_55%)]">
+        <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
+          <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-blue-400">
+            Insights &amp; Resources
+          </p>
+          <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
+            Practical ideas for building better digital products.
+          </h1>
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+            Notes from building and maintaining software products, applying AI in real work, and
+            helping people and organizations grow with technology.
+          </p>
+        </div>
+      </section>
+
+      <section className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
+        <div className="grid gap-5">
+          {posts.map((post) => (
+            <article
+              key={post.slug}
+              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-all duration-300 hover:border-blue-500/30 sm:p-8"
+            >
+              <div className="flex flex-wrap gap-2">
+                {post.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-md border border-white/10 bg-black/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-white transition-colors group-hover:text-blue-400">
+                <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+              </h2>
+              <p className="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+                {post.excerpt}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                <p className="text-xs font-medium uppercase tracking-wider text-zinc-500">
+                  {formatPostDate(post.date)} · {post.readTime}
+                </p>
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-400 transition-colors hover:text-blue-300"
+                >
+                  Read article
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-10">
+          <NewsletterForm />
+        </div>
+      </section>
+
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(blogSchema)} />
+    </div>
+  );
+}

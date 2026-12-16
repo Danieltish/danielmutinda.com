@@ -18,9 +18,25 @@ interface BlogPost {
   tags: string[];
 }
 
+interface NotionRichText {
+  plain_text?: string;
+}
+
+interface NotionPropertyValue {
+  title?: NotionRichText[];
+  rich_text?: NotionRichText[];
+  date?: { start?: string } | null;
+  multi_select?: { name: string }[];
+}
+
+interface NotionPage {
+  id: string;
+  properties: Record<string, NotionPropertyValue | undefined>;
+}
+
 export const getPublishedBlogs = async (): Promise<BlogPost[]> => {
   const dataSourceId = process.env.NOTION_DATABASE_ID;
-  
+
   if (!dataSourceId) {
     throw new Error("Missing NOTION_DATABASE_ID in environment variables");
   }
@@ -41,21 +57,23 @@ export const getPublishedBlogs = async (): Promise<BlogPost[]> => {
     ],
   });
 
-  return response.results.map((page: any) => {
+  return response.results.map((result) => {
+    const page = result as unknown as NotionPage;
+    const props = page.properties;
     return {
       id: page.id,
-      title: page.properties.Name.title[0]?.plain_text || "Untitled",
-      description: page.properties.Description.rich_text[0]?.plain_text || "",
-      date: page.properties.Date.date?.start || "",
-      slug: page.properties.Slug.rich_text[0]?.plain_text || "",
-      tags: page.properties.Tags.multi_select.map((tag: any) => tag.name) || [],
+      title: props.Name?.title?.[0]?.plain_text || "Untitled",
+      description: props.Description?.rich_text?.[0]?.plain_text || "",
+      date: props.Date?.date?.start || "",
+      slug: props.Slug?.rich_text?.[0]?.plain_text || "",
+      tags: props.Tags?.multi_select?.map((tag) => tag.name) || [],
     };
   });
 };
 
 export const getSingleBlogPost = async (slug: string) => {
   const dataSourceId = process.env.NOTION_DATABASE_ID;
-  
+
   if (!dataSourceId) {
     throw new Error("Missing NOTION_DATABASE_ID in environment variables");
   }
@@ -67,7 +85,7 @@ export const getSingleBlogPost = async (slug: string) => {
       property: "Slug",
       formula: {
         string: {
-          equals: slug, // Assuming Slug is a formula or simple rich_text; might vary based on your DB setup
+          equals: slug, // Assumes Slug is a formula or rich_text property
         },
       },
     },
@@ -77,7 +95,8 @@ export const getSingleBlogPost = async (slug: string) => {
     return null;
   }
 
-  const page: any = response.results[0];
+  const page = response.results[0] as unknown as NotionPage;
+  const props = page.properties;
 
   // 2. Fetch the page blocks/content strings and convert to Markdown
   const mdBlocks = await n2m.pageToMarkdown(page.id);
@@ -86,9 +105,9 @@ export const getSingleBlogPost = async (slug: string) => {
   return {
     metadata: {
       id: page.id,
-      title: page.properties.Name.title[0]?.plain_text,
-      date: page.properties.Date.date?.start,
+      title: props.Name?.title?.[0]?.plain_text,
+      date: props.Date?.date?.start,
     },
-    markdown: mdString.parent
+    markdown: mdString.parent,
   };
 };

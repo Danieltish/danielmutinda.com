@@ -8,10 +8,10 @@ import { academyRegistrationUrl } from "@/data/site";
 export default function AcademySection() {
   return (
     <section id="academy" className="container mx-auto max-w-6xl scroll-mt-24 px-6 py-14 md:py-20">
-      <div className="overflow-hidden rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_55%)] p-6 sm:p-10 lg:p-12">
+      <div className="overflow-hidden gold-panel rounded-3xl p-6 sm:p-10 lg:p-12">
         <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-center">
           <div>
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
+            <div className="gold-icon-tile flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
               <GraduationCap className="h-5 w-5" aria-hidden="true" />
             </div>
             <SectionHeading

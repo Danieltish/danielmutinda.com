@@ -264,7 +264,7 @@ export default async function ProjectPage({
       </section>
 
       <section className="container mx-auto max-w-6xl px-6 pb-16 md:pb-20">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div className="flex flex-col items-start justify-between gap-6 gold-panel rounded-3xl p-7 sm:flex-row sm:items-center sm:p-10">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Have a similar platform in mind?

@@ -89,7 +89,7 @@ export default function AcademyPage() {
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
           <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div>
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
+              <div className="gold-icon-tile flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
                 <GraduationCap className="h-5 w-5" aria-hidden="true" />
               </div>
               <p className="mt-5 font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
@@ -222,7 +222,7 @@ export default function AcademyPage() {
       </section>
 
       <section className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div className="flex flex-col items-start justify-between gap-6 gold-panel rounded-3xl p-7 sm:flex-row sm:items-center sm:p-10">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Ready to build your digital skills?

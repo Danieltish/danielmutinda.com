@@ -111,7 +111,7 @@ export default async function ServicePage({
           </nav>
 
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
+            <div className="gold-icon-tile flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
               <ServiceIcon name={service.icon} className="h-5 w-5" />
             </div>
             <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">
@@ -247,7 +247,7 @@ export default async function ServicePage({
       )}
 
       <section className="container mx-auto max-w-6xl px-6 pb-16 md:pb-20">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div className="flex flex-col items-start justify-between gap-6 gold-panel rounded-3xl p-7 sm:flex-row sm:items-center sm:p-10">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Ready to discuss your {service.shortName.toLowerCase()} needs?

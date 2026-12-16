@@ -144,7 +144,7 @@ export default async function BlogPostPage({
           ))}
         </div>
 
-        <div className="mt-12 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:p-9">
+        <div className="mt-12 gold-panel rounded-3xl p-7 sm:p-9">
           <h2 className="text-2xl font-extrabold tracking-tight text-white">
             Have a project this applies to?
           </h2>

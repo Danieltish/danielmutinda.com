@@ -26,8 +26,9 @@ export default function TrackedLink({
     hrefString.startsWith("http") ||
     hrefString.startsWith("mailto:") ||
     hrefString.startsWith("tel:");
+  const isPlainAnchor = hrefString.startsWith("/api/");
 
-  if (isExternal) {
+  if (isExternal || isPlainAnchor) {
     return (
       <a
         href={hrefString}

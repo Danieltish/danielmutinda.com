@@ -6,7 +6,7 @@ import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "fallback" | "error";
 
-export default function NewsletterForm() {
+export default function NewsletterForm({ location = "blog_section" }: { location?: string }) {
   const [email, setEmail] = useState("");
   const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<Status>("idle");
@@ -29,12 +29,12 @@ export default function NewsletterForm() {
         setStatus("success");
         setMessage("You're subscribed. Watch your inbox for practical insights and resources.");
         setEmail("");
-        trackEvent("newsletter_subscribe", { location: "blog_section" });
+        trackEvent("newsletter_subscribe", { location });
         return;
       }
 
       if (res.status === 503 && data.mailtoUrl) {
-        trackEvent("newsletter_fallback_email", { location: "blog_section" });
+        trackEvent("newsletter_fallback_email", { location });
         window.location.href = data.mailtoUrl;
         setStatus("fallback");
         setMessage("Opening your email app to complete your subscription.");

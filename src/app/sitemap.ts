@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { services } from "@/data/services";
 import { projects } from "@/data/projects";
 import { posts } from "@/data/posts";
+import { pathways } from "@/data/academy";
+import { resources } from "@/data/academy-resources";
 import { siteConfig } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -38,5 +40,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...projectRoutes, ...postRoutes];
+  const academyCourseRoutes: MetadataRoute.Sitemap = pathways.map((pathway) => ({
+    url: `${base}/academy/courses/${pathway.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  const academyResourceRoutes: MetadataRoute.Sitemap = resources.map((resource) => ({
+    url: `${base}/academy/resources/${resource.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.5,
+  }));
+
+  return [
+    ...staticRoutes,
+    ...serviceRoutes,
+    ...projectRoutes,
+    ...postRoutes,
+    ...academyCourseRoutes,
+    ...academyResourceRoutes,
+  ];
 }

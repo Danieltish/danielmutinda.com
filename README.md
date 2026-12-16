@@ -40,6 +40,8 @@ Copy `.env.example` to `.env.local` and configure as needed.
 - `NEXT_PUBLIC_GA_MEASUREMENT_ID` — optional GA4 measurement ID for conversion tracking
 - `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` — optional Google Search Console verification token
 - Lead capture: configure either `LEAD_WEBHOOK_URL` (with optional `LEAD_WEBHOOK_SECRET`) or Notion via `NOTION_API_KEY` + `NOTION_LEADS_DATA_SOURCE_ID`
+- Academy lead capture: set `ACADEMY_LEAD_WEBHOOK_URL` (or reuse `LEAD_WEBHOOK_URL`) or Notion via `NOTION_API_KEY` + `NOTION_ACADEMY_LEADS_DATA_SOURCE_ID`. If unconfigured, the academy form falls back to WhatsApp.
+- TISH Academy content lives in `src/data/academy.ts`, `src/data/academy-resources.ts` and `src/data/academy-tools.ts` so pathways, roadmaps, resources, quizzes, projects and admissions information can be expanded without redesigning pages.
 - Newsletter capture: configure `NEWSLETTER_WEBHOOK_URL` or Notion via `NOTION_API_KEY` + `NOTION_NEWSLETTER_DATA_SOURCE_ID`
 
 When lead/newsletter capture is not configured, form submission falls back to WhatsApp/email so visitors can still reach TISH. Never commit `.env.local` or secrets.

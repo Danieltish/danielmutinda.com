@@ -92,16 +92,16 @@ export default function HeroSection() {
           >
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-3 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-blue-600/20 via-transparent to-transparent blur-2xl"
+              className="pointer-events-none absolute -inset-3 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-amber-500/25 via-amber-500/5 to-transparent blur-2xl"
             />
-            <div className="group relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/10 bg-zinc-950 shadow-2xl shadow-blue-950/30">
+            <div className="group relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-amber-400/25 bg-zinc-950 shadow-2xl shadow-amber-950/30">
               <Image
                 src="/profile.jpg"
                 alt="Daniel Mutinda, also known as TISH"
                 fill
                 priority
                 sizes="(max-width: 1024px) 384px, 448px"
-                className="object-cover object-[50%_18%] grayscale contrast-[1.05] transition-all duration-700 group-hover:scale-[1.03] group-hover:grayscale-0"
+                className="object-cover object-[50%_18%] saturate-[1.04] contrast-[1.02] transition-all duration-700 group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/5 to-transparent" />
               <div className="absolute inset-x-4 bottom-4 flex items-center justify-between rounded-2xl border border-white/10 bg-black/60 px-4 py-3 backdrop-blur-md">
@@ -111,7 +111,7 @@ export default function HeroSection() {
                 </div>
                 <span
                   aria-hidden="true"
-                  className="h-2 w-2 rounded-full bg-blue-500 shadow-[0_0_12px_rgba(59,130,246,0.8)]"
+                  className="h-2 w-2 rounded-full bg-amber-400 shadow-[0_0_12px_rgba(251,191,36,0.85)]"
                 />
               </div>
             </div>

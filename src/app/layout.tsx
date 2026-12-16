@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Analytics from "@/components/Analytics";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import StickyContactBar from "@/components/StickyContactBar";
 import { siteConfig } from "@/data/site";
 
 const geistSans = Geist({
@@ -92,7 +93,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
+      <body className="min-h-full flex flex-col bg-background text-foreground pb-[calc(7rem+env(safe-area-inset-bottom))] md:pb-0">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white"
@@ -104,6 +105,7 @@ export default function RootLayout({
           {children}
         </main>
         <FloatingWhatsApp />
+        <StickyContactBar />
         <Analytics />
       </body>
     </html>

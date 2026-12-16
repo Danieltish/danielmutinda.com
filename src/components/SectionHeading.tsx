@@ -20,7 +20,7 @@ export default function SectionHeading({
   return (
     <div className={`flex max-w-2xl flex-col ${alignment} ${className}`}>
       {eyebrow && (
-        <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-blue-400">
+        <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-gold-400">
           {eyebrow}
         </p>
       )}

@@ -67,7 +67,7 @@ export default function NewsletterForm() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@company.com"
-          className="h-11 flex-1 rounded-xl border border-white/15 bg-black/40 px-4 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="h-11 flex-1 rounded-xl border border-white/15 bg-black/40 px-4 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-gold-500"
         />
         <input
           type="text"
@@ -82,7 +82,7 @@ export default function NewsletterForm() {
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-60"
+ className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === "submitting" ? (
             <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />

@@ -24,7 +24,7 @@ const initialFields = {
 };
 
 const inputClass =
-  "flex h-11 w-full rounded-lg border border-white/15 bg-black/40 px-3.5 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500";
+  "flex h-11 w-full rounded-lg border border-white/15 bg-black/40 px-3.5 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500";
 
 const labelClass = "text-xs font-semibold uppercase tracking-wider text-zinc-300";
 
@@ -321,7 +321,7 @@ export default function LeadForm() {
             rows={5}
             value={fields.message}
             onChange={(e) => updateField("message", e.target.value)}
-            className="flex w-full resize-y rounded-lg border border-white/15 bg-black/40 px-3.5 py-3 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="flex w-full resize-y rounded-lg border border-white/15 bg-black/40 px-3.5 py-3 text-sm text-white placeholder:text-zinc-500 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500"
             placeholder="Describe your idea, current challenge, must-have features or training goals..."
           />
         </div>
@@ -344,12 +344,12 @@ export default function LeadForm() {
             required
             checked={fields.consent}
             onChange={(e) => updateField("consent", e.target.checked)}
-            className="mt-0.5 h-4 w-4 shrink-0 rounded border-white/20 bg-black accent-blue-600"
+            className="mt-0.5 h-4 w-4 shrink-0 rounded border-white/20 bg-black accent-gold-600"
           />
           <span>
             I consent to TISH using the details above to respond to my inquiry and manage related
             communication, as described in the{" "}
-            <Link href="/privacy" className="font-semibold text-blue-400 underline-offset-2 hover:underline">
+            <Link href="/privacy" className="font-semibold text-gold-400 underline-offset-2 hover:underline">
               privacy notice
             </Link>
             . *
@@ -359,7 +359,7 @@ export default function LeadForm() {
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-7 text-sm font-bold text-white shadow-lg shadow-blue-500/20 transition-all duration-300 hover:scale-[1.01] hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black disabled:cursor-not-allowed disabled:opacity-60"
+ className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-gold-metallic px-7 text-sm font-bold text-black shadow-lg shadow-gold-500/20 transition-all duration-300 hover:scale-[1.01] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === "submitting" ? (
             <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
@@ -378,7 +378,7 @@ export default function LeadForm() {
                 ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-300"
                 : status === "error"
                   ? "border-red-500/30 bg-red-500/10 text-red-300"
-                  : "border-blue-500/30 bg-blue-500/10 text-blue-200"
+                  : "border-gold-500/30 bg-gold-500/10 text-gold-200"
             }`}
           >
             {message}

@@ -96,7 +96,7 @@ export default async function ServicePage({
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.12),transparent_55%)]">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(225,145,22,0.12),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
             <Link href="/" className="transition-colors hover:text-zinc-300">
@@ -111,10 +111,10 @@ export default async function ServicePage({
           </nav>
 
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-500/20 bg-blue-500/10 text-blue-400">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/20 bg-gold-500/10 text-gold-400">
               <ServiceIcon name={service.icon} className="h-5 w-5" />
             </div>
-            <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-blue-400">
+            <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">
               {service.category}
             </span>
           </div>
@@ -132,7 +132,7 @@ export default async function ServicePage({
                 href={academyRegistrationUrl}
                 event="academy_register"
                 eventParams={{ location: "training_service_hero" }}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
               >
                 Register for TISH Academy
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -142,7 +142,7 @@ export default async function ServicePage({
               href={contactHref("start-project")}
               event="cta_click"
               eventParams={{ cta: "start_a_project", location: "service_hero", service: service.slug }}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
             >
               Start a Project
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -151,7 +151,7 @@ export default async function ServicePage({
               href={contactHref("request-quote")}
               event="cta_click"
               eventParams={{ cta: "request_quote", location: "service_hero", service: service.slug }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               Request a Quote
             </TrackedLink>
@@ -159,7 +159,7 @@ export default async function ServicePage({
               href={contactHref("book-consultation")}
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "service_hero", service: service.slug }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               Book a Consultation
             </TrackedLink>
@@ -184,7 +184,7 @@ export default async function ServicePage({
             <ul className="mt-6 space-y-3">
               {service.offers.map((offer) => (
                 <li key={offer} className="flex items-start gap-3 text-sm leading-relaxed text-zinc-300 sm:text-base">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-400" aria-hidden="true" />
+                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-gold-400" aria-hidden="true" />
                   <span>{offer}</span>
                 </li>
               ))}
@@ -197,18 +197,18 @@ export default async function ServicePage({
               <ul className="mt-4 space-y-3">
                 {service.problems.map((problem) => (
                   <li key={problem} className="flex items-start gap-3 text-sm leading-relaxed text-zinc-400">
-                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-blue-500" />
+                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold-500" />
                     <span>{problem}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-blue-500/20 bg-blue-500/[0.05] p-6">
+            <div className="rounded-2xl border border-gold-500/20 bg-gold-500/[0.05] p-6">
               <h2 className="text-lg font-bold text-white">What you can expect</h2>
               <ul className="mt-4 space-y-3">
                 {service.outcomes.map((outcome) => (
                   <li key={outcome} className="flex items-start gap-3 text-sm leading-relaxed text-zinc-300">
-                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-blue-400" />
+                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold-400" />
                     <span>{outcome}</span>
                   </li>
                 ))}
@@ -247,7 +247,7 @@ export default async function ServicePage({
       )}
 
       <section className="container mx-auto max-w-6xl px-6 pb-16 md:pb-20">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-blue-500/20 bg-[linear-gradient(135deg,rgba(59,130,246,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Ready to discuss your {service.shortName.toLowerCase()} needs?
@@ -262,7 +262,7 @@ export default async function ServicePage({
                 href={academyRegistrationUrl}
                 event="academy_register"
                 eventParams={{ location: "training_service_footer" }}
-                className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
               >
                 Register for TISH Academy
               </TrackedLink>
@@ -271,7 +271,7 @@ export default async function ServicePage({
               href={contactHref("book-consultation")}
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "service_footer", service: service.slug }}
-              className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               Book a Free Consultation
             </TrackedLink>

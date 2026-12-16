@@ -90,7 +90,7 @@ export default async function BlogPostPage({
       <article className="container mx-auto max-w-3xl px-6 py-12 md:py-16">
         <Link
           href="/blog"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-400 transition-colors hover:text-blue-400"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-400 transition-colors hover:text-gold-400"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           All articles
@@ -100,7 +100,7 @@ export default async function BlogPostPage({
           {post.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-blue-300"
+              className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-gold-300"
             >
               {tag}
             </span>
@@ -134,7 +134,7 @@ export default async function BlogPostPage({
                 <ul className="mt-4 space-y-2.5">
                   {section.bullets.map((bullet) => (
                     <li key={bullet} className="flex items-start gap-3 text-sm leading-relaxed text-zinc-300 sm:text-base">
-                      <span aria-hidden="true" className="mt-2.5 h-1 w-1 shrink-0 rounded-full bg-blue-400" />
+                      <span aria-hidden="true" className="mt-2.5 h-1 w-1 shrink-0 rounded-full bg-gold-400" />
                       <span>{bullet}</span>
                     </li>
                   ))}
@@ -144,7 +144,7 @@ export default async function BlogPostPage({
           ))}
         </div>
 
-        <div className="mt-12 rounded-3xl border border-blue-500/20 bg-[linear-gradient(135deg,rgba(59,130,246,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:p-9">
+        <div className="mt-12 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:p-9">
           <h2 className="text-2xl font-extrabold tracking-tight text-white">
             Have a project this applies to?
           </h2>
@@ -156,7 +156,7 @@ export default async function BlogPostPage({
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "blog_article", post: post.slug }}
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
             >
               Book a Free Consultation
             </TrackedLink>
@@ -164,7 +164,7 @@ export default async function BlogPostPage({
               href="/?intent=start-project#contact"
               event="cta_click"
               eventParams={{ cta: "start_a_project", location: "blog_article", post: post.slug }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               Start a Project
             </TrackedLink>

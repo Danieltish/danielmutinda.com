@@ -33,9 +33,9 @@ export default function ContactActions({
           event="phone_call_click"
           eventParams={{ location }}
           onClick={onAction}
-          className="mt-2 inline-flex items-center gap-2 text-2xl font-extrabold tracking-tight text-white transition-colors hover:text-blue-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded"
+          className="mt-2 inline-flex items-center gap-2 text-2xl font-extrabold tracking-tight text-white transition-colors hover:text-gold-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 rounded"
         >
-          <Phone className="h-5 w-5 text-blue-400" aria-hidden="true" />
+          <Phone className="h-5 w-5 text-gold-400" aria-hidden="true" />
           {siteConfig.phoneDisplay}
         </TrackedLink>
         <p className="mt-1 text-xs text-zinc-400">
@@ -47,7 +47,7 @@ export default function ContactActions({
             event="phone_call_click"
             eventParams={{ location }}
             onClick={onAction}
-            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-blue-600 px-2 text-xs font-bold text-white transition-colors hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-gold-metallic px-2 text-xs font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
           >
             <Phone className="h-3.5 w-3.5" aria-hidden="true" />
@@ -58,7 +58,7 @@ export default function ContactActions({
             event="sms_click"
             eventParams={{ location }}
             onClick={onAction}
-            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.03] px-2 text-xs font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+            className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.03] px-2 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             aria-label={`Text TISH by SMS at ${siteConfig.phoneDisplay}`}
           >
             <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
@@ -87,10 +87,10 @@ export default function ContactActions({
         event="phone_call_click"
         eventParams={{ location }}
         onClick={onAction}
-        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 text-xs font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-blue-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
       >
-        <Phone className="h-3.5 w-3.5 text-blue-400" aria-hidden="true" />
+        <Phone className="h-3.5 w-3.5 text-gold-400" aria-hidden="true" />
         {siteConfig.phoneDisplay}
       </TrackedLink>
       <TrackedLink
@@ -98,10 +98,10 @@ export default function ContactActions({
         event="sms_click"
         eventParams={{ location }}
         onClick={onAction}
-        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 text-xs font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-blue-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 text-xs font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         aria-label={`Text TISH by SMS at ${siteConfig.phoneDisplay}`}
       >
-        <MessageSquare className="h-3.5 w-3.5 text-blue-400" aria-hidden="true" />
+        <MessageSquare className="h-3.5 w-3.5 text-gold-400" aria-hidden="true" />
         Text (SMS)
       </TrackedLink>
       <TrackedLink

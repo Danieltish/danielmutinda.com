@@ -47,7 +47,7 @@ export default function AboutSection() {
 
         {/* Copy */}
         <div className="order-2 lg:order-1">
-          <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-blue-400">
+          <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-gold-400">
             About TISH
           </p>
           <h2 className="text-3xl font-extrabold tracking-[-0.035em] text-white sm:text-4xl">
@@ -75,7 +75,7 @@ export default function AboutSection() {
           <ul className="mt-6 grid gap-2 sm:grid-cols-2">
             {audiences.map((audience) => (
               <li key={audience} className="flex items-center gap-2 text-sm text-zinc-300">
-                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-gold-500" />
                 {audience}
               </li>
             ))}
@@ -86,14 +86,14 @@ export default function AboutSection() {
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "about" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
               Book a Consultation
             </TrackedLink>
             <a
               href="/tish-company-profile.pdf"
               download
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
               Download Company Profile

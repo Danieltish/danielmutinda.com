@@ -12,6 +12,20 @@
   --color-ring: var(--ring);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+
+  /* Metallic gold design tokens (mapped to centralized variables in :root) */
+  --color-gold: var(--gold-500);
+  --color-gold-100: var(--gold-100);
+  --color-gold-200: var(--gold-200);
+  --color-gold-300: var(--gold-300);
+  --color-gold-400: var(--gold-400);
+  --color-gold-500: var(--gold-500);
+  --color-gold-600: var(--gold-600);
+  --color-gold-700: var(--gold-700);
+  --color-gold-800: var(--gold-800);
+  --color-gold-900: var(--gold-900);
+  --color-gold-950: var(--gold-950);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -19,15 +33,46 @@
 :root {
   --background: #050505;
   --foreground: #fafafa;
-  --card: #0a0a0a;
-  --muted: #171717;
-  --muted-foreground: #a3a3a3;
-  --border: #262626;
-  --input: #262626;
-  --ring: #3b82f6;
-  --primary: #3b82f6;
-  --primary-foreground: #ffffff;
+  --card: #0a0a09;
+  --muted: #171614;
+  --muted-foreground: #a6a29a;
+  --border: #29251e;
+  --input: #29251e;
+  --ring: var(--gold-400);
+  --primary: var(--gold-500);
+  --primary-foreground: #0a0a0a;
   color-scheme: dark;
+
+  /* Signature metallic gold palette (single source of truth) */
+  --gold-50: #fef9d7;
+  --gold-100: #fdf394;
+  --gold-200: #fbe87c;
+  --gold-300: #f9dc6a;
+  --gold-400: #f5cc5c;
+  --gold-500: #e19116;
+  --gold-600: #d99318;
+  --gold-700: #a96b0e;
+  --gold-800: #82500b;
+  --gold-900: #6f390b;
+  --gold-950: #2a1604;
+  --gold-bright: #ffda2a;
+  --gold-bright-2: #fdd71b;
+  --gold-highlight: #eec047;
+
+  --gradient-gold: linear-gradient(
+    135deg,
+    var(--gold-900) 0%,
+    var(--gold-500) 15%,
+    var(--gold-bright) 30%,
+    var(--gold-100) 45%,
+    var(--gold-bright-2) 55%,
+    var(--gold-800) 70%,
+    var(--gold-highlight) 85%,
+    var(--gold-100) 100%
+  );
+  --gold-text: var(--gold-400);
+  --gold-border: rgba(238, 192, 71, 0.38);
+  --gold-glow: rgba(225, 145, 22, 0.22);
 }
 
 html {
@@ -41,8 +86,41 @@ body {
 }
 
 ::selection {
-  background: rgba(59, 130, 246, 0.35);
+  background: rgba(225, 145, 22, 0.38);
   color: #ffffff;
+}
+
+/* Metallic gold fill for primary buttons, frames and brand elements */
+.bg-gold-metallic {
+  background-color: var(--gold-500);
+  background-image: var(--gradient-gold);
+  background-size: 180% 180%;
+  background-position: 0% 50%;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  transition:
+    background-position 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.bg-gold-metallic:hover {
+  background-position: 100% 50%;
+  filter: brightness(1.06) saturate(1.04);
+}
+
+/* Reflective gold text for highlighted headings and wordmarks */
+.text-gold-metallic {
+  color: var(--gold-text);
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .text-gold-metallic {
+    background-image: var(--gradient-gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
 }
 
 @keyframes fade-up {
@@ -66,5 +144,8 @@ body {
   }
   .animate-fade-up {
     animation: none;
+  }
+  .bg-gold-metallic {
+    transition: none;
   }
 }

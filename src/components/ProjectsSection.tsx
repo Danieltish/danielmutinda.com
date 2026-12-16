@@ -14,7 +14,7 @@ export default function ProjectsSection() {
         />
         <Link
           href="/projects"
-          className="inline-flex shrink-0 items-center text-sm font-bold text-blue-400 transition-colors hover:text-blue-300"
+          className="inline-flex shrink-0 items-center text-sm font-bold text-gold-400 transition-colors hover:text-gold-300"
         >
           Explore all projects →
         </Link>

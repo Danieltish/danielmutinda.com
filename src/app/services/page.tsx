@@ -36,9 +36,9 @@ export default function ServicesPage() {
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.13),transparent_55%)]">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(225,145,22,0.13),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
-          <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-blue-400">
+          <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
             Services
           </p>
           <h1 className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
@@ -54,7 +54,7 @@ export default function ServicesPage() {
               href="/?intent=request-quote#contact"
               event="cta_click"
               eventParams={{ cta: "request_quote", location: "services_page_hero" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
             >
               Request a Quote
             </TrackedLink>
@@ -62,7 +62,7 @@ export default function ServicesPage() {
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "services_page_hero" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               Book a Free Consultation
             </TrackedLink>
@@ -94,7 +94,7 @@ export default function ServicesPage() {
       })}
 
       <section className="container mx-auto max-w-6xl px-6 py-14 md:py-20">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-blue-500/20 bg-[linear-gradient(135deg,rgba(59,130,246,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Not sure which service fits your need?
@@ -107,13 +107,13 @@ export default function ServicesPage() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link
               href="/?intent=general-inquiry#contact"
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
             >
               Talk to TISH
             </Link>
             <Link
               href="/projects"
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               See Case Studies
             </Link>

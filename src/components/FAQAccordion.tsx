@@ -26,7 +26,7 @@ export default function FAQAccordion() {
               >
                 {faq.question}
                 <ChevronDown
-                  className={`h-4 w-4 shrink-0 text-blue-400 transition-transform duration-300 ${
+                  className={`h-4 w-4 shrink-0 text-gold-400 transition-transform duration-300 ${
                     isOpen ? "rotate-180" : ""
                   }`}
                   aria-hidden="true"

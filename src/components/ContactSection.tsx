@@ -36,9 +36,9 @@ export default function ContactSection() {
             href={`mailto:${siteConfig.email}`}
             event="email_click"
             eventParams={{ location: "contact_section" }}
-            className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/40"
+            className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40"
           >
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-500/10 text-blue-400 transition-colors group-hover:bg-blue-500 group-hover:text-white">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gold-500/10 text-gold-400 transition-colors group-hover:bg-gold-500 group-hover:text-black">
               <Mail className="h-5 w-5" aria-hidden="true" />
             </span>
             <span className="min-w-0">
@@ -61,15 +61,15 @@ export default function ContactSection() {
             <h3 className="text-sm font-bold uppercase tracking-wider text-white">What happens next</h3>
             <ol className="mt-4 space-y-3 text-sm text-zinc-400">
               <li className="flex gap-3">
-                <span className="font-mono text-xs font-bold text-blue-400">01</span>
+                <span className="font-mono text-xs font-bold text-gold-400">01</span>
                 I review your inquiry and confirm the key requirements.
               </li>
               <li className="flex gap-3">
-                <span className="font-mono text-xs font-bold text-blue-400">02</span>
+                <span className="font-mono text-xs font-bold text-gold-400">02</span>
                 We hold a free consultation call or chat to align on scope.
               </li>
               <li className="flex gap-3">
-                <span className="font-mono text-xs font-bold text-blue-400">03</span>
+                <span className="font-mono text-xs font-bold text-gold-400">03</span>
                 You receive a clear proposal with deliverables, timeline and cost.
               </li>
             </ol>

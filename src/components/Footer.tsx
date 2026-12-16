@@ -71,13 +71,13 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="mt-0 w-full border-t border-white/10 bg-black pb-10 pt-14 text-zinc-100">
+    <footer className="mt-0 w-full border-t border-gold-500/15 bg-black pb-10 pt-14 text-zinc-100">
       <div className="container mx-auto max-w-6xl px-6">
         <div className="grid gap-10 border-b border-white/10 pb-10 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr]">
           {/* Brand */}
           <div>
-            <Link href="/" className="inline-flex items-baseline text-2xl font-extrabold tracking-[-0.04em] text-white">
-              TISH<span className="text-blue-500">.</span>
+            <Link href="/" className="inline-flex items-baseline">
+              <span className="text-gold-metallic text-2xl font-extrabold tracking-[-0.04em]">TISH.</span>
             </Link>
             <p className="mt-1 text-sm font-medium text-zinc-400">
               Daniel Mutinda · Software Engineer, Product Builder &amp; Technology Consultant
@@ -89,7 +89,7 @@ export default function Footer() {
             <div className="mt-5 flex flex-wrap gap-2">
               <Link
                 href="/?intent=start-project#contact"
-                className="inline-flex h-10 items-center rounded-lg bg-blue-600 px-4 text-xs font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-10 items-center rounded-lg bg-gold-metallic px-4 text-xs font-bold text-black transition-colors "
               >
                 Start a Project
               </Link>
@@ -113,7 +113,7 @@ export default function Footer() {
                 <li key={service.href}>
                   <Link
                     href={service.href}
-                    className="text-sm text-zinc-400 transition-colors hover:text-blue-400"
+                    className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
                   >
                     {service.name}
                   </Link>
@@ -130,7 +130,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-zinc-400 transition-colors hover:text-blue-400"
+                    className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
                   >
                     {link.name}
                   </Link>
@@ -141,7 +141,7 @@ export default function Footer() {
                   href={academyRegistrationUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-zinc-400 transition-colors hover:text-blue-400"
+                  className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
                 >
                   TISH Academy Registration
                 </a>
@@ -150,7 +150,7 @@ export default function Footer() {
                 <a
                   href="/tish-company-profile.pdf"
                   download
-                  className="text-sm text-zinc-400 transition-colors hover:text-blue-400"
+                  className="text-sm text-zinc-400 transition-colors hover:text-gold-400"
                 >
                   Company Profile (PDF)
                 </a>
@@ -163,14 +163,14 @@ export default function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">Contact</h3>
             <ul className="mt-4 space-y-3 text-sm text-zinc-400">
               <li>
-                <a href={`mailto:${siteConfig.email}`} className="flex items-start gap-2.5 transition-colors hover:text-blue-400">
-                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true" />
+                <a href={`mailto:${siteConfig.email}`} className="flex items-start gap-2.5 transition-colors hover:text-gold-400">
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden="true" />
                   <span className="break-all">{siteConfig.email}</span>
                 </a>
               </li>
               <li>
                 <div className="flex items-start gap-2.5">
-                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true" />
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden="true" />
                   <div>
                     <span className="block text-xs font-semibold uppercase tracking-wider text-zinc-500">
                       Call, text (SMS) or WhatsApp
@@ -180,7 +180,7 @@ export default function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden="true" />
                 <span>{siteConfig.location} · Remote worldwide</span>
               </li>
             </ul>
@@ -193,7 +193,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={link.name}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/40 hover:text-white"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/40 hover:text-white"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"

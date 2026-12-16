@@ -23,9 +23,9 @@ export default function ProjectsExplorer({ projects }: { projects: Project[] }) 
               type="button"
               onClick={() => setActiveCategory(category)}
               aria-pressed={active}
-              className={`rounded-full border px-4 py-2 text-xs font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 ${
+              className={`rounded-full border px-4 py-2 text-xs font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 ${
                 active
-                  ? "border-blue-500 bg-blue-500/15 text-blue-300"
+                  ? "border-gold-500 bg-gold-500/15 text-gold-300"
                   : "border-white/10 bg-white/[0.02] text-zinc-400 hover:border-white/20 hover:text-white"
               }`}
             >

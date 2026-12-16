@@ -23,7 +23,7 @@ export default function CapabilitiesSection() {
               {principalCapabilities.map((capability) => (
                 <li
                   key={capability}
-                  className="rounded-full border border-blue-500/20 bg-blue-500/[0.07] px-3 py-1 text-xs font-semibold text-blue-200"
+                  className="rounded-full border border-gold-500/20 bg-gold-500/[0.07] px-3 py-1 text-xs font-semibold text-gold-200"
                 >
                   {capability}
                 </li>
@@ -35,7 +35,7 @@ export default function CapabilitiesSection() {
                   key={tech}
                   className="flex items-center gap-2 whitespace-nowrap font-mono text-[11px] text-zinc-400 sm:text-xs"
                 >
-                  <span aria-hidden="true" className="h-1 w-1 rounded-full bg-blue-500/80" />
+                  <span aria-hidden="true" className="h-1 w-1 rounded-full bg-gold-500/80" />
                   {tech}
                 </li>
               ))}

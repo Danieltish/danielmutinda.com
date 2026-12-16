@@ -15,7 +15,7 @@ export default function BlogSection() {
           />
           <Link
             href="/blog"
-            className="inline-flex shrink-0 items-center text-sm font-bold text-blue-400 transition-colors hover:text-blue-300"
+            className="inline-flex shrink-0 items-center text-sm font-bold text-gold-400 transition-colors hover:text-gold-300"
           >
             View all articles →
           </Link>
@@ -25,7 +25,7 @@ export default function BlogSection() {
           {posts.slice(0, 3).map((post) => (
             <article
               key={post.slug}
-              className="group flex flex-col rounded-2xl border border-white/10 bg-zinc-950/60 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/30"
+              className="group flex flex-col rounded-2xl border border-white/10 bg-zinc-950/60 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/30"
             >
               <div className="flex flex-wrap gap-1.5">
                 {post.tags.slice(0, 2).map((tag) => (
@@ -37,7 +37,7 @@ export default function BlogSection() {
                   </span>
                 ))}
               </div>
-              <h3 className="mt-4 text-lg font-bold leading-snug tracking-tight text-white transition-colors group-hover:text-blue-400">
+              <h3 className="mt-4 text-lg font-bold leading-snug tracking-tight text-white transition-colors group-hover:text-gold-400">
                 <Link href={`/blog/${post.slug}`}>{post.title}</Link>
               </h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-zinc-400">{post.excerpt}</p>

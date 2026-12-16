@@ -23,7 +23,7 @@ export default function TestimonialsSection() {
                 key={`${testimonial.name}-${testimonial.quote}`}
                 className="rounded-2xl border border-white/10 bg-zinc-950/60 p-6"
               >
-                <Quote className="h-5 w-5 text-blue-400" aria-hidden="true" />
+                <Quote className="h-5 w-5 text-gold-400" aria-hidden="true" />
                 <blockquote className="mt-4 text-base leading-relaxed text-zinc-200">
                   “{testimonial.quote}”
                 </blockquote>
@@ -47,7 +47,7 @@ export default function TestimonialsSection() {
             </div>
             <Link
               href="/?intent=general-inquiry#contact"
-              className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-blue-500/10"
+              className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10"
             >
               Request References
             </Link>

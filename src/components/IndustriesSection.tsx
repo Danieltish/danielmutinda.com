@@ -14,7 +14,7 @@ export default function IndustriesSection() {
         {industries.map((industry) => (
           <article
             key={industry.name}
-            className="rounded-2xl border border-white/10 bg-white/[0.02] p-5 transition-colors duration-300 hover:border-blue-500/30 hover:bg-white/[0.04]"
+            className="rounded-2xl border border-white/10 bg-white/[0.02] p-5 transition-colors duration-300 hover:border-gold-500/30 hover:bg-white/[0.04]"
           >
             <h3 className="text-base font-bold tracking-tight text-white">{industry.name}</h3>
             <p className="mt-2 text-sm leading-relaxed text-zinc-400">{industry.description}</p>

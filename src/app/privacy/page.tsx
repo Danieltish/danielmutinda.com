@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <div className="container mx-auto max-w-3xl px-6 py-14 md:py-20">
-      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-blue-400">Legal</p>
+      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">Legal</p>
       <h1 className="mt-3 text-4xl font-extrabold tracking-[-0.04em] text-white sm:text-5xl">
         Privacy Notice
       </h1>
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           <p className="mt-2 text-zinc-400">
             This website is operated by Daniel Mutinda, professionally known as TISH, based in{" "}
             {siteConfig.location}. You can contact us at{" "}
-            <a href={`mailto:${siteConfig.email}`} className="text-blue-400 hover:text-blue-300">
+            <a href={`mailto:${siteConfig.email}`} className="text-gold-400 hover:text-gold-300">
               {siteConfig.email}
             </a>
             .
@@ -68,7 +68,7 @@ export default function PrivacyPage() {
           <p className="mt-2 text-zinc-400">
             You may request access, correction, or deletion of your information at any time by
             emailing{" "}
-            <a href={`mailto:${siteConfig.email}`} className="text-blue-400 hover:text-blue-300">
+            <a href={`mailto:${siteConfig.email}`} className="text-gold-400 hover:text-gold-300">
               {siteConfig.email}
             </a>
             . You can unsubscribe from the newsletter by replying to any newsletter email.

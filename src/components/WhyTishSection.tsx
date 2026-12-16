@@ -16,9 +16,9 @@ export default function WhyTishSection() {
           {whyTish.map((reason) => (
             <article
               key={reason.title}
-              className="rounded-2xl border border-white/10 bg-zinc-950/60 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/30"
+              className="rounded-2xl border border-white/10 bg-zinc-950/60 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/30"
             >
-              <CheckCircle2 className="h-5 w-5 text-blue-400" aria-hidden="true" />
+              <CheckCircle2 className="h-5 w-5 text-gold-400" aria-hidden="true" />
               <h3 className="mt-4 text-lg font-bold tracking-tight text-white">{reason.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-zinc-400">{reason.description}</p>
             </article>

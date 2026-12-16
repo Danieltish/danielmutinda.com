@@ -18,7 +18,7 @@ export default function ServicesSection() {
               href="/?intent=request-quote#contact"
               event="cta_click"
               eventParams={{ cta: "request_quote", location: "services_section" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
               Request a Quote
             </TrackedLink>
@@ -26,7 +26,7 @@ export default function ServicesSection() {
               href="/services"
               event="cta_click"
               eventParams={{ cta: "view_all_services", location: "services_section" }}
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
             >
               View All Services
             </TrackedLink>

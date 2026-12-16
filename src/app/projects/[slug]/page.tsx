@@ -88,7 +88,7 @@ export default async function ProjectPage({
 
   return (
     <div className="flex flex-col">
-      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.12),transparent_55%)]">
+      <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top_right,rgba(225,145,22,0.12),transparent_55%)]">
         <div className="container mx-auto max-w-6xl px-6 py-12 md:py-16">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-zinc-500">
             <Link href="/" className="transition-colors hover:text-zinc-300">
@@ -104,7 +104,7 @@ export default async function ProjectPage({
 
           <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div>
-              <span className="inline-flex rounded-full border border-blue-500/25 bg-blue-500/10 px-3 py-1 text-[11px] font-semibold text-blue-300">
+              <span className="inline-flex rounded-full border border-gold-500/25 bg-gold-500/10 px-3 py-1 text-[11px] font-semibold text-gold-300">
                 {project.category}
               </span>
               <h1 className="mt-4 text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-white sm:text-5xl">
@@ -118,7 +118,7 @@ export default async function ProjectPage({
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
                 >
                   {project.linkLabel}
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -129,7 +129,7 @@ export default async function ProjectPage({
                   }#contact`}
                   event="cta_click"
                   eventParams={{ cta: "start_a_project", location: "project_case_study", project: project.slug }}
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-blue-500/50 hover:bg-white/[0.04]"
+                  className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-white/[0.04]"
                 >
                   Build Something Similar
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -150,7 +150,7 @@ export default async function ProjectPage({
                   />
                 </div>
               ) : (
-                <div className="flex aspect-[16/10] items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.18),transparent_60%)] p-10">
+                <div className="flex aspect-[16/10] items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(225,145,22,0.18),transparent_60%)] p-10">
                   <div className="flex h-32 w-32 items-center justify-center rounded-3xl border border-white/10 bg-black/50 p-5 shadow-2xl">
                     <Image
                       src={project.logo}
@@ -168,7 +168,7 @@ export default async function ProjectPage({
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="truncate text-xs font-semibold text-blue-400 hover:text-blue-300"
+                  className="truncate text-xs font-semibold text-gold-400 hover:text-gold-300"
                 >
                   {project.link.replace(/^https?:\/\//, "")}
                 </a>
@@ -201,19 +201,19 @@ export default async function ProjectPage({
               <ul className="mt-4 space-y-3">
                 {project.contribution.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-zinc-300">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-blue-500/20 bg-blue-500/[0.05] p-6">
+            <div className="rounded-2xl border border-gold-500/20 bg-gold-500/[0.05] p-6">
               <h2 className="text-lg font-bold text-white">Delivered outcomes</h2>
               <ul className="mt-4 space-y-3">
                 {project.outcomes.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-zinc-300">
-                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-blue-400" />
+                    <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold-400" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -264,7 +264,7 @@ export default async function ProjectPage({
       </section>
 
       <section className="container mx-auto max-w-6xl px-6 pb-16 md:pb-20">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-blue-500/20 bg-[linear-gradient(135deg,rgba(59,130,246,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-gold-500/20 bg-[linear-gradient(135deg,rgba(225,145,22,0.12),rgba(5,5,5,0.4)_60%)] p-7 sm:flex-row sm:items-center sm:p-10">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
               Have a similar platform in mind?
@@ -278,7 +278,7 @@ export default async function ProjectPage({
               href="/?intent=book-consultation#contact"
               event="cta_click"
               eventParams={{ cta: "book_consultation", location: "project_case_study_cta", project: project.slug }}
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-blue-600 px-5 text-sm font-bold text-white transition-colors hover:bg-blue-500"
+ className="inline-flex h-11 items-center justify-center rounded-xl bg-gold-metallic px-5 text-sm font-bold text-black transition-colors "
             >
               Book a Consultation
             </TrackedLink>

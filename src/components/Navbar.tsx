@@ -102,11 +102,12 @@ export default function Navbar() {
             <a
               href={`tel:${siteConfig.phoneHref}`}
               onClick={handleCall}
+              title={`Call TISH at ${siteConfig.phoneDisplay}`}
               aria-label={`Call TISH at ${siteConfig.phoneDisplay}`}
-              className="btn-gold-secondary inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#262626] bg-[#0D0D0D] px-2.5 text-[11px] font-bold text-white transition-colors hover:border-gold-500/50 hover:bg-gold-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:px-3 sm:text-xs"
+              className="btn-gold-secondary call-glow inline-flex h-10 items-center gap-1.5 rounded-lg px-3 text-xs font-extrabold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD54A] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
-              <Phone className="h-3.5 w-3.5 shrink-0 text-gold-400" aria-hidden="true" />
-              <span className="whitespace-nowrap">{siteConfig.phoneDisplay}</span>
+              <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span className="whitespace-nowrap">Call Me</span>
             </a>
             <Link
               href="/?intent=start-project#contact"

@@ -161,6 +161,26 @@ body {
     0 0 14px rgba(255, 184, 0, 0.16);
 }
 
+/* Glowing gold Call Me button in the header */
+.call-glow {
+  border-color: rgba(255, 184, 0, 0.85);
+  color: #ffd54a;
+  box-shadow:
+    0 0 9px rgba(255, 184, 0, 0.38),
+    0 0 22px rgba(255, 184, 0, 0.14),
+    inset 0 0 10px rgba(255, 184, 0, 0.1);
+}
+
+.call-glow:hover {
+  background: #111111;
+  border-color: #ffd54a;
+  color: #fff0a3;
+  box-shadow:
+    0 0 14px rgba(255, 184, 0, 0.55),
+    0 0 28px rgba(255, 184, 0, 0.2),
+    inset 0 0 12px rgba(255, 184, 0, 0.16);
+}
+
 /* Dark illuminated panel with subtle gold accent */
 .gold-panel {
   background:
